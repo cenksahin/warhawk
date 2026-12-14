@@ -1,2 +1,127 @@
-# warhawk
-Cenk'in Savaşı
+# The War Hawk
+
+### Cenk'in Savaşı · 1942 – 1945
+
+İkinci Dünya Savaşı'nda geçen, gerçek olaylardan esinlenen bir savaş oyunu. Karada, havada ve denizde **38 bölüm**, **Türkçe seslendirme**. Ücretsizdir; kurulum, hesap ve internet gerektirmez.
+
+**[⬇ Oyunu indir (Windows, yaklaşık 504 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
+
+![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
+
+## Hikâye
+
+Eskişehir, Ekim 1942. Cenk eğitimini bitirir ve Türkiye'nin dışında kaldığı savaşın gizli cephesine gönderilir. Adana'daki İnönü–Churchill görüşmesinin güvenliğinde, "Kurt" kod adlı düşman ajanının izine rastlar. Bu iz onu Tunus'a, İtalya'ya, Normandiya'ya, Ardenler'e ve sonunda Berlin'e götürür. Arada, savaşın başka cephelerinden anılar da oynanır.
+
+Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek tarihten esinlenir.
+
+## Oyunda neler var
+
+- **Piyade:** siper, yüzüstü yatma, yana eğilme, tırmanma, pencereden girme, sessiz baskın. Düşmanlar kanattan dolaşır, bastırma ateşi açar, takviye alır.
+- **Keskin nişancılık:** mermi uçar ve düşer, nefes tutulur, uzak vuruşlar mermi kamerasıyla izlenir.
+- **Araçlar:** tank, uçak, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta ve uçakta içeriden ya da dışarıdan bakılır.
+- **Farklı görevler:** paraşütle atlayış, hareket eden trende çatışma, denizaltıya ve savaş gemisine baskın, esir kampından kaçış, B-17'nin içinde hava savaşı.
+- **Takım:** "beni izleyin", "burada bekleyin", "şurayı ateş altına alın" emirleri.
+- **Üç zorluk:** Kolay, Orta, Zor. Bölümün ortasında da değiştirilebilir.
+- **Yolunu kaybettirmez:** her görevin yeri haritada adıyla yazar, ne yapılacağı adım adım anlatılır.
+
+| | |
+|---|---|
+| ![Kasserine, Tunus](gorseller/kasserine-tank.jpg) | ![Fiyort Avı, Norveç](gorseller/fiyort-mosquito.jpg) |
+| ![Ortona sokakları, İtalya](gorseller/ortona-sokak.jpg) | ![Doğu Treni, Westfalya](gorseller/dogu-treni.jpg) |
+| ![Leros iskelesi, Onikiadalar](gorseller/leros-iskele.jpg) | ![Berlin, Nisan 1945](gorseller/berlin.jpg) |
+
+*Görüntüler oyunun içinden, göstergeler kapalıyken alındı.*
+
+## Nasıl oynanır
+
+1. **[The.War.Hawk.exe](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** dosyasını indir ve boş bir klasöre koy.
+2. Çift tıkla. Kurulum yoktur.
+3. Oyun ilk açılışta bilgisayarını kısaca dener ve görüntü ayarını kendisi seçer.
+
+Kayıtlar, oyunun yanında oluşan `kayitlar` klasöründe durur. **Yeni sürüme geçerken** yalnız oyun dosyasını yenisiyle değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin.
+
+> **Windows uyarısı:** Oyun dijital olarak imzalı değildir, bu yüzden Windows "Kişisel bilgisayarınızı korudu" uyarısını gösterebilir. Dosyayı bu sayfadan indirdiysen **Ek bilgi → Yine de çalıştır** ile açabilirsin.
+
+## Tuşlar
+
+| Tuş | İş | Tuş | İş |
+|---|---|---|---|
+| W A S D | Hareket | E | Etkileşim, araca binme |
+| Fare sol / sağ | Ateş / nişan (aç-kapa) | R | Şarjör değiştirme |
+| Shift | Koşma, dürbünde nefes tutma | G | El bombası |
+| Boşluk | Zıplama, tırmanma | V | Bıçak, kapı tekmeleme |
+| C | Eğilme, araçta bakış değiştirme | H | Sağlık kapsülü |
+| Z ya da Ctrl | Yüzüstü yatma | M | Harita |
+| Q / X | Sola / sağa eğilme | Tab | Görevler |
+| 1 – 9 | Silah seçme | F1 / F2 / F3 | Takıma emir |
+| F5 / F9 | Hızlı kayıt / yükleme | Esc | Menü |
+
+Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya da F11, tam ekranla pencere arasında geçer.
+
+## Bilgisayar gereksinimi
+
+- 64 bit Windows 10 ya da 11
+- Yaklaşık 1 GB boş disk alanı
+- Tümleşik ekran kartında Düşük ve Orta ayarda açılır. Yüksek ve üstü ayarlar için ayrı bir ekran kartı önerilir.
+
+## Bölümler
+
+<details>
+<summary><b>38 bölümün listesi</b> (bölüm adlarını önceden görmek istemiyorsan açma)</summary>
+
+| # | Bölüm | Yer | Tarih |
+|---:|---|---|---|
+| 1 | Son Eğitim | Eskişehir | Ekim 1942 |
+| 2 | Kanatlar | Eskişehir Hava Okulu | Kasım 1942 |
+| 3 | Yenice İstasyonu | Adana | Ocak 1943 |
+| 4 | Kasserine | Tunus | Şubat 1943 |
+| 5 | Casuslar Şehri | İstanbul | Temmuz 1943 |
+| 6 | Gelgit | Trakya ve Karadeniz | 1 Ağustos 1943 |
+| 7 | Troina Tepesi | Sicilya, İtalya | 5 Ağustos 1943 |
+| 8 | Chiunzi Geçidi | Salerno, İtalya | 18 Eylül 1943 |
+| 9 | İleryoz | Leros, Onikiadalar | Kasım 1943 |
+| 10 | Küçük Stalingrad | Ortona, İtalya | 25 Aralık 1943 |
+| 11 | Sömbeki Baskını | Simi, Onikiadalar | Nisan 1944 |
+| 12 | Manastır Tepesi | Monte Cassino, İtalya | Mayıs 1944 |
+| 13 | D-Günü | Normandiya, Fransa | 6 Haziran 1944 |
+| 14 | Çitler | Normandiya, Fransa | Temmuz 1944 |
+| 15 | Uçan Bombalar | Kent, İngiltere | Ağustos 1944 |
+| 16 | Kanallar | Varşova, Polonya | 1–2 Eylül 1944 |
+| 17 | Gökten İniş | Grave, Hollanda | 17 Eylül 1944 |
+| 18 | Waal Geçişi | Nijmegen, Hollanda | 20 Eylül 1944 |
+| 19 | Tel Örgü | Kleve yakını, Almanya | Ekim 1944 |
+| 20 | Doğu Treni | Westfalya, Almanya | 18 Ekim 1944 |
+| 21 | Sidi Haneish *(anı)* | Mısır | Temmuz 1942 |
+| 22 | Yüzük *(anı)* | Stalingrad, Sovyetler Birliği | Ocak 1943 |
+| 23 | Veluwe | Hollanda | 8 Kasım 1944 |
+| 24 | Kiska *(anı)* | Aleut Adaları, Alaska | Haziran 1943 |
+| 25 | Prohorovka *(anı)* | Kursk, Sovyetler Birliği | Temmuz 1943 |
+| 26 | Karlı Orman | Ardenler | Aralık 1944 |
+| 27 | Bastogne | Belçika | Aralık 1944 |
+| 28 | Sorvella *(anı)* | Apeninler, İtalya | Eylül 1943 |
+| 29 | Kara Perşembe *(anı)* | Schweinfurt, Almanya | Ekim 1943 |
+| 30 | Kar Gecesi | Eifel, Almanya | Ocak 1945 |
+| 31 | Jet Üssü | Bavyera, Almanya | Mart 1945 |
+| 32 | Fiyort Avı | Batı Norveç kıyısı | Mart 1945 |
+| 33 | Deniz Kurdu | Kristiansand, Norveç | Nisan 1945 |
+| 34 | Skagerrak | Skagerrak Boğazı | Nisan 1945 |
+| 35 | Seeadler | Kiel, Almanya | Nisan 1945 |
+| 36 | Brunsbüttel | Elbe ağzı, Almanya | Nisan 1945 |
+| 37 | Son Perde | Berlin, Almanya | Nisan 1945 |
+| 38 | Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
+
+*Anı* yazan bölümler, Cenk'in daha önce yaşadıklarıdır.
+
+</details>
+
+## Emeği geçenler
+
+Hazırlayan ve tasarlayan: **Cenk Şahin**
+
+Oyun motoru [Godot Engine](https://godotengine.org) (MIT). Oyunda kullanılan ve atıf isteyen eserler:
+
+- **Müzik:** "For the Fallen", "Exciting Trailer", "Clenched Teeth", "Oppressive Gloom", "Egmont Overture" — Kevin MacLeod ([incompetech.com](https://incompetech.com)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). "You Were My Brother (Live Orchestra)" — Matthew Pablo ([matthewpablo.com](http://www.matthewpablo.com)), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Türkçe karakter sesleri:** [Alania Turkish Synthetic Speech](https://huggingface.co/datasets/cloud0day3/alania-synthetic-speech-tr) — PatientDesk AI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Seçilen kısa örneklerden Chatterbox Multilingual V3 (Resemble AI, MIT) ile yeni konuşma üretildi.
+- **Mauser modeli:** ["Mauser Karabiner 98k"](https://sketchfab.com/3d-models/mauser-karabiner-98k-a77a31d9131f4c03a4f8733341b9a1cd) — dmronurrr, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sadeleştirildi, malzemesi ve bazı parçaları değiştirildi; dürbünlü tüfekler de bu modelden türetildi.
+
+Ayrıca Poly Haven, MakeHuman, Thorsten-Voice, The Free Firearm Sound Library ve Musopen (CC0) ile Sonniss #GameAudioGDC ses kütüphaneleri kullanıldı. Tam liste oyunda **Emeği Geçenler** sayfasındadır.
