@@ -6,11 +6,15 @@
 
 Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım**. Fikir, tasarım ve yönlendirme bana ait.
 
-**[⬇ Oyunu indir (Windows, yaklaşık 507 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
+**[⬇ Oyunu indir (Windows, yaklaşık 508 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
-![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
+[![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/3f68XnACN3k)
+
+**[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/3f68XnACN3k)**
 
 ## Hikâye
+
+![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
 
 Eskişehir, Ekim 1942. Cenk eğitimini bitirir ve Türkiye'nin dışında kaldığı savaşın gizli cephesine gönderilir. Adana'daki İnönü–Churchill görüşmesinin güvenliğinde, "Kurt" kod adlı düşman ajanının izine rastlar. Bu iz onu Tunus'a, İtalya'ya, Normandiya'ya, Ardenler'e ve sonunda Berlin'e götürür. Arada, savaşın başka cephelerinden anılar da oynanır.
 
@@ -41,6 +45,8 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 3. Oyun ilk açılışta bilgisayarını kısaca dener ve görüntü ayarını kendisi seçer.
 
 Kayıtlar, oyunun yanında oluşan `kayitlar` klasöründe durur. **Yeni sürüme geçerken** yalnız oyun dosyasını yenisiyle değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin.
+
+Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa, 1.1.6 ve sonrası): yeni sürüm yayındaysa ana menüde haber verir, **İndirme sayfasını aç** düğmesi bu sayfayı açar.
 
 > **Windows uyarısı:** Oyun dijital olarak imzalı değildir, bu yüzden Windows "Kişisel bilgisayarınızı korudu" uyarısını gösterebilir. Dosyayı bu sayfadan indirdiysen **Ek bilgi → Yine de çalıştır** ile açabilirsin.
 
