@@ -6,7 +6,7 @@
 
 Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım**. Fikir, tasarım ve yönlendirme bana ait.
 
-**[⬇ Oyunu indir (Windows, yaklaşık 508 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
+**[⬇ Oyunu indir (Windows, yaklaşık 563 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
 [![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/3f68XnACN3k)
 
@@ -24,7 +24,8 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 
 - **Piyade:** siper, yüzüstü yatma, yana eğilme, tırmanma, pencereden girme, sessiz baskın. Düşmanlar kanattan dolaşır, bastırma ateşi açar, takviye alır.
 - **Keskin nişancılık:** mermi uçar ve düşer, dürbün sallanır ve nefes tutulur, uzak hedefli görevlerde dürbünün üçüncü büyütmesi açılır. Uzak vuruşlar mermi kamerasıyla izlenir, sol tıkla geçilir.
-- **Araçlar:** tank, uçak, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta ve uçakta içeriden ya da dışarıdan bakılır.
+- **Dönemin silahları:** 21 silah: Türk Mauser, M1 Garand, Springfield, Lee-Enfield, Mosin-Nagant, Gewehr 43, Thompson, MP 40, PPŞ-41, Sten, StG 44, BAR, MG 42, Luger, Walther P38, Webley, Welrod, De Lisle, pompalılar ve bazuka. Askerler de cephesine göre kendi ordusunun silahını taşır.
+- **Araçlar:** tank, uçak, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta ve uçakta içeriden ya da dışarıdan bakılır; her uçağın kokpitinde kendi dönem gösterge tablosu var.
 - **Farklı görevler:** paraşütle atlayış, hareket eden trende çatışma, denizaltıya ve savaş gemisine baskın, esir kampından kaçış, B-17'nin içinde hava savaşı.
 - **Takım:** "beni izleyin", "burada bekleyin", "şurayı ateş altına alın" emirleri. Silah arkadaşını ikinci kez vurursan ya da bombayla yaralarsan görev biter, son kontrol noktasından sürersin.
 - **Üç zorluk:** Kolay, Orta, Zor. Bölümün ortasında da değiştirilebilir.
@@ -131,5 +132,6 @@ Oyun motoru [Godot Engine](https://godotengine.org) (MIT). Oyunda kullanılan ve
 - **Müzik:** "For the Fallen", "Exciting Trailer", "Clenched Teeth", "Oppressive Gloom", "Egmont Overture" — Kevin MacLeod ([incompetech.com](https://incompetech.com)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). "You Were My Brother (Live Orchestra)" — Matthew Pablo ([matthewpablo.com](http://www.matthewpablo.com)), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - **Türkçe karakter sesleri:** [Alania Turkish Synthetic Speech](https://huggingface.co/datasets/cloud0day3/alania-synthetic-speech-tr) — PatientDesk AI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Seçilen kısa örneklerden Chatterbox Multilingual V3 (Resemble AI, MIT) ile yeni konuşma üretildi.
 - **Mauser modeli:** ["Mauser Karabiner 98k"](https://sketchfab.com/3d-models/mauser-karabiner-98k-a77a31d9131f4c03a4f8733341b9a1cd) — dmronurrr, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sadeleştirildi, malzemesi ve bazı parçaları değiştirildi; dürbünlü tüfekler de bu modelden türetildi.
+- **Dönem silahlarının modelleri:** PPŞ-41 — [Euclid](https://sketchfab.com/Euclid), Mosin-Nagant — [everlastinggrey](https://sketchfab.com/everlastinggrey), Lee-Enfield — [toxcrewproductions](https://sketchfab.com/toxcrewproductions), Sten Mk II — [Connlan_Immure](https://sketchfab.com/Connlan_Immure), StG 44 — [danscrivy](https://sketchfab.com/danscrivy), Gewehr 43 — [rushe](https://sketchfab.com/rushe), MG 42 — [LVirolainen](https://sketchfab.com/LVirolainen), Luger P08 — [zdani98](https://sketchfab.com/zdani98), Webley — [cholmes2131](https://sketchfab.com/cholmes2131) (Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Ölçüleri, malzemeleri ve bazı parçaları değiştirildi.
 
 Ayrıca Poly Haven, MakeHuman, Thorsten-Voice, The Free Firearm Sound Library ve Musopen (CC0) ile Sonniss #GameAudioGDC ses kütüphaneleri kullanıldı. Tam liste oyunda **Emeği Geçenler** sayfasındadır.
