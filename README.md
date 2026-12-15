@@ -4,6 +4,8 @@
 
 İkinci Dünya Savaşı'nda geçen, gerçek olaylardan esinlenen bir savaş oyunu. Karada, havada ve denizde **38 bölüm**, **Türkçe seslendirme**. Ücretsizdir; kurulum, hesap ve internet gerektirmez.
 
+Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım**. Fikir, tasarım ve yönlendirme bana ait.
+
 **[⬇ Oyunu indir (Windows, yaklaşık 507 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
 ![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
@@ -116,7 +118,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 
 ## Emeği geçenler
 
-Hazırlayan ve tasarlayan: **Cenk Şahin**
+Hazırlayan ve tasarlayan: **Cenk Şahin**. Yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım.
 
 Oyun motoru [Godot Engine](https://godotengine.org) (MIT). Oyunda kullanılan ve atıf isteyen eserler:
 
