@@ -19,10 +19,10 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 ## Oyunda neler var
 
 - **Piyade:** siper, yüzüstü yatma, yana eğilme, tırmanma, pencereden girme, sessiz baskın. Düşmanlar kanattan dolaşır, bastırma ateşi açar, takviye alır.
-- **Keskin nişancılık:** mermi uçar ve düşer, nefes tutulur, uzak vuruşlar mermi kamerasıyla izlenir.
+- **Keskin nişancılık:** mermi uçar ve düşer, dürbün sallanır ve nefes tutulur, uzak hedefli görevlerde dürbünün üçüncü büyütmesi açılır. Uzak vuruşlar mermi kamerasıyla izlenir, sol tıkla geçilir.
 - **Araçlar:** tank, uçak, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta ve uçakta içeriden ya da dışarıdan bakılır.
 - **Farklı görevler:** paraşütle atlayış, hareket eden trende çatışma, denizaltıya ve savaş gemisine baskın, esir kampından kaçış, B-17'nin içinde hava savaşı.
-- **Takım:** "beni izleyin", "burada bekleyin", "şurayı ateş altına alın" emirleri.
+- **Takım:** "beni izleyin", "burada bekleyin", "şurayı ateş altına alın" emirleri. Silah arkadaşını ikinci kez vurursan ya da bombayla yaralarsan görev biter, son kontrol noktasından sürersin.
 - **Üç zorluk:** Kolay, Orta, Zor. Bölümün ortasında da değiştirilebilir.
 - **Yolunu kaybettirmez:** her görevin yeri haritada adıyla yazar, ne yapılacağı adım adım anlatılır.
 
@@ -55,7 +55,7 @@ Kayıtlar, oyunun yanında oluşan `kayitlar` klasöründe durur. **Yeni sürüm
 | C | Eğilme, araçta bakış değiştirme | H | Sağlık kapsülü |
 | Z ya da Ctrl | Yüzüstü yatma | M | Harita |
 | Q / X | Sola / sağa eğilme | Tab | Görevler |
-| 1 – 9 | Silah seçme | F1 / F2 / F3 | Takıma emir |
+| 1 – 4, fare tekeri | Silah seçme (en çok 4 silah), dürbünde büyütme | F1 / F2 / F3 | Takıma emir |
 | F5 / F9 | Hızlı kayıt / yükleme | Esc | Menü |
 
 Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya da F11, tam ekranla pencere arasında geçer.
