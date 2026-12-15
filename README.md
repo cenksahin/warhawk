@@ -12,6 +12,8 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 **[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/3f68XnACN3k)**
 
+Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımda: **[youtube.com/@cenksahintr](https://www.youtube.com/@cenksahintr)**
+
 ## Hikâye
 
 ![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
@@ -125,7 +127,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 
 ## Emeği geçenler
 
-Hazırlayan ve tasarlayan: **Cenk Şahin**. Yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım.
+Hazırlayan ve tasarlayan: **Cenk Şahin** ([YouTube kanalım](https://www.youtube.com/@cenksahintr)). Yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım.
 
 Oyun motoru [Godot Engine](https://godotengine.org) (MIT). Oyunda kullanılan ve atıf isteyen eserler:
 
