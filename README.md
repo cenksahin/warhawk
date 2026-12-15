@@ -2,11 +2,11 @@
 
 ### Cenk'in Savaşı · 1942 – 1945
 
-İkinci Dünya Savaşı'nda geçen, gerçek olaylardan esinlenen bir savaş oyunu. Karada, havada ve denizde **38 bölüm**, **Türkçe seslendirme**. Ücretsizdir; kurulum, hesap ve internet gerektirmez.
+İkinci Dünya Savaşı'nda geçen, gerçek olaylardan esinlenen bir savaş oyunu. Karada, havada ve denizde geçer, **Türkçe seslendirmelidir**. Ücretsizdir; kurulum, hesap ve internet gerektirmez.
 
 Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım**. Fikir, tasarım ve yönlendirme bana ait.
 
-**[⬇ Oyunu indir (Windows, yaklaşık 563 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
+**[⬇ Oyunu indir (Windows)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
 İndirdikten sonra dosyayı yeni, boş bir klasöre taşı ve oyunu her zaman oradan aç. Ayrıntısı aşağıda, **[Nasıl oynanır](#nasıl-oynanır)** bölümünde.
 
@@ -82,7 +82,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 ## Bölümler
 
 <details>
-<summary><b>38 bölümün listesi</b> (bölüm adlarını önceden görmek istemiyorsan açma)</summary>
+<summary><b>Bölümlerin listesi</b> (bölüm adlarını önceden görmek istemiyorsan açma)</summary>
 
 | # | Bölüm | Yer | Tarih |
 |---:|---|---|---|
