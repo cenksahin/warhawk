@@ -8,6 +8,8 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 **[⬇ Oyunu indir (Windows, yaklaşık 563 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
+İndirdikten sonra dosyayı yeni, boş bir klasöre taşı ve oyunu her zaman oradan aç. Ayrıntısı aşağıda, **[Nasıl oynanır](#nasıl-oynanır)** bölümünde.
+
 [![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/3f68XnACN3k)
 
 **[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/3f68XnACN3k)**
@@ -43,11 +45,13 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 
 ## Nasıl oynanır
 
-1. **[The.War.Hawk.exe](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** dosyasını indir ve boş bir klasöre koy.
-2. Çift tıkla. Kurulum yoktur.
-3. Oyun ilk açılışta bilgisayarını kısaca dener ve görüntü ayarını kendisi seçer.
+1. **[The.War.Hawk.exe](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** dosyasını indir.
+2. Masaüstünde ya da Belgeler'de yeni, boş bir klasör oluştur (örneğin adı *The War Hawk* olsun).
+3. İndirdiğin dosyayı bu klasöre taşı ya da kopyala.
+4. Oyunu her zaman bu klasördeki dosyaya çift tıklayarak aç. Kurulum yoktur.
+5. Oyun ilk açılışta bilgisayarını kısaca dener ve görüntü ayarını kendisi seçer.
 
-Kayıtlar, oyunun yanında oluşan `kayitlar` klasöründe durur. **Yeni sürüme geçerken** yalnız oyun dosyasını yenisiyle değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin.
+Kayıtlar, oyunun yanında oluşan `kayitlar` klasöründe durur. Bu yüzden oyunu İndirilenler klasöründen ya da bir zip dosyasının içinden açma: kayıtlar oradaki dosyalara karışır, klasör temizlenince kaybolabilir. **Yeni sürüme geçerken** yalnız oyun dosyasını yenisiyle değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin.
 
 Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa, 1.1.6 ve sonrası): yeni sürüm yayındaysa ana menüde haber verir, **İndirme sayfasını aç** düğmesi bu sayfayı açar.
 
