@@ -4,7 +4,7 @@
 
 İkinci Dünya Savaşı'nda geçen, gerçek olaylardan esinlenen bir savaş oyunu. Karada, havada ve denizde **38 bölüm**, **Türkçe seslendirme**. Ücretsizdir; kurulum, hesap ve internet gerektirmez.
 
-**[⬇ Oyunu indir (Windows, yaklaşık 504 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
+**[⬇ Oyunu indir (Windows, yaklaşık 507 MB)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
 ![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
 
