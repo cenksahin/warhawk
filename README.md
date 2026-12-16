@@ -78,7 +78,6 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 ## Bilgisayar gereksinimi
 
 - 64 bit Windows 10 ya da 11
-- Yaklaşık 1 GB boş disk alanı
 - Tümleşik ekran kartında Düşük ve Orta ayarda açılır. Yüksek ve üstü ayarlar için ayrı bir ekran kartı önerilir.
 
 ## Bölümler
@@ -86,47 +85,47 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 <details>
 <summary><b>Bölümlerin listesi</b> (bölüm adlarını önceden görmek istemiyorsan açma)</summary>
 
-| # | Bölüm | Yer | Tarih |
-|---:|---|---|---|
-| 1 | Son Eğitim | Eskişehir | Ekim 1942 |
-| 2 | Kanatlar | Eskişehir Hava Okulu | Kasım 1942 |
-| 3 | Yenice İstasyonu | Adana | Ocak 1943 |
-| 4 | Kasserine | Tunus | Şubat 1943 |
-| 5 | Casuslar Şehri | İstanbul | Temmuz 1943 |
-| 6 | Gelgit | Trakya ve Karadeniz | 1 Ağustos 1943 |
-| 7 | Troina Tepesi | Sicilya, İtalya | 5 Ağustos 1943 |
-| 8 | Chiunzi Geçidi | Salerno, İtalya | 18 Eylül 1943 |
-| 9 | İleryoz | Leros, Onikiadalar | Kasım 1943 |
-| 10 | Küçük Stalingrad | Ortona, İtalya | 25 Aralık 1943 |
-| 11 | Sömbeki Baskını | Simi, Onikiadalar | Nisan 1944 |
-| 12 | Manastır Tepesi | Monte Cassino, İtalya | Mayıs 1944 |
-| 13 | D-Günü | Normandiya, Fransa | 6 Haziran 1944 |
-| 14 | Çitler | Normandiya, Fransa | Temmuz 1944 |
-| 15 | Uçan Bombalar | Kent, İngiltere | Ağustos 1944 |
-| 16 | Kanallar | Varşova, Polonya | 1–2 Eylül 1944 |
-| 17 | Gökten İniş | Grave, Hollanda | 17 Eylül 1944 |
-| 18 | Waal Geçişi | Nijmegen, Hollanda | 20 Eylül 1944 |
-| 19 | Tel Örgü | Kleve yakını, Almanya | Ekim 1944 |
-| 20 | Doğu Treni | Westfalya, Almanya | 18 Ekim 1944 |
-| 21 | Sidi Haneish *(anı)* | Mısır | Temmuz 1942 |
-| 22 | Yüzük *(anı)* | Stalingrad, Sovyetler Birliği | Ocak 1943 |
-| 23 | Veluwe | Hollanda | 8 Kasım 1944 |
-| 24 | Kiska *(anı)* | Aleut Adaları, Alaska | Haziran 1943 |
-| 25 | Prohorovka *(anı)* | Kursk, Sovyetler Birliği | Temmuz 1943 |
-| 26 | Karlı Orman | Ardenler | Aralık 1944 |
-| 27 | Bastogne | Belçika | Aralık 1944 |
-| 28 | Sorvella *(anı)* | Apeninler, İtalya | Eylül 1943 |
-| 29 | Kara Perşembe *(anı)* | Schweinfurt, Almanya | Ekim 1943 |
-| 30 | Meza Nehri *(anı)* | Kuzey Burma | Mayıs 1944 |
-| 31 | Kar Gecesi | Eifel, Almanya | Ocak 1945 |
-| 32 | Jet Üssü | Bavyera, Almanya | Mart 1945 |
-| 33 | Fiyort Avı | Batı Norveç kıyısı | Mart 1945 |
-| 34 | Deniz Kurdu | Kristiansand, Norveç | Nisan 1945 |
-| 35 | Skagerrak | Skagerrak Boğazı | Nisan 1945 |
-| 36 | Seeadler | Kiel, Almanya | Nisan 1945 |
-| 37 | Brunsbüttel | Elbe ağzı, Almanya | Nisan 1945 |
-| 38 | Son Perde | Berlin, Almanya | Nisan 1945 |
-| 39 | Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
+| Bölüm | Yer | Tarih |
+|---|---|---|
+| Son Eğitim | Eskişehir | Ekim 1942 |
+| Kanatlar | Eskişehir Hava Okulu | Kasım 1942 |
+| Yenice İstasyonu | Adana | Ocak 1943 |
+| Kasserine | Tunus | Şubat 1943 |
+| Casuslar Şehri | İstanbul | Temmuz 1943 |
+| Gelgit | Trakya ve Karadeniz | 1 Ağustos 1943 |
+| Troina Tepesi | Sicilya, İtalya | 5 Ağustos 1943 |
+| Chiunzi Geçidi | Salerno, İtalya | 18 Eylül 1943 |
+| İleryoz | Leros, Onikiadalar | Kasım 1943 |
+| Küçük Stalingrad | Ortona, İtalya | 25 Aralık 1943 |
+| Sömbeki Baskını | Simi, Onikiadalar | Nisan 1944 |
+| Manastır Tepesi | Monte Cassino, İtalya | Mayıs 1944 |
+| D-Günü | Normandiya, Fransa | 6 Haziran 1944 |
+| Çitler | Normandiya, Fransa | Temmuz 1944 |
+| Uçan Bombalar | Kent, İngiltere | Ağustos 1944 |
+| Kanallar | Varşova, Polonya | 1–2 Eylül 1944 |
+| Gökten İniş | Grave, Hollanda | 17 Eylül 1944 |
+| Waal Geçişi | Nijmegen, Hollanda | 20 Eylül 1944 |
+| Tel Örgü | Kleve yakını, Almanya | Ekim 1944 |
+| Doğu Treni | Westfalya, Almanya | 18 Ekim 1944 |
+| Sidi Haneish *(anı)* | Mısır | Temmuz 1942 |
+| Yüzük *(anı)* | Stalingrad, Sovyetler Birliği | Ocak 1943 |
+| Veluwe | Hollanda | 8 Kasım 1944 |
+| Kiska *(anı)* | Aleut Adaları, Alaska | Haziran 1943 |
+| Prohorovka *(anı)* | Kursk, Sovyetler Birliği | Temmuz 1943 |
+| Karlı Orman | Ardenler | Aralık 1944 |
+| Bastogne | Belçika | Aralık 1944 |
+| Sorvella *(anı)* | Apeninler, İtalya | Eylül 1943 |
+| Kara Perşembe *(anı)* | Schweinfurt, Almanya | Ekim 1943 |
+| Meza Nehri *(anı)* | Kuzey Burma | Mayıs 1944 |
+| Kar Gecesi | Eifel, Almanya | Ocak 1945 |
+| Jet Üssü | Bavyera, Almanya | Mart 1945 |
+| Fiyort Avı | Batı Norveç kıyısı | Mart 1945 |
+| Deniz Kurdu | Kristiansand, Norveç | Nisan 1945 |
+| Skagerrak | Skagerrak Boğazı | Nisan 1945 |
+| Seeadler | Kiel, Almanya | Nisan 1945 |
+| Brunsbüttel | Elbe ağzı, Almanya | Nisan 1945 |
+| Son Perde | Berlin, Almanya | Nisan 1945 |
+| Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
 
 *Anı* yazan bölümler, Cenk'in daha önce yaşadıklarıdır.
 
