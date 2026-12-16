@@ -27,6 +27,7 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 ## Oyunda neler var
 
 - **Piyade:** siper, yüzüstü yatma, yana eğilme, tırmanma, pencereden girme, sessiz baskın. Düşmanlar kanattan dolaşır, bastırma ateşi açar, takviye alır.
+- **İçeriden ya da dışarıdan:** oyun Cenk'in gözünden oynanır; istersen F ile kamerayı omzunun üstüne alıp Cenk'i koşarken, siper alırken, sürünürken, merdiven tırmanırken ve yüzerken görürsün. Nişan alınca ve dar yerlerde görüntü yine Cenk'in gözüne geçer.
 - **Keskin nişancılık:** mermi uçar ve düşer, dürbün sallanır ve nefes tutulur, uzak hedefli görevlerde dürbünün üçüncü büyütmesi açılır. Uzak vuruşlar mermi kamerasıyla izlenir, sol tıkla geçilir.
 - **Dönemin silahları:** 21 silah: Türk Mauser, M1 Garand, Springfield, Lee-Enfield, Mosin-Nagant, Gewehr 43, Thompson, MP 40, PPŞ-41, Sten, StG 44, BAR, MG 42, Luger, Walther P38, Webley, Welrod, De Lisle, pompalılar ve bazuka. Askerler de cephesine göre kendi ordusunun silahını taşır.
 - **Araçlar:** tank, uçak, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta ve uçakta içeriden ya da dışarıdan bakılır; her uçağın kokpitinde kendi dönem gösterge tablosu var.
@@ -70,6 +71,7 @@ Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa,
 | Q / X | Sola / sağa eğilme | Tab | Görevler |
 | 1 – 4, fare tekeri | Silah seçme (en çok 4 silah), dürbünde büyütme | F1 / F2 / F3 | Takıma emir |
 | F5 / F9 | Hızlı kayıt / yükleme | Esc | Menü |
+| F | Dış görünüm: Cenk'i omzunun üstünden gör (aç-kapa) | | |
 
 Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya da F11, tam ekranla pencere arasında geçer.
 
