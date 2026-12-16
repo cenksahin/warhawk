@@ -30,8 +30,8 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 - **İçeriden ya da dışarıdan:** oyun Cenk'in gözünden oynanır; istersen F ile kamerayı omzunun üstüne alıp Cenk'i koşarken, siper alırken, sürünürken, merdiven tırmanırken ve yüzerken görürsün. Nişan alınca ve dar yerlerde görüntü yine Cenk'in gözüne geçer.
 - **Keskin nişancılık:** mermi uçar ve düşer, dürbün sallanır ve nefes tutulur, uzak hedefli görevlerde dürbünün üçüncü büyütmesi açılır. Uzak vuruşlar mermi kamerasıyla izlenir, sol tıkla geçilir.
 - **Dönemin silahları:** 21 silah: Türk Mauser, M1 Garand, Springfield, Lee-Enfield, Mosin-Nagant, Gewehr 43, Thompson, MP 40, PPŞ-41, Sten, StG 44, BAR, MG 42, Luger, Walther P38, Webley, Welrod, De Lisle, pompalılar ve bazuka. Askerler de cephesine göre kendi ordusunun silahını taşır.
-- **Araçlar:** tank, uçak, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta ve uçakta içeriden ya da dışarıdan bakılır; her uçağın kokpitinde kendi dönem gösterge tablosu var.
-- **Farklı görevler:** paraşütle atlayış, hareket eden trende çatışma, denizaltıya ve savaş gemisine baskın, esir kampından kaçış, B-17'nin içinde hava savaşı.
+- **Araçlar:** tank, uçak, helikopter, cip, motosiklet, kamyon, bot ve savaş gemisi topu. Tankta, uçakta ve helikopterde içeriden ya da dışarıdan bakılır; her uçağın kokpitinde kendi dönem gösterge tablosu var.
+- **Farklı görevler:** paraşütle atlayış, hareket eden trende çatışma, denizaltıya ve savaş gemisine baskın, esir kampından kaçış, B-17'nin içinde hava savaşı, Burma ormanında ilk helikopterlerden biriyle yaralı kurtarma.
 - **Takım:** "beni izleyin", "burada bekleyin", "şurayı ateş altına alın" emirleri. Silah arkadaşını ikinci kez vurursan ya da bombayla yaralarsan görev biter, son kontrol noktasından sürersin.
 - **Üç zorluk:** Kolay, Orta, Zor. Bölümün ortasında da değiştirilebilir.
 - **Yolunu kaybettirmez:** her görevin yeri haritada adıyla yazar, ne yapılacağı adım adım anlatılır.
@@ -64,8 +64,8 @@ Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa,
 |---|---|---|---|
 | W A S D | Hareket | E | Etkileşim, araca binme |
 | Fare sol / sağ | Ateş / nişan (aç-kapa) | R | Şarjör değiştirme |
-| Shift | Koşma, dürbünde nefes tutma | G | El bombası |
-| Boşluk | Zıplama, tırmanma | V | Bıçak, kapı tekmeleme |
+| Shift | Koşma, dürbünde nefes tutma, helikopterde alçalma | G | El bombası |
+| Boşluk | Zıplama, tırmanma, helikopterde yükselme | V | Bıçak, kapı tekmeleme |
 | C | Eğilme, araçta bakış değiştirme | H | Sağlık kapsülü |
 | Z ya da Ctrl | Yüzüstü yatma | M | Harita |
 | Q / X | Sola / sağa eğilme | Tab | Görevler |
@@ -117,15 +117,16 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | 27 | Bastogne | Belçika | Aralık 1944 |
 | 28 | Sorvella *(anı)* | Apeninler, İtalya | Eylül 1943 |
 | 29 | Kara Perşembe *(anı)* | Schweinfurt, Almanya | Ekim 1943 |
-| 30 | Kar Gecesi | Eifel, Almanya | Ocak 1945 |
-| 31 | Jet Üssü | Bavyera, Almanya | Mart 1945 |
-| 32 | Fiyort Avı | Batı Norveç kıyısı | Mart 1945 |
-| 33 | Deniz Kurdu | Kristiansand, Norveç | Nisan 1945 |
-| 34 | Skagerrak | Skagerrak Boğazı | Nisan 1945 |
-| 35 | Seeadler | Kiel, Almanya | Nisan 1945 |
-| 36 | Brunsbüttel | Elbe ağzı, Almanya | Nisan 1945 |
-| 37 | Son Perde | Berlin, Almanya | Nisan 1945 |
-| 38 | Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
+| 30 | Meza Nehri *(anı)* | Kuzey Burma | Mayıs 1944 |
+| 31 | Kar Gecesi | Eifel, Almanya | Ocak 1945 |
+| 32 | Jet Üssü | Bavyera, Almanya | Mart 1945 |
+| 33 | Fiyort Avı | Batı Norveç kıyısı | Mart 1945 |
+| 34 | Deniz Kurdu | Kristiansand, Norveç | Nisan 1945 |
+| 35 | Skagerrak | Skagerrak Boğazı | Nisan 1945 |
+| 36 | Seeadler | Kiel, Almanya | Nisan 1945 |
+| 37 | Brunsbüttel | Elbe ağzı, Almanya | Nisan 1945 |
+| 38 | Son Perde | Berlin, Almanya | Nisan 1945 |
+| 39 | Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
 
 *Anı* yazan bölümler, Cenk'in daha önce yaşadıklarıdır.
 
