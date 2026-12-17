@@ -101,6 +101,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Sömbeki Baskını | Simi, Onikiadalar | Nisan 1944 |
 | Manastır Tepesi | Monte Cassino, İtalya | Mayıs 1944 |
 | D-Günü | Normandiya, Fransa | 6 Haziran 1944 |
+| Pointe du Hoc | Normandiya, Fransa | 7–8 Haziran 1944 |
 | Çitler | Normandiya, Fransa | Temmuz 1944 |
 | Uçan Bombalar | Kent, İngiltere | Ağustos 1944 |
 | Kanallar | Varşova, Polonya | 1–2 Eylül 1944 |
