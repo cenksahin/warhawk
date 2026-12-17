@@ -62,7 +62,7 @@ Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa,
 
 | Tuş | İş | Tuş | İş |
 |---|---|---|---|
-| W A S D | Hareket | E | Etkileşim, araca binme |
+| W A S D | Hareket | E | Etkileşim, araca binme, yakına düşen düşman bombasını geri atma |
 | Fare sol / sağ | Ateş / nişan (aç-kapa) | R | Şarjör değiştirme |
 | Shift | Koşma, dürbünde nefes tutma, helikopterde alçalma | G | El bombası |
 | Boşluk | Zıplama, tırmanma, helikopterde yükselme | V | Bıçak, kapı tekmeleme |
@@ -71,7 +71,8 @@ Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa,
 | Q / X | Sola / sağa eğilme | Tab | Görevler |
 | 1 – 4, fare tekeri | Silah seçme (en çok 4 silah), dürbünde büyütme | F1 / F2 / F3 | Takıma emir |
 | F5 / F9 | Hızlı kayıt / yükleme | Esc | Menü |
-| F | Dış görünüm: Cenk'i omzunun üstünden gör (aç-kapa) | | |
+| F | Dış görünüm: Cenk'i omzunun üstünden gör (aç-kapa) | T | Sis bombası (düşman sisin içini göremez) |
+| L | El feneri (aç-kapa) | | |
 
 Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya da F11, tam ekranla pencere arasında geçer.
 
