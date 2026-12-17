@@ -10,9 +10,9 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 İndirdikten sonra dosyayı yeni, boş bir klasöre taşı ve oyunu her zaman oradan aç. Ayrıntısı aşağıda, **[Nasıl oynanır](#nasıl-oynanır)** bölümünde.
 
-[![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/3f68XnACN3k)
+[![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/IfP4LkXF0oc)
 
-**[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/3f68XnACN3k)**
+**[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/IfP4LkXF0oc)**
 
 Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımda: **[youtube.com/@cenksahintr](https://www.youtube.com/@cenksahintr)**
 
