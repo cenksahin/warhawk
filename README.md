@@ -12,6 +12,8 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 **[🛒 Microsoft Store'dan kur](https://apps.microsoft.com/detail/9PFN70F9LVDJ)**: Windows uyarısı çıkmaz, güncellemeler Store'dan kendiliğinden gelir. Store'daki sürüm Microsoft'un incelemesinden sonra yenilendiği için bu sayfadakinden birkaç gün geride kalabilir.
 
+[![Microsoft Store'da "the war hawk" araması: The War Hawk, Oyun · Atıcı, Ücretsiz](gorseller/microsoft-store.png)](https://apps.microsoft.com/detail/9PFN70F9LVDJ)
+
 [![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/IfP4LkXF0oc)
 
 **[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/IfP4LkXF0oc)**
