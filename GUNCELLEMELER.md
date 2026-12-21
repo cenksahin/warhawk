@@ -6,7 +6,13 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 21.12.2026 itibarıyla toplam **82 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 21.12.2026 itibarıyla toplam **83 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.70 (21.12.2026)
+
+- Yeni bölüm: **Tank Avcısı** (Köln, 6 Mart 1945). Kar Gecesi'nin ardında, Jet Üssü'nden önce. Ankara'dan emir beklerken gözlemci olarak Çavuş Mancuso'nun bazuka ekibine katılırsın; yıkık şehrin sokaklarında elindeki tek ağır silah bazukadır. Volkssturm barikatını temizler, Panzer IV'ü arka avludan dolanıp yandan vurur, istasyonun önündeki makineli yuvasını ve StuG'u susturursun; Almanlar Hohenzollern Köprüsü'nü gözünün önünde havaya uçurur. Katedral meydanında bir Panther Sherman'ı vurunca yaralı tankçıyı sırtında sıhhiyeciye taşır, Panther'i koruyan piyadeyi temizler ve bir roketle kulesini kendine çevirirsin: ara sokakta saklanan Pershing gerisini halleder.
+- Jet Üssü ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Tank Avcısı, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
+- Dışarıdan bakışta (F) Cenk yük taşırken artık doğru tutuyor: sırtındaki yaralıyı iki eliyle omzunda (Bastogne), sandığı ve su kovasını elinde sapından (Hürtgen Ormanı, Brest Kalesi). Önceden silahı elinde görünüyor, kolları yükten ayrı duruyordu.
 
 ## 1.1.69 (21.12.2026)
 
