@@ -22,6 +22,25 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımda: **[youtube.com/@cenksahintr](https://www.youtube.com/@cenksahintr)**
 
+<!-- guncellemeler:bas -->
+## Güncellemeler
+
+Son sürüm **1.1.69** (21.12.2026). Oyun GitHub'dan 21.12.2026 itibarıyla toplam **82 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+<details>
+<summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
+
+- Yeni bölüm: **Hürtgen Ormanı** (6-8 Aralık 1944). Prohorovka anısının ardında, Karlı Orman'dan önce. Sis, mayın ve ağaç patlamalarıyla dolu ladin ormanında Teğmen Lomell'in Korucularıyla ilerlersin: beyaz şeritli yoldan devrik ladinlerin kapattığı geçide yürür, kabarmış toprakları süngüyle yoklayıp tahta kutu mayınları işaretlersin. Alman topçusu ağaçların tepesini dövünce yere yatmak korumaz, kütük örtülü bir sipere girmen gerekir. Kütük sığınakları ve Siegfried Hattı'nın beton sığınağını temizler, açık tarlayı koşarak geçer, Tepe 400'ü alıp topçu ateşi ve karşı saldırılar altında tutarsın.
+- Karlı Orman ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Hürtgen, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
+- Çavuş Hollis'in artık kendine ait bir sesi var (Pointe du Hoc ve Hürtgen).
+- Karlı Orman'da dalları yüksekten başlayan çamların gölgesi artık ağacın kendi biçimine uyuyor (önceden gövdenin dalsız alt kısmı da gölgede dallı görünüyordu).
+- Eğitim kampında ve D-Günü'nde açık duran beton sığınak kapılarının kanadının içinden geçilebiliyordu. Artık kanat katı.
+
+</details>
+
+**[📋 Bütün güncellemeler: hangi sürümde neler geldi](GUNCELLEMELER.md)**
+<!-- guncellemeler:son -->
+
 ## Hikâye
 
 ![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
