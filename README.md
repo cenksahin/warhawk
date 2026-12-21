@@ -147,6 +147,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Kara Perşembe *(anı)* | Schweinfurt, Almanya | Ekim 1943 |
 | Meza Nehri *(anı)* | Kuzey Burma | Mayıs 1944 |
 | Kar Gecesi | Eifel, Almanya | Ocak 1945 |
+| Tank Avcısı | Köln, Almanya | 6 Mart 1945 |
 | Jet Üssü | Bavyera, Almanya | Mart 1945 |
 | Fiyort Avı | Batı Norveç kıyısı | Mart 1945 |
 | Deniz Kurdu | Kristiansand, Norveç | Nisan 1945 |
