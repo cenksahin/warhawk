@@ -1,0 +1,305 @@
+# The War Hawk · Güncellemeler
+
+Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adları geçer.*
+
+**[⬇ Son sürümü indir (Windows)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Microsoft Store](https://apps.microsoft.com/detail/9PFN70F9LVDJ) · [Tanıtım sayfası](README.md)
+
+Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
+
+Oyun GitHub'dan 21.12.2026 itibarıyla toplam **82 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.69 (21.12.2026)
+
+- Yeni bölüm: **Hürtgen Ormanı** (6-8 Aralık 1944). Prohorovka anısının ardında, Karlı Orman'dan önce. Sis, mayın ve ağaç patlamalarıyla dolu ladin ormanında Teğmen Lomell'in Korucularıyla ilerlersin: beyaz şeritli yoldan devrik ladinlerin kapattığı geçide yürür, kabarmış toprakları süngüyle yoklayıp tahta kutu mayınları işaretlersin. Alman topçusu ağaçların tepesini dövünce yere yatmak korumaz, kütük örtülü bir sipere girmen gerekir. Kütük sığınakları ve Siegfried Hattı'nın beton sığınağını temizler, açık tarlayı koşarak geçer, Tepe 400'ü alıp topçu ateşi ve karşı saldırılar altında tutarsın.
+- Karlı Orman ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Hürtgen, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
+- Çavuş Hollis'in artık kendine ait bir sesi var (Pointe du Hoc ve Hürtgen).
+- Karlı Orman'da dalları yüksekten başlayan çamların gölgesi artık ağacın kendi biçimine uyuyor (önceden gövdenin dalsız alt kısmı da gölgede dallı görünüyordu).
+- Eğitim kampında ve D-Günü'nde açık duran beton sığınak kapılarının kanadının içinden geçilebiliyordu. Artık kanat katı.
+
+## 1.1.67 (21.12.2026)
+
+- Yeni bölüm: **Brest Kalesi** (anı, 22-24 Haziran 1941). Tel Örgü'nün ardında: doğuya giden yük vagonunun karanlığında Cenk, Almanların Sovyetler Birliği'ne saldırdığı ilk sabahı hatırlar. Kışla odasında uyanır; Terespol Kapısı'nı Teğmen Kijevatov'la tutar, kulübe dönmüş eski kiliseyi Komiser Fomin'le temizler, Holm Kapısı'ndan giren tanka demet bomba bağlar, gece karşı kıyıdaki makinelinin fişek ışığında nehre inip yaralılara su taşır, Stuka akınında tonozun altına sığınır, son gece Yüzbaşı Zubaçov'la köprüden yarıp çıkar.
+- Doğu Treni ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden bir sıra kayar. Brest Kalesi'ni oynamadıysan Bölüm Seç'te "Yeni bölüm" olarak açık durur.
+- Sovyet ve İngiliz askerlerinin sürgülü tüfekleri (Mosin, Lee-Enfield) artık Amerikan Garand tüfeği gibi değil, kendi sesleriyle ateş ediyor.
+- Yerinde beklemesi söylenen dost askerler artık uzaktaki patlamaların ya da gözden kaybolan düşmanın peşine düşüp mevzisini bırakmıyor; sesin geldiği yöne dönüp yerinde kalıyor.
+- Brifingde, yükleme ekranı ipuçlarında ve ilk yara uyarısında yaraların sonraki bölüme taşındığı yazıyordu. Bu bilgi yanlıştı: her bölüme yarasız ve tam canla başlarsın. Yazılar düzeltildi.
+
+## 1.1.65 (20.12.2026)
+
+- Kara Perşembe: Düşman avcı uçakları artık bekletmiyor. Dalga başlayınca birkaç saniyede menzile giriyorlar (eskiden 10-18 saniye), ıskaladığın avcı kısa sürede yeniden saldırıya dönüyor. Roketli Bf 110'lar atış yerlerine çok daha çabuk varıyor. Dalganın son avcıları kafiledeki başka uçaklara değil, hep senin uçağına saldırıyor; dalga boşuna uzamıyor. Tüfek menzilindeki hızları değişmedi, nişan alma süren aynı.
+
+## 1.1.64 (20.12.2026)
+
+- Kara Perşembe: Makineli tüfeklerin başında ekranda iki halka görünüyor, nişan birbirine karışıyordu. Artık yalnız tüfeğin kendi halka gezi var ve ekranın tam ortasında duruyor: arpacığı halkanın ortasına getirip ateş et, mermi oraya gider.
+- Kara Perşembe: Kuyruk tüfeklerinde üç halka görünüyordu. Artık iki tüfeğin ortasında tek nişangâh var.
+- Kara Perşembe: Telsiz odası tüfeğinin başında tavandaki kapak açıklığı kapkara görünüyordu. Artık gökyüzü ve gelen avcı uçakları görünüyor, gez de tam göz hizasında.
+- Eski bölümlerde bazı evlerin üst kat pencerelerinde gizli düşman nişancılar ve makineliler var: Troina, Ortona, Varşova, Grave, Nijmegen, Stalingrad, Ardenler, Bastogne ve Berlin. Sokaklarda ilerlerken pencerelere dikkat et.
+
+## 1.1.63 (20.12.2026)
+
+- Meza Nehri (helikopter): Pervane ağaca çarpınca helikopter düşüp patlıyor, son kayda dönülüyor. Ağaçların arasından çarpmadan geçilemiyor.
+- Meza Nehri: Yükselme tuşu (Space) bırakılınca helikopter kendiliğinden alçalıyor.
+- Meza Nehri: Sedyeyi taşıyan askerler helikopterin çevresinde dolaşmadan, en kısa yoldan yaralıyı bindiriyor.
+- Meza Nehri: Ormanlarda daha çok Japon askeri var. Ortalık boşalınca yeni dalga beklemeden geliyor.
+- Kar Gecesi: Korucu evinin savunması, süre dolsa da bütün düşmanlar temizlenmeden bitmiyor.
+
+## 1.1.62 (20.12.2026)
+
+- Pointe du Hoc: Kayalıkların kenarında daha çok Alman askeri var. Uçaksavara giden yolda çukurlarda saklanan askerler bekliyor.
+- Pointe du Hoc: Bazı çukurlarda gizli mayın var. Mayın tarlaları "ACHTUNG MINEN" levhalarıyla işaretli.
+- Pointe du Hoc: Havan saldırısından sonra komutan telsizden konuşuyor. Gece hattında sağlık kapsülleri var.
+- Pointe du Hoc: Gündüz ışığı düzeltildi.
+
+## 1.1.61 (20.12.2026)
+
+- Fişekler gerçekçi: havaya yükselip tutuşuyor, süzülürken sönüyor.
+- Bastogne ve Sorvella'da eski bir kayıtla açılınca bazı eşyaların ve askerlerin karışması düzeltildi.
+
+## 1.1.60 (20.12.2026)
+
+- Bütün bölümlerde sahne artık son hedef düşünce değil, gelen takviyeler de dahil bütün düşmanlar temizlenince geçiyor; "son düşman" göstergesi onları da gösteriyor.
+- Bastogne: Bölüm uzak hedeflerle açılıyor; siperde, Brooks'un yanında dürbünlü Springfield tüfeği duruyor.
+- Bastogne: Havadan atılan kırmızı kapları açınca sen de şarjör ve el bombası alıyorsun; ekip "Şimdi tam donanmayız!" diyor.
+- Bastogne: Mayınlar kavşaktaki sahra masasından alınıp kuruluyor.
+- Bastogne: Yaralılar sargılı ve kanlı, acı içinde görünüyor. Sırtlanan yaralı ağır adımlarla ambulansa taşınıyor; yük sırttayken koşulmuyor, ateş edilmiyor.
+- Sorvella: Teras temizlenmeden otelin ana kapısı açılmıyor; görevler sırayla ilerliyor, hepsi birden geçmiyor.
+- Sorvella: Teleferik istasyonunu sekiz nöbetçi koruyor. Kabindeki askerler kapıdan birer birer iniyor, yoktan belirmiyor.
+- Sorvella: Kaçış uçağının (Storch) silahı yok; görev yazısı ve konuşmalar kaçarak inileceğini söylüyor.
+
+## 1.1.59 (20.12.2026)
+
+- Kara Perşembe: Makineli tüfeklerin başında görüş daha geniş; aşağı bakınca tüfek ekranı kapatmıyor.
+- Kara Perşembe: Düşman uçakları sarı elmas yerine kırmızı köşe çerçevesiyle gösteriliyor. Ekranın dışındaki hedef uçak için kenarda ok, önde nereye ateş edileceğini gösteren halka var.
+- Kara Perşembe: Dalgalarda daha çok düşman uçağı var. Uçakların bir kısmını sen düşürmeden dalga bitmiyor; yalnız öbür nişancılar vurunca görev geçmiyor.
+- Kara Perşembe: İz mermileri kare kare kırılmadan, yumuşak bir ışık şeridi olarak uçuyor.
+- Kara Perşembe: Üst taretin kubbe çerçeveleri artık nişan yerini kapatmıyor.
+- Kara Perşembe: Nişancılar vurulan ama düşmeyen uçağı sana gösteriyor; Bf 110'lar beklenirken uyarı geliyor.
+- Kara Perşembe: Buruna geçişte görev yazısı doğru tuşu (Ctrl ya da Z ile sürünme) söylüyor.
+- Kara Perşembe: Yangın söndürürken elde söndürücü görünüyor. Yaralı Ruiz duvara yaslı oturuyor, bacağı görünüyor.
+
+## 1.1.58 (20.12.2026)
+
+- Kara Perşembe: Bel tüfeklerinden telsiz odasına geçilemiyordu, üst taretin halkası ve boruları kapıyı kapatıyordu. Geçit açıldı, görev yapılabiliyor.
+
+## 1.1.57 (19.12.2026)
+
+- Cenk'in gözleri ela, saçı kumral; boyu 1,85 m, yapısı ince. Dış görünümde ve film sahnelerinde öbür askerlerden uzun görünüyor.
+
+## 1.1.56 (19.12.2026)
+
+- Yüz ifadeleri: askerler vurulunca acıyla yüzünü buruşturuyor, bağırırken kaşlarını çatıp ağzını açıyor, nişan alırken gözünü kısıyor. Ölürken yüzü önce kasılıyor, sonra gevşiyor.
+- Cenk'in dış görünümünde de yüz ifadeleri var.
+- Yüzlerde ten daha gerçekçi: alında ve burunda hafif parlaklık; burunda, yanaklarda ve kulaklarda kızarıklık.
+
+## 1.1.55 (19.12.2026)
+
+- Bastogne: Bazuka roketi bitince tanklar yok edilemiyor, bölüm geçilemiyordu. Atma bölgesinde, Marvie kavşağında ve Hemroulle'de tükenmeyen cephane yığınları var (roket, bazuka, el bombası); haritada "Cephane yığını" olarak görünüyor.
+
+## 1.1.54 (19.12.2026)
+
+- Askerlerin ve dış görünümde Cenk'in yürüyüşü, koşusu, çömelerek yürüyüşü ve bekleyişi gerçek insan hareket kayıtlarından. Bacaklar gidilen yöne dönüyor, geri geri yürürken adımlar tersine işliyor.
+- Çatışmada yana ya da geri koşan asker gittiği yöne dönüyor.
+
+## 1.1.53 (19.12.2026)
+
+- Askerlerin iskeletine boyun, köprücük ve ayak kemikleri eklendi: baş boyunla dönüyor, kol kalkınca omuz da kalkıyor, ayak tabanı adımda yere basıyor.
+
+## 1.1.52 (19.12.2026)
+
+- Karlı Orman: Köy yolunda nöbetçi parola soruyor.
+- Karlı Orman: Orman kenarındaki çamlarda gizlenmiş keskin nişancılar ve bir makineli var.
+- Karlı Orman: Bazukanın yanında tükenmeyen bir cephane yığını var; haritada sandık simgesiyle görünüyor.
+- Karlı Orman: Kral Tiger görev alanının içinden gelip durmadan ilerliyor, gelmesini beklemek gerekmiyor.
+- Karlı Orman: Kavşağı tutarken Alman tankını yok etmenin şart olmadığı yazıyor; kavşak tutulunca saldıranlar çekiliyor.
+- Karlı Orman: Brooks'a dönerken telsizden siper alarak ilerleme uyarısı geliyor.
+
+## 1.1.51 (19.12.2026)
+
+- Prohorovka: Tankta dürbünle nişan alırken yanıltan beyaz halka kalktı; mermi her zaman dürbünün ok ucuna gidiyor.
+- Prohorovka: Hasarlı T-34'ün sürücü kapağı gerçekten açılıyor, içerideki tankçılar dışarı çıkıyor.
+- Prohorovka: Meydandaki son hedef düşmeden yeni tanklar gelmiyor; bölüm çatışma sürerken bitmiyor.
+
+## 1.1.50 (19.12.2026)
+
+- Ölüm ve vurulma daha gerçekçi: vurulan asker vuruşun yönüyle sarsılıyor, dizleri boşalıp yığılıyor, sonra gövdesi fizikle düşüyor (merdivenden yuvarlanıyor, damdan düşüyor, duvara çarpıyor).
+- Kaydı yükleyince ölü askerler aynı duruşta, yerinde.
+
+## 1.1.49 (19.12.2026)
+
+- Casuslar Şehri: Galata baştan kuruldu: bitişik, 1-5 katlı apartmanlar, dar sokaklar, kahvehane, taş han, Galata Kulesi, Türkçe tabelalar ve sokak levhaları, duvar fenerleri.
+
+## 1.1.47 (19.12.2026)
+
+- Son Perde (Berlin): Wilhelmstraße ve çevresindeki sokaklar bitişik, çok katlı binalarla yeniden kuruldu.
+
+## 1.1.46 (19.12.2026)
+
+- Bastogne: Kasabanın merkezi, Grand-Place'ı çevreleyen bitişik evlerle yeniden kuruldu.
+- Bütün bölümlerde evlerin iç merdiveni yenilendi: önünden rahatça çıkılıyor, korkuluğu var.
+- Yenice İstasyonu: Perona basamaklar kondu, artık tırmanmadan çıkılıyor.
+
+## 1.1.45 (19.12.2026)
+
+- Yüzük (Stalingrad): Kentin sokakları bitişik, 3-5 katlı, yarısı yıkık evlerle yeniden kuruldu; Rusça tabelalar ve sokak levhaları.
+
+## 1.1.44 (19.12.2026)
+
+- Kanallar (Varşova): Eski Şehir dar sokaklarıyla yeniden kuruldu (Freta, Podwale, Długa, Krasiński Meydanı): bitişik, 3-5 katlı, yarısı yıkık evler, Lehçe tabelalar, sokak barikatları.
+
+## 1.1.43 (18.12.2026)
+
+- Troina Tepesi: Kasaba bitişik taş evler ve dar sokaklarla yeniden kuruldu; Chiesa Madre kilisesi ve burçlu kapı var.
+
+## 1.1.42 (18.12.2026)
+
+- Gerçekçi deniz: denizli bölümlerde dalgalar, çırpıntı, kıyı köpüğü ve dalga sırtından geçen ışık yenilendi. Derin su koyu, her bölümün suyu kendi renginde; nehirlerde yansıma var.
+
+## 1.1.41 (18.12.2026)
+
+- Sağlık kapsülünü içince Cenk'in sözü yere, havaya ve duruma göre değişiyor; çatışmanın ortasında başka şeyler söylüyor.
+- Çatışma bitince hep aynı söz söylenmiyor ("Temizledik", "Kimse kalmadı" gibi).
+
+## 1.1.40 (18.12.2026)
+
+- Araçta yaralanma: tank, uçak ya da helikopter yok olunca Cenk yara alıyor. Yara 5/5'e varınca uyarı çıkıyor; araç yine yok olursa sağlık kapsülü varsa içiliyor, yoksa son kayda dönülüyor.
+- Prohorovka: Geçitte son Alman tankı takılıp kalmıyor, sana yaklaşıyor. Panther'ler yerinde durmuyor, yer değiştiriyor.
+- Tanklar bir yere takılınca geri vitese alıp yanından dolaşıyor.
+
+## 1.1.39 (18.12.2026)
+
+- Kiska: Bota E ile atlanıyor; botun tuşları ekranın üst ortasında yazıyor.
+- Kiska: Projektöre yakalanan botu yanındaki makineli gerçekten vuruyor. Alarm çalınca botun içinden ateş edebiliyorsun; gemiye ip merdivenden E ile tırmanılıyor.
+- Kiska: Deniz uçağı rampasında muhafızlar hangardan koşarak geliyor. Dönüşte kıyıdaki mevzilerle çatışıyorsun, bottaki askerler karşılık veriyor.
+
+## 1.1.38 (18.12.2026)
+
+- Veluwe: Pusuda ekip ağaçların arkasında çömelerek, gizli bekliyor.
+- Veluwe: Kulübedeki konuşmayı E ile sen başlatıyorsun; bölüm konuşma bitince bitiyor.
+
+## 1.1.37 (18.12.2026)
+
+- Yüzük: Bölüm önce hikâyeyle açılıyor, çatışma sonra başlıyor. Sis bombasının atılışı görünüyor, dalgalar siperde bekleniyor, hedef yazısı "Evdeki düşman" diyor.
+- Bütün bölümlerde düşman dalgaları senin gördüğün yerde birden belirmiyor; görmediğin yerde ya da evlerden çıkıyor.
+
+## 1.1.36 (18.12.2026)
+
+- Sidi Haneish: Park yerinde cipten E ile iniliyor. Uçakların çevresinde daha çok nöbetçi var; bekleme yerinde cipler çalıların arasında gizli.
+- Sidi Haneish: Uçaksavarlara giderken U dönüşü erken yapılıyor, dönüş yolunda komutan konuşuyor.
+- Sidi Haneish: Arka makineliye E ile ya da kısa sürede kendiliğinden geçiliyor, geçişte görüntü kararıp açılıyor. Kamuflajlı cipe kendin yürüyorsun.
+- Sidi Haneish: Sürüşte ön makinelinin dönüşü daraltıldı, görüntü cipin içinden geçmiyor. Stuka saldırısında konuşmalar ve uyarılar var.
+
+## 1.1.35 (18.12.2026)
+
+- Küçük Stalingrad (Ortona): Kasaba baştan kuruldu: bitişik nizam sokaklar, taş balkonlar, dükkân tabelaları, sokak levhaları, döşenmiş odalar; kasabanın doğu yarısı, çınarlı park ve kale sokağı eklendi.
+- Küçük Stalingrad: Bölümün başında karargâha varmadan vuruluyordun; Almanlar artık erken uyanmıyor.
+- Bölüm Seç: Araya eklenen ve henüz oynamadığın bölüm "Tamamlandı" değil, "Yeni bölüm · henüz oynamadın" yazıyor.
+
+## 1.1.32 (18.12.2026)
+
+- Nişan alınca gez ve arpacık büyüyor; delikli gezlerde hedef deliğin içinde açıkça görünüyor. Sten'in gez deliği büyüdü, Garand'ın gezi yenilendi.
+- Görev yazılarında geçen "SS" ve "Blockstelle" artık açıklamalı.
+
+## 1.1.30 (18.12.2026)
+
+- Tel kesilirken elde tel makası görünüyor. Evlerin bir kısmında cephane var.
+- Waal Geçişi: Patlayıcıların önünde kum torbası ve nöbetçi var.
+- Tel Örgü: Pencereler açık; devriyeye göre "Bekle / Şimdi" uyarısı çıkıyor, kapı sessiz açılıyor, silah askısı iki bölmeli; rampada düşman önünde birden belirmiyor.
+- Doğu Treni: Trenden düşünce ölüm ekranı çıkıyor. Atlayış E'ye basmadan yapılıyor, atlama yerinden önce uyarı geliyor.
+- Sidi Haneish: Gizlenirken ateş edersen uyarı geliyor, düşman fark ederse görevin başına dönülüyor.
+
+## 1.1.29 (17.12.2026)
+
+- Varsayılan görüş açısı 45° (en dar ayar): mekânlar ve insanlar daha büyük ve yakın görünüyor. Araçlardaki görüş de buna göre. Görüş açısını hiç değiştirmediysen kendiliğinden 45°'ye geçer, kendi seçtiğin açıya dokunulmaz.
+
+## 1.1.28 (17.12.2026)
+
+- Düğmelerdeki yazılar ortalandı.
+- Oyun Hakkında'dan Emeği Geçenler düğmesi kalktı (ana menüde var).
+- Bölüm Seç: Oynamadığın bölümler adı, tarihi ve yeriyle kilitli kart olarak görünüyor; ekran açılınca bulunduğun bölüme kayıyor.
+
+## 1.1.24 (17.12.2026)
+
+- Ölünce son kayda dönülüyor: F5, elle kayıt, kontrol noktası ya da güvenli anda alınan otomatik kayıt, hangisi en yeniyse. Dönülen kayıt ekranda yazıyor. Görev başarısız olursa görevin başından başlanıyor; otomatik kayıtlar kontrol noktalarını silmiyor.
+
+## 1.1.23 (17.12.2026)
+
+- Görüş açısı ayarı Ayarlar'da Görüntü sekmesinde de var (Oynanış sekmesindekiyle aynı ayar).
+
+## 1.1.22 (17.12.2026)
+
+- Yeni bölüm: **Pointe du Hoc** (Normandiya, 7-8 Haziran 1944). D-Günü'nün ardında: Korucularla uçuruma ip merdivenle tırmanır, tepedeki uçaksavarı susturur, havan mevzisini temizler, gece daralan hattı sabaha kadar tutarsın.
+- Çitler ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz, açılışta kendiliğinden yeni sıraya geçer.
+
+## 1.1.20 (17.12.2026)
+
+- Görev sırasındaki konuşmalar seni durdurmuyor: komutan konuşurken yürüyüp ateş edebilirsin. Durup dinlemek yalnız bölüm sonunda ve yanına gidip E ile konuştuğun kişide.
+- Her bölüm tam canla ve yarasız başlıyor; can görev aralarında dolmuyor.
+- Esc menüsünde ve haritada yalnız müzik çalıyor.
+- Yakına düşen düşman bombası E ile geri atılabiliyor. Şarjör azalınca uyarı geliyor; yedek varsa şarjör her duruşta kendiliğinden değişiyor.
+- El feneri (L) ve sis bombası (T) eklendi.
+- Alman askerleri kendi tüfekleriyle (Kar98k) savaşıyor.
+- Mermi kamerası yeniden kuruldu: merminin uçuşu ve hedefe saplanışı daha gerçekçi.
+- Sömbeki Baskını'nda kayıkla kaçış film sahnesi; Manastır Tepesi'nde sakin başlangıç ve StuG'a patlayıcı; D-Günü'nde koşan erler ve tel örgüyü açan Bangalore patlayıcısı; Çitler'de duvarı delen patlama ve kapanış sahnesi; Uçan Bombalar'da S-bot ve Ju 88 keşif görevleri; Gökten İniş'te tek tuşla atlama ve daha çok Alman askeri.
+- Prohorovka: Tank toprağa gömülmüyor.
+
+## 1.1.19 (17.12.2026)
+
+- Oyun Microsoft Store'dan kurulduğunu tanıyor: Store kopyasında güncellemeler Store'dan geliyor, kayıtlar Windows'un kullanıcı klasöründe duruyor.
+
+## 1.1.18 (17.12.2026)
+
+- Görüş açısı daraltıldı (75°'den 55°'ye): mekânlar ve insanlar oyuncak gibi küçük görünmüyor. Eldeki silah ve kollar daha büyük ve yakın.
+
+## 1.1.16 – 1.1.17 (17.12.2026)
+
+- Mermi kamerası: mermi bir duvara ya da sipere çarpacaksa kamera açılmıyor; ağır çekimde dünya mermiyle aynı hızda akıyor.
+
+## 1.1.15 (16.12.2026)
+
+- Brunsbüttel: Kilit başındaki çökük yerler ve içinden geçilen yapılar düzeltildi. Rıhtımdaki tekneler suya ve rıhtıma doğru oturuyor.
+
+## 1.1.14 (16.12.2026)
+
+- Görev eşyalarının yerinde (patlayıcı konacak yer, alınacak belge) yanıp sönen ışık var; bütün bölümlerde.
+- Kiska: Denize düşünce merdivene tutunup çıkılıyor; botun içi su dolmuş gibi görünmüyor.
+- Ana menüde "Güncellemeleri Denetle" düğmesi.
+
+## 1.1.13 (16.12.2026)
+
+- Bölüm Seç, Kayıtlı Oyunlar ve Tarih Arşivi ekrana sığıyor, altta kaydırma çubuğu çıkmıyor.
+
+## 1.1.12 (16.12.2026)
+
+- Ölüm ve yara efektleri daha gerçekçi: kurşun yarası üniformada delik ve sızan leke olarak görünüyor.
+- Ayarlar'da "Silahı sol elde tut" seçeneği (solaklar için).
+- Son bölümün sonuna yeni bir film sahnesi eklendi.
+
+## 1.1.11 (16.12.2026)
+
+- Yeni sürüm uyarısı oyun açılır açılmaz çıkıyor.
+
+## 1.1.10 (16.12.2026)
+
+- Pencere büyütülüp küçültülse de oran 16:9 kalıyor.
+- Tuş takılı kalıp Cenk'in kendi kendine yürümesi ya da ateş etmesi düzeltildi.
+- Sidi Haneish: Cipin içinden geçilmiyor.
+
+## 1.1.9 (16.12.2026)
+
+- Yeni bölüm: **Meza Nehri** (anı, Kuzey Burma, Mayıs 1944): Burma ormanında ilk helikopterlerden biriyle yaralı kurtarırsın.
+
+## 1.1.8 (16.12.2026)
+
+- F tuşuyla dış görünüm: kamera Cenk'in omzunun arkasına çıkar, Cenk'i koşarken, siper alırken ve sürünürken görürsün. Yeniden F ile gözüne dönülür.
+
+## 1.1.3 – 1.1.7 (14-15.12.2026)
+
+- Oyun GitHub'da yayınlandı.
+- Dönemin silahları eklendi: PPŞ-41, Sten, StG 44, Mosin-Nagant, Lee-Enfield, Gewehr 43, MG 42, Luger, Webley.
+- Oyun açılır açılmaz açılış görseli görünüyor (eskiden birkaç saniye kara ekran kalıyordu).
+- Oyun açılışta yeni sürüm olup olmadığına bakıyor, varsa ana menüde haber veriyor (1.1.6).
+- Görüntü iyileştirmeleri (1.1.7): gerçekçi çadırlar ve çalılar, sığ suda ve kıyıda doğal görünüm, Tunus'ta kum ve ot renkleri, Ardenler'de karın rengi ve sis.
+
+---
+
+Oyunu Godot Engine ile, yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım. Fikir, tasarım ve yönlendirme bana ait.
