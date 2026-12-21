@@ -2,11 +2,11 @@
 
 Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adları geçer.*
 
-**[⬇ Son sürümü indir (Windows)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Microsoft Store](https://apps.microsoft.com/detail/9PFN70F9LVDJ) · [Tanıtım sayfası](README.md)
+**[⬇ Son sürümü indir (Windows)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Microsoft Store](https://apps.microsoft.com/detail/9PFN70F9LVDJ?cid=github_sayfa) · [Tanıtım sayfası](README.md)
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 21.12.2026 itibarıyla toplam **83 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 21.12.2026 itibarıyla toplam **84 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 ## 1.1.70 (21.12.2026)
 
