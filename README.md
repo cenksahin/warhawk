@@ -10,9 +10,9 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 İndirdikten sonra dosyayı yeni, boş bir klasöre taşı ve oyunu her zaman oradan aç. Ayrıntısı aşağıda, **[Nasıl oynanır](#nasıl-oynanır)** bölümünde.
 
-**[🛒 Microsoft Store'dan kur](https://apps.microsoft.com/detail/9PFN70F9LVDJ)**: Windows uyarısı çıkmaz, güncellemeler Store'dan kendiliğinden gelir. Store'daki sürüm Microsoft'un incelemesinden sonra yenilendiği için bu sayfadakinden birkaç gün geride kalabilir.
+**[🛒 Microsoft Store'dan kur](https://apps.microsoft.com/detail/9PFN70F9LVDJ?cid=github_sayfa)**: Windows uyarısı çıkmaz, güncellemeler Store'dan kendiliğinden gelir. Store'daki sürüm Microsoft'un incelemesinden sonra yenilendiği için bu sayfadakinden birkaç gün geride kalabilir.
 
-[![Microsoft Store'da "the war hawk" araması: The War Hawk, Oyun · Atıcı, Ücretsiz](gorseller/microsoft-store.png)](https://apps.microsoft.com/detail/9PFN70F9LVDJ)
+[![Microsoft Store'da "the war hawk" araması: The War Hawk, Oyun · Atıcı, Ücretsiz](gorseller/microsoft-store.png)](https://apps.microsoft.com/detail/9PFN70F9LVDJ?cid=github_sayfa)
 
 **[▶ Store'dan kurulumu izle (YouTube, 40 sn)](https://youtu.be/90J8Zs-reH4)**
 
@@ -79,7 +79,7 @@ Kayıtlar, oyunun yanında oluşan `kayitlar` klasöründe durur. Bu yüzden oyu
 
 Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa, 1.1.6 ve sonrası): yeni sürüm yayındaysa ana menüde haber verir, **İndirme sayfasını aç** düğmesi bu sayfayı açar.
 
-**[Microsoft Store'dan](https://apps.microsoft.com/detail/9PFN70F9LVDJ) kurduysan** yukarıdaki adımlar gerekmez: oyunu Başlat menüsünden aç. Kayıtlar Windows'un kullanıcı klasöründe durur, güncellemeler Store'dan gelir.
+**[Microsoft Store'dan](https://apps.microsoft.com/detail/9PFN70F9LVDJ?cid=github_sayfa) kurduysan** yukarıdaki adımlar gerekmez: oyunu Başlat menüsünden aç. Kayıtlar Windows'un kullanıcı klasöründe durur, güncellemeler Store'dan gelir.
 
 > **Windows uyarısı:** Oyun dijital olarak imzalı değildir, bu yüzden Windows "Kişisel bilgisayarınızı korudu" uyarısını gösterebilir. Dosyayı bu sayfadan indirdiysen **Ek bilgi → Yine de çalıştır** ile açabilirsin. Microsoft Store'dan kurarsan bu uyarı çıkmaz.
 
