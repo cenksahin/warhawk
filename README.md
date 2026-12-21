@@ -25,16 +25,14 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.69** (21.12.2026). Oyun GitHub'dan 21.12.2026 itibarıyla toplam **82 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.70** (21.12.2026). Oyun GitHub'dan 21.12.2026 itibarıyla toplam **83 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni bölüm: **Hürtgen Ormanı** (6-8 Aralık 1944). Prohorovka anısının ardında, Karlı Orman'dan önce. Sis, mayın ve ağaç patlamalarıyla dolu ladin ormanında Teğmen Lomell'in Korucularıyla ilerlersin: beyaz şeritli yoldan devrik ladinlerin kapattığı geçide yürür, kabarmış toprakları süngüyle yoklayıp tahta kutu mayınları işaretlersin. Alman topçusu ağaçların tepesini dövünce yere yatmak korumaz, kütük örtülü bir sipere girmen gerekir. Kütük sığınakları ve Siegfried Hattı'nın beton sığınağını temizler, açık tarlayı koşarak geçer, Tepe 400'ü alıp topçu ateşi ve karşı saldırılar altında tutarsın.
-- Karlı Orman ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Hürtgen, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
-- Çavuş Hollis'in artık kendine ait bir sesi var (Pointe du Hoc ve Hürtgen).
-- Karlı Orman'da dalları yüksekten başlayan çamların gölgesi artık ağacın kendi biçimine uyuyor (önceden gövdenin dalsız alt kısmı da gölgede dallı görünüyordu).
-- Eğitim kampında ve D-Günü'nde açık duran beton sığınak kapılarının kanadının içinden geçilebiliyordu. Artık kanat katı.
+- Yeni bölüm: **Tank Avcısı** (Köln, 6 Mart 1945). Kar Gecesi'nin ardında, Jet Üssü'nden önce. Ankara'dan emir beklerken gözlemci olarak Çavuş Mancuso'nun bazuka ekibine katılırsın; yıkık şehrin sokaklarında elindeki tek ağır silah bazukadır. Volkssturm barikatını temizler, Panzer IV'ü arka avludan dolanıp yandan vurur, istasyonun önündeki makineli yuvasını ve StuG'u susturursun; Almanlar Hohenzollern Köprüsü'nü gözünün önünde havaya uçurur. Katedral meydanında bir Panther Sherman'ı vurunca yaralı tankçıyı sırtında sıhhiyeciye taşır, Panther'i koruyan piyadeyi temizler ve bir roketle kulesini kendine çevirirsin: ara sokakta saklanan Pershing gerisini halleder.
+- Jet Üssü ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Tank Avcısı, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
+- Dışarıdan bakışta (F) Cenk yük taşırken artık doğru tutuyor: sırtındaki yaralıyı iki eliyle omzunda (Bastogne), sandığı ve su kovasını elinde sapından (Hürtgen Ormanı, Brest Kalesi). Önceden silahı elinde görünüyor, kolları yükten ayrı duruyordu.
 
 </details>
 
