@@ -25,7 +25,7 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.70** (21.12.2026). Oyun GitHub'dan 21.12.2026 itibarıyla toplam **83 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.70** (21.12.2026). Oyun GitHub'dan 21.12.2026 itibarıyla toplam **84 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
