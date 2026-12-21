@@ -116,12 +116,14 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Gökten İniş | Grave, Hollanda | 17 Eylül 1944 |
 | Waal Geçişi | Nijmegen, Hollanda | 20 Eylül 1944 |
 | Tel Örgü | Kleve yakını, Almanya | Ekim 1944 |
+| Brest Kalesi *(anı)* | Brest, Sovyetler Birliği | 22–24 Haziran 1941 |
 | Doğu Treni | Westfalya, Almanya | 18 Ekim 1944 |
 | Sidi Haneish *(anı)* | Mısır | Temmuz 1942 |
 | Yüzük *(anı)* | Stalingrad, Sovyetler Birliği | Ocak 1943 |
 | Veluwe | Hollanda | 8 Kasım 1944 |
 | Kiska *(anı)* | Aleut Adaları, Alaska | Haziran 1943 |
 | Prohorovka *(anı)* | Kursk, Sovyetler Birliği | Temmuz 1943 |
+| Hürtgen Ormanı | Bergstein, Almanya | 6–8 Aralık 1944 |
 | Karlı Orman | Ardenler | Aralık 1944 |
 | Bastogne | Belçika | Aralık 1944 |
 | Sorvella *(anı)* | Apeninler, İtalya | Eylül 1943 |
