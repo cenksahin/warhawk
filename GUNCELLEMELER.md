@@ -6,7 +6,16 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **89 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **90 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.75 (22.12.2026)
+
+- Fiyort Avı: kıyıdaki küçük uçaksavarların yerine, karlı yamaçta uzaktan görünen beton halkalar içinde üç büyük uçaksavar topu geldi. Topların başında askerleri, yanlarında sığınakları var; ateş edince alev ve duman çıkıyor.
+- Fiyort Avı: uçaksavarlar artık bir iki geçişte susuyor. Topun yanına düşen mermiler de zarar veriyor, uçaksavar gemileri de daha çabuk batıyor.
+- Fiyort Avı: Mosquito'nun karnında dört bomba var. G ile gemilerin ve topların üstünden geçerken bırakılıyor, yerdeki sarı halka düşeceği yeri gösteriyor.
+- Fiyort Avı: "Muhribi batır" görevi roketin (sağ tık) ve bombanın (G) nasıl atılacağını söylüyor. Bütün uçaklarda kalan roket ve bomba sayısının yanında tuşu da yazıyor.
+- Uçuş bölümleri: son görev bitince uçak görünmez bir duvara çarpmış gibi geri dönmüyor, yönünü değiştirmeden uçmayı sürdürüyor.
+- Uzun ipucu kutusu artık konuşma yazısının üstüne binmiyor.
 
 ## 1.1.74 (22.12.2026)
 
