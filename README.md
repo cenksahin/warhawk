@@ -25,14 +25,14 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.70** (21.12.2026). Oyun GitHub'dan 21.12.2026 itibarıyla toplam **84 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.71** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **85 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni bölüm: **Tank Avcısı** (Köln, 6 Mart 1945). Kar Gecesi'nin ardında, Jet Üssü'nden önce. Ankara'dan emir beklerken gözlemci olarak Çavuş Mancuso'nun bazuka ekibine katılırsın; yıkık şehrin sokaklarında elindeki tek ağır silah bazukadır. Volkssturm barikatını temizler, Panzer IV'ü arka avludan dolanıp yandan vurur, istasyonun önündeki makineli yuvasını ve StuG'u susturursun; Almanlar Hohenzollern Köprüsü'nü gözünün önünde havaya uçurur. Katedral meydanında bir Panther Sherman'ı vurunca yaralı tankçıyı sırtında sıhhiyeciye taşır, Panther'i koruyan piyadeyi temizler ve bir roketle kulesini kendine çevirirsin: ara sokakta saklanan Pershing gerisini halleder.
-- Jet Üssü ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Tank Avcısı, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
-- Dışarıdan bakışta (F) Cenk yük taşırken artık doğru tutuyor: sırtındaki yaralıyı iki eliyle omzunda (Bastogne), sandığı ve su kovasını elinde sapından (Hürtgen Ormanı, Brest Kalesi). Önceden silahı elinde görünüyor, kolları yükten ayrı duruyordu.
+- Yeni bölüm: **Telsiz Hattı** (Monte Cassino, 11-12 Mayıs 1944 gecesi). Sömbeki'nin ardında, Manastır Tepesi'nden önce. Bin altı yüz topun aynı anda ateş açtığı gece İngiliz irtibat subayı Harris seni Polonya 3. Karpat Tümeni'nin yanına yollar. İşaret onbaşısı Zaremba telefon kablosunu sırtındaki makaradan sererken keçi yolundan Tepe 593'e tırmanır, kayalıktaki Alman taş siperlerini temizlersin. Havan ateşinde kopan kabloyu karanlıkta elinle izleyip kopan yeri bulur ve eklersin. Zirvedeki eski kale yıkıntısını alır, hattı gözcü siperindeki sahra telefonuna bağlarsın; topçu artık tepenin gözüyle ateş eder. Kabloyu kesen Alman sızma timini bulup temizler, şafakta Alman paraşütçülerinin karşı saldırısında tepeyi tutarsın. Çekilme emri gelince yaralı Zaremba'yı sırtında sargı yerine, sıhhiyeci Dudek'e taşırsın.
+- Manastır Tepesi ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Telsiz Hattı, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
+- Manastır Tepesi'nde Harris artık Cenk'le Tepe 593'teki geceden sonra yeniden buluştuğunu anıyor.
 
 </details>
 
