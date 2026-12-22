@@ -6,7 +6,16 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **87 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **88 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.73 (22.12.2026)
+
+- Brest Kalesi: bölüm başındaki tüfek artık masadan E ile alınıyor. Fener gibi gölge veren bir ışığın yanında eldeki silahın ve ellerin görünmemesi düzeltildi; bu, bütün bölümlerin iç mekânlarında geçerli.
+- Brest Kalesi: kilisede daha çok düşman var; sahnenin önünde batı kapısını tutan bir makineli, köşelerde ve sandıkların ardında yeni askerler bekliyor.
+- Brest Kalesi: Holm Kapısı'ndan giren Almanlar artık açıkta durmuyor. Kapının önündeki moloz yığınlarının ve kum torbalarının arkasına koşup oradan ateş ediyor, bir süre sonra ilerliyor. Alman tankının ardından yeni bir piyade dalgası da kapıdan giriyor.
+- Brest Kalesi: nehirden gelen su yaralılara bardakla veriliyor. Dört yaralının yanına tek tek gidiliyor; her biri suyunu içip bardağı başucuna koyuyor, kova odanın ortasında kalmıyor.
+- Brest Kalesi: bombardıman sahnesi siperde başlıyor ve bütün askerler Cenk'le birlikte sığınağa koşuyor. Bombalar düşerken dışarıda kalan ya da sığınaktan çıkan Cenk önce uyarılıyor, sonra vuruluyor ve son kayda dönülüyor.
+- Brest Kalesi: son düşmanlar saklanınca bir asker "bir düşman evde olabilir" gibi bir sözle nereye bakılacağını söylüyor.
 
 ## 1.1.72 (22.12.2026)
 
