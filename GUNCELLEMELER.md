@@ -6,7 +6,16 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **90 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **91 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.76 (22.12.2026)
+
+- Skagerrak: geminin toplarından çıkan mermiler artık görünüyor. Parlayan izli mermiler hedefe kadar gözle izleniyor, dürbünde de seçiliyor; Alman gemilerinin mermileri yeşil izle geliyor.
+- Skagerrak: kaptan, önce en öndeki gözcü gemisinin vurulacağını görev başlar başlamaz söylüyor. Ondan önce başka gemiye ateş edilirse konvoy Kestrel'i fark ediyor, bütün gemiler ateş açıyor ve son kayda dönülüyor; ıskalarsan önce bir uyarı geliyor.
+- Skagerrak: hücumbotları çok daha hızlı yaklaşıyor ve yakından saldırıyor. Pom-pom'un mermileri uzaktaki bota da isabet ediyor, yakınına düşen mermi de zarar veriyor, nişangâhta hedefin mesafesi yazıyor.
+- Skagerrak: su bombası varilleri gerçekten eksiliyor. Raydaki varil yuvarlanıp kıçtan denize düşüyor, yan atıcılar varili havaya fırlatıyor, mürettebat vinçle yenisini yüklüyor.
+- Skagerrak: Kestrel denizaltının üstünden geçince hemen ve daha hızlı dönüyor; ikinci atış için uzun uzun beklenmiyor.
+- Gemili bölümler: top dumanı, mermilerin denizde kaldırdığı su sütunları, geminin savurduğu su ve arkasındaki köpük izi yenilendi. Hızlı gemiler dönerken yana yatıyor.
 
 ## 1.1.75 (22.12.2026)
 
