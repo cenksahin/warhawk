@@ -25,17 +25,19 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.76** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **91 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.77** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **92 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Skagerrak: geminin toplarından çıkan mermiler artık görünüyor. Parlayan izli mermiler hedefe kadar gözle izleniyor, dürbünde de seçiliyor; Alman gemilerinin mermileri yeşil izle geliyor.
-- Skagerrak: kaptan, önce en öndeki gözcü gemisinin vurulacağını görev başlar başlamaz söylüyor. Ondan önce başka gemiye ateş edilirse konvoy Kestrel'i fark ediyor, bütün gemiler ateş açıyor ve son kayda dönülüyor; ıskalarsan önce bir uyarı geliyor.
-- Skagerrak: hücumbotları çok daha hızlı yaklaşıyor ve yakından saldırıyor. Pom-pom'un mermileri uzaktaki bota da isabet ediyor, yakınına düşen mermi de zarar veriyor, nişangâhta hedefin mesafesi yazıyor.
-- Skagerrak: su bombası varilleri gerçekten eksiliyor. Raydaki varil yuvarlanıp kıçtan denize düşüyor, yan atıcılar varili havaya fırlatıyor, mürettebat vinçle yenisini yüklüyor.
-- Skagerrak: Kestrel denizaltının üstünden geçince hemen ve daha hızlı dönüyor; ikinci atış için uzun uzun beklenmiyor.
-- Gemili bölümler: top dumanı, mermilerin denizde kaldırdığı su sütunları, geminin savurduğu su ve arkasındaki köpük izi yenilendi. Hızlı gemiler dönerken yana yatıyor.
+- Deniz Kurdu: alarm artık kendiliğinden çalmıyor. Bölüm başlar başlamaz kayalıktaki ekip ateş açtığı için ne yaparsan yap alarm veriliyordu; şimdi ekip alarm çalana dek susuyor, nöbetçiler karanlıkta seni uzaktan seçemiyor.
+- Gizli baskın bölümleri: susturuculu silahla (Welrod, De Lisle) gövdeye tek isabet alarm çalmadan önce nöbetçiyi indiriyor; yaralı kalıp bağırmıyor.
+- Hafif makineli tüfek ve tabancaların mermisi belli bir uzaklıktan sonra havada kaybolmuyor. Rıhtımda uzakta yürüyen düşmanlar da vurulabiliyor; mermi uzaklaştıkça zayıflıyor.
+- Deniz Kurdu: projektörlerin başında ışıkçılar var. Işıkçıyı vurursan projektör seni aramayı bırakıyor.
+- Deniz Kurdu: rıhtım duvarına suya inen merdivenler kondu, borda iskelesinin iki yanı seni tutuyor. Kanala düşen Cenk rıhtıma çıkabiliyor.
+- Deniz Kurdu: Harris nöbetçilere uzaktan ateş açmaman gerektiğini, denizaltının içinde ateş altında kalacağını önceden söylüyor. Alarmda askerler yakıt varillerinin çevresine toplanınca varilleri patlatmanı istiyor.
+- Deniz Kurdu: kurtarma kabininin kapağından nişan alıp ateş edebiliyorsun, hem kızakta kayarken hem suda.
+- Deniz Kurdu: alarma koşan askerler gözünün önünde belirmiyor, ambarların arkasından geliyor.
 
 </details>
 
