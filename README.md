@@ -124,6 +124,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | İleryoz | Leros, Onikiadalar | Kasım 1943 |
 | Küçük Stalingrad | Ortona, İtalya | 25 Aralık 1943 |
 | Sömbeki Baskını | Simi, Onikiadalar | Nisan 1944 |
+| Telsiz Hattı | Monte Cassino, İtalya | 11–12 Mayıs 1944 |
 | Manastır Tepesi | Monte Cassino, İtalya | Mayıs 1944 |
 | D-Günü | Normandiya, Fransa | 6 Haziran 1944 |
 | Pointe du Hoc | Normandiya, Fransa | 7–8 Haziran 1944 |
