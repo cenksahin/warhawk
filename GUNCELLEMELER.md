@@ -6,7 +6,13 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 21.12.2026 itibarıyla toplam **84 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **85 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.71 (22.12.2026)
+
+- Yeni bölüm: **Telsiz Hattı** (Monte Cassino, 11-12 Mayıs 1944 gecesi). Sömbeki'nin ardında, Manastır Tepesi'nden önce. Bin altı yüz topun aynı anda ateş açtığı gece İngiliz irtibat subayı Harris seni Polonya 3. Karpat Tümeni'nin yanına yollar. İşaret onbaşısı Zaremba telefon kablosunu sırtındaki makaradan sererken keçi yolundan Tepe 593'e tırmanır, kayalıktaki Alman taş siperlerini temizlersin. Havan ateşinde kopan kabloyu karanlıkta elinle izleyip kopan yeri bulur ve eklersin. Zirvedeki eski kale yıkıntısını alır, hattı gözcü siperindeki sahra telefonuna bağlarsın; topçu artık tepenin gözüyle ateş eder. Kabloyu kesen Alman sızma timini bulup temizler, şafakta Alman paraşütçülerinin karşı saldırısında tepeyi tutarsın. Çekilme emri gelince yaralı Zaremba'yı sırtında sargı yerine, sıhhiyeci Dudek'e taşırsın.
+- Manastır Tepesi ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Telsiz Hattı, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
+- Manastır Tepesi'nde Harris artık Cenk'le Tepe 593'teki geceden sonra yeniden buluştuğunu anıyor.
 
 ## 1.1.70 (21.12.2026)
 
