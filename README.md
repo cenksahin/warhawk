@@ -25,19 +25,15 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.78** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **93 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.80** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **93 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Jet Üssü: dört ışık kulesinde birer keskin nişancı var. Önce onları dürbünlü tüfekle indirmen gerekiyor; biri bile sağken aşağıdaki nöbetçilere ateş edersen fark ediliyor, vuruluyor ve son kayda dönüyorsun.
-- Jet Üssü: uçaksavar mevzisinin topçuları topun arkasında gizlenmiyor, uzaktan vurulabiliyor. Saklanan son topçu bir süre sonra kendiliğinden açığa çıkıyor.
-- Yerde duran uçakların yanından, kanadının altından geçilebiliyor. Jetlere patlayıcı koymak için yalnız önden yaklaşman gerekmiyor.
-- Jet Üssü: patlayıcı konacak yerler haritada ve ekranda "Patlayıcı yeri (jet uçağı)" ve "Patlayıcı yeri (yedek motor)" diye yazıyor.
-- Jet Üssü: yedek motorların durduğu iki hangarı daha çok asker koruyor. Yakında cephane, el bombası ve sağlık kapsülü var.
-- Jet Üssü: alarmda askerler arkanda birden belirmiyor; kışlanın ve depoların arkasından, batı yolundan koşarak geliyor.
-- Jet Üssü: yakıt depolarının çatısına merdivenle çıkılıyor. Açık kapaktan içeri atılan tek el bombası depoyu patlatıyor, dışarıdan birkaç vuruş gerekiyor. Patlayan deponun çatısı havalanıp içine çöküyor, depo yanmayı sürdürüyor.
-- Jet Üssü: kamyonla kaçış ateş altında bitmiyor. Buluşma yeri daha uzakta, askerlerin görüşünden çıkınca bölüm bitiyor.
+- Tank Avcısı: Alman tankları artık yerinde durmuyor. Panzer IV, StuG ve Panther ileri geri gidip geliyor, durunca nişan alıp ateş ediyor, ateş ettikten ya da vurulduktan sonra yer değiştiriyor. Yürürken topunu ateşlemiyor: durduğu anı kolla ya da biraz önüne nişan al.
+- Tank Avcısı: taretsiz StuG seni görünce gövdesini sana döndürüyor; ama sokağın yönünden fazla sapmıyor, yanı açık kalıyor. Hızlı davran ve yer değiştir.
+- Tank Avcısı: Panther açıkta gördüğü Cenk'e nişan alıyor, sipere girince seni kaybediyor.
+- Tank Avcısı: Panther'i koruyan piyadenin geleceği yer görev başlar başlamaz haritada görünüyor.
 
 </details>
 
