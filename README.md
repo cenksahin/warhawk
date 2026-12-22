@@ -25,17 +25,18 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.73** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **88 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.74** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **89 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Brest Kalesi: bölüm başındaki tüfek artık masadan E ile alınıyor. Fener gibi gölge veren bir ışığın yanında eldeki silahın ve ellerin görünmemesi düzeltildi; bu, bütün bölümlerin iç mekânlarında geçerli.
-- Brest Kalesi: kilisede daha çok düşman var; sahnenin önünde batı kapısını tutan bir makineli, köşelerde ve sandıkların ardında yeni askerler bekliyor.
-- Brest Kalesi: Holm Kapısı'ndan giren Almanlar artık açıkta durmuyor. Kapının önündeki moloz yığınlarının ve kum torbalarının arkasına koşup oradan ateş ediyor, bir süre sonra ilerliyor. Alman tankının ardından yeni bir piyade dalgası da kapıdan giriyor.
-- Brest Kalesi: nehirden gelen su yaralılara bardakla veriliyor. Dört yaralının yanına tek tek gidiliyor; her biri suyunu içip bardağı başucuna koyuyor, kova odanın ortasında kalmıyor.
-- Brest Kalesi: bombardıman sahnesi siperde başlıyor ve bütün askerler Cenk'le birlikte sığınağa koşuyor. Bombalar düşerken dışarıda kalan ya da sığınaktan çıkan Cenk önce uyarılıyor, sonra vuruluyor ve son kayda dönülüyor.
-- Brest Kalesi: son düşmanlar saklanınca bir asker "bir düşman evde olabilir" gibi bir sözle nereye bakılacağını söylüyor.
+- Telsiz Hattı: Alman taş siperlerine yaklaşırken komutanın sözünün bitmesi beklenmiyor. Almanlar seni kayalara varmadan fark edip işaret fişeği atıyor ve ateş açıyor; Polonyalılar da seninle birlikte kayalara koşup karşılık veriyor. Siperlere hızlı varınca yeni görev hemen geliyor.
+- Telsiz Hattı: Tepe 593'teki Almanlar artık yerinde oturmuyor. Kale yıkıntısının içinde siperden sipere koşuyor, dışında iki devriye dolaşıyor, sayıları da arttı.
+- Telsiz Hattı: topçunun dövdüğü Albaneta iki ev değil, yıkık bir taş köy: evler, avlu duvarları, molozlar, kum torbalı havan mevzileri. Mermiler evlerin ve mevzilerin üstüne düşüyor, ateş kesilince köy yanmaya devam ediyor.
+- Telsiz Hattı: tepe savunması dört dalga oldu ve aralar kısaldı. Üçüncü dalga iki yandan, son dalga batı, güney, doğu ve kuzeyden aynı anda tırmanıyor, başlarında subayları var.
+- Telsiz Hattı ve Tank Avcısı: düşman, yerinde duran silahsız sıhhiyeciye ateş etmiyor. Tepenin kuzeyinden gelen Almanlar sargı yerinde oyalanmadan zirveye çıkıyor.
+- Seeadler: denize düşen Cenk artık her yerden çıkabiliyor. Rampanın yanındaki su merdiveninde gemiyle rıhtımın arasına sıkışıyor, neredeyse hiç yükselemiyordu; şimdi birkaç saniyede rıhtımda oluyor.
+- Seeadler: su merdivenlerinin ağzına zincir kondu, rıhtımda yürürken yanlışlıkla suya inilmiyor. Rampanın altı tahtayla kapandı, karanlıkta iskele kulesinin altına girilip orada kalınmıyor. Suya düşünce en yakın merdivenin yönü limanın karşı yakasından da yazıyor.
 
 </details>
 
