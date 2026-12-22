@@ -6,7 +6,18 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **91 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **92 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.77 (22.12.2026)
+
+- Deniz Kurdu: alarm artık kendiliğinden çalmıyor. Bölüm başlar başlamaz kayalıktaki ekip ateş açtığı için ne yaparsan yap alarm veriliyordu; şimdi ekip alarm çalana dek susuyor, nöbetçiler karanlıkta seni uzaktan seçemiyor.
+- Gizli baskın bölümleri: susturuculu silahla (Welrod, De Lisle) gövdeye tek isabet alarm çalmadan önce nöbetçiyi indiriyor; yaralı kalıp bağırmıyor.
+- Hafif makineli tüfek ve tabancaların mermisi belli bir uzaklıktan sonra havada kaybolmuyor. Rıhtımda uzakta yürüyen düşmanlar da vurulabiliyor; mermi uzaklaştıkça zayıflıyor.
+- Deniz Kurdu: projektörlerin başında ışıkçılar var. Işıkçıyı vurursan projektör seni aramayı bırakıyor.
+- Deniz Kurdu: rıhtım duvarına suya inen merdivenler kondu, borda iskelesinin iki yanı seni tutuyor. Kanala düşen Cenk rıhtıma çıkabiliyor.
+- Deniz Kurdu: Harris nöbetçilere uzaktan ateş açmaman gerektiğini, denizaltının içinde ateş altında kalacağını önceden söylüyor. Alarmda askerler yakıt varillerinin çevresine toplanınca varilleri patlatmanı istiyor.
+- Deniz Kurdu: kurtarma kabininin kapağından nişan alıp ateş edebiliyorsun, hem kızakta kayarken hem suda.
+- Deniz Kurdu: alarma koşan askerler gözünün önünde belirmiyor, ambarların arkasından geliyor.
 
 ## 1.1.76 (22.12.2026)
 
