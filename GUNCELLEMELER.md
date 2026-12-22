@@ -8,6 +8,13 @@ Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kald
 
 Oyun GitHub'dan 22.12.2026 itibarıyla toplam **93 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
+## 1.1.80 (22.12.2026)
+
+- Tank Avcısı: Alman tankları artık yerinde durmuyor. Panzer IV, StuG ve Panther ileri geri gidip geliyor, durunca nişan alıp ateş ediyor, ateş ettikten ya da vurulduktan sonra yer değiştiriyor. Yürürken topunu ateşlemiyor: durduğu anı kolla ya da biraz önüne nişan al.
+- Tank Avcısı: taretsiz StuG seni görünce gövdesini sana döndürüyor; ama sokağın yönünden fazla sapmıyor, yanı açık kalıyor. Hızlı davran ve yer değiştir.
+- Tank Avcısı: Panther açıkta gördüğü Cenk'e nişan alıyor, sipere girince seni kaybediyor.
+- Tank Avcısı: Panther'i koruyan piyadenin geleceği yer görev başlar başlamaz haritada görünüyor.
+
 ## 1.1.78 (22.12.2026)
 
 - Jet Üssü: dört ışık kulesinde birer keskin nişancı var. Önce onları dürbünlü tüfekle indirmen gerekiyor; biri bile sağken aşağıdaki nöbetçilere ateş edersen fark ediliyor, vuruluyor ve son kayda dönüyorsun.
