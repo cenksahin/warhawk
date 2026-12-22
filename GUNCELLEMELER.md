@@ -6,7 +6,16 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **85 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **87 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.72 (22.12.2026)
+
+- Brest Kalesi: son düşmanın girişi olmayan bir yere sıkışması düzeltildi, bölüm artık bitirilebiliyor. Makineli taşıyan asker kilisenin sahnesiyle duvarın arasına düşüyor, ne görülüyor ne de vurulabiliyordu.
+- Brest Kalesi: kışla savunmasında temizlenen dalganın ardından yenisi bekletmeden geliyor, dalgalar da kalabalıklaştı. Terespol ve Holm kapılarında takviye askerleri artık köprüden geçip kapıdan giriyor; eskiden surların çevresini dolaşıyor, bu yüzden dokuz düşman öldükten sonra uzun süre beklemek gerekiyordu.
+- Bütün bölümler: düşman, hedefine yolu olmayan kapalı bir yerde doğmuyor. Yine de bir yere sıkışan, yerin altına batan ya da saklanıp hiç çıkmayan son düşman kendiliğinden kurtarılıyor ve Cenk'in üstüne geliyor. Savunma görevlerinde kalan son üç düşman haritada ve pusulada işaretli.
+- Seeadler: gemiye çıkan iskele yeniden yapıldı. Rampa sağlam, iki yanı korkuluklu; geçidin yanları brandayla kapalı. Rıhtımın kenarında görünmeyen ve denize düşüren boşluk kapatıldı, kenara zincirli dikmeler kondu.
+- Seeadler: denize düşen Cenk artık çıkabiliyor. Rıhtım boyunca ışıklı, can simitli demir merdivenler var; Cenk yüzerken en yakın merdivenin yönü ve uzaklığı ekranda yazıyor.
+- Deniz Kurdu: rıhtım kenarındaki görünmeyen boşluk kapatıldı, Cenk yürürken kanala düşmüyor.
 
 ## 1.1.71 (22.12.2026)
 
