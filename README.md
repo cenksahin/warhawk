@@ -25,18 +25,17 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.74** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **89 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.75** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **90 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Telsiz Hattı: Alman taş siperlerine yaklaşırken komutanın sözünün bitmesi beklenmiyor. Almanlar seni kayalara varmadan fark edip işaret fişeği atıyor ve ateş açıyor; Polonyalılar da seninle birlikte kayalara koşup karşılık veriyor. Siperlere hızlı varınca yeni görev hemen geliyor.
-- Telsiz Hattı: Tepe 593'teki Almanlar artık yerinde oturmuyor. Kale yıkıntısının içinde siperden sipere koşuyor, dışında iki devriye dolaşıyor, sayıları da arttı.
-- Telsiz Hattı: topçunun dövdüğü Albaneta iki ev değil, yıkık bir taş köy: evler, avlu duvarları, molozlar, kum torbalı havan mevzileri. Mermiler evlerin ve mevzilerin üstüne düşüyor, ateş kesilince köy yanmaya devam ediyor.
-- Telsiz Hattı: tepe savunması dört dalga oldu ve aralar kısaldı. Üçüncü dalga iki yandan, son dalga batı, güney, doğu ve kuzeyden aynı anda tırmanıyor, başlarında subayları var.
-- Telsiz Hattı ve Tank Avcısı: düşman, yerinde duran silahsız sıhhiyeciye ateş etmiyor. Tepenin kuzeyinden gelen Almanlar sargı yerinde oyalanmadan zirveye çıkıyor.
-- Seeadler: denize düşen Cenk artık her yerden çıkabiliyor. Rampanın yanındaki su merdiveninde gemiyle rıhtımın arasına sıkışıyor, neredeyse hiç yükselemiyordu; şimdi birkaç saniyede rıhtımda oluyor.
-- Seeadler: su merdivenlerinin ağzına zincir kondu, rıhtımda yürürken yanlışlıkla suya inilmiyor. Rampanın altı tahtayla kapandı, karanlıkta iskele kulesinin altına girilip orada kalınmıyor. Suya düşünce en yakın merdivenin yönü limanın karşı yakasından da yazıyor.
+- Fiyort Avı: kıyıdaki küçük uçaksavarların yerine, karlı yamaçta uzaktan görünen beton halkalar içinde üç büyük uçaksavar topu geldi. Topların başında askerleri, yanlarında sığınakları var; ateş edince alev ve duman çıkıyor.
+- Fiyort Avı: uçaksavarlar artık bir iki geçişte susuyor. Topun yanına düşen mermiler de zarar veriyor, uçaksavar gemileri de daha çabuk batıyor.
+- Fiyort Avı: Mosquito'nun karnında dört bomba var. G ile gemilerin ve topların üstünden geçerken bırakılıyor, yerdeki sarı halka düşeceği yeri gösteriyor.
+- Fiyort Avı: "Muhribi batır" görevi roketin (sağ tık) ve bombanın (G) nasıl atılacağını söylüyor. Bütün uçaklarda kalan roket ve bomba sayısının yanında tuşu da yazıyor.
+- Uçuş bölümleri: son görev bitince uçak görünmez bir duvara çarpmış gibi geri dönmüyor, yönünü değiştirmeden uçmayı sürdürüyor.
+- Uzun ipucu kutusu artık konuşma yazısının üstüne binmiyor.
 
 </details>
 
