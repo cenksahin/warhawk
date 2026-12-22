@@ -6,7 +6,17 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **88 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 22.12.2026 itibarıyla toplam **89 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.74 (22.12.2026)
+
+- Telsiz Hattı: Alman taş siperlerine yaklaşırken komutanın sözünün bitmesi beklenmiyor. Almanlar seni kayalara varmadan fark edip işaret fişeği atıyor ve ateş açıyor; Polonyalılar da seninle birlikte kayalara koşup karşılık veriyor. Siperlere hızlı varınca yeni görev hemen geliyor.
+- Telsiz Hattı: Tepe 593'teki Almanlar artık yerinde oturmuyor. Kale yıkıntısının içinde siperden sipere koşuyor, dışında iki devriye dolaşıyor, sayıları da arttı.
+- Telsiz Hattı: topçunun dövdüğü Albaneta iki ev değil, yıkık bir taş köy: evler, avlu duvarları, molozlar, kum torbalı havan mevzileri. Mermiler evlerin ve mevzilerin üstüne düşüyor, ateş kesilince köy yanmaya devam ediyor.
+- Telsiz Hattı: tepe savunması dört dalga oldu ve aralar kısaldı. Üçüncü dalga iki yandan, son dalga batı, güney, doğu ve kuzeyden aynı anda tırmanıyor, başlarında subayları var.
+- Telsiz Hattı ve Tank Avcısı: düşman, yerinde duran silahsız sıhhiyeciye ateş etmiyor. Tepenin kuzeyinden gelen Almanlar sargı yerinde oyalanmadan zirveye çıkıyor.
+- Seeadler: denize düşen Cenk artık her yerden çıkabiliyor. Rampanın yanındaki su merdiveninde gemiyle rıhtımın arasına sıkışıyor, neredeyse hiç yükselemiyordu; şimdi birkaç saniyede rıhtımda oluyor.
+- Seeadler: su merdivenlerinin ağzına zincir kondu, rıhtımda yürürken yanlışlıkla suya inilmiyor. Rampanın altı tahtayla kapandı, karanlıkta iskele kulesinin altına girilip orada kalınmıyor. Suya düşünce en yakın merdivenin yönü limanın karşı yakasından da yazıyor.
 
 ## 1.1.73 (22.12.2026)
 
