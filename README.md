@@ -25,14 +25,17 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.71** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **85 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.72** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **87 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni bölüm: **Telsiz Hattı** (Monte Cassino, 11-12 Mayıs 1944 gecesi). Sömbeki'nin ardında, Manastır Tepesi'nden önce. Bin altı yüz topun aynı anda ateş açtığı gece İngiliz irtibat subayı Harris seni Polonya 3. Karpat Tümeni'nin yanına yollar. İşaret onbaşısı Zaremba telefon kablosunu sırtındaki makaradan sererken keçi yolundan Tepe 593'e tırmanır, kayalıktaki Alman taş siperlerini temizlersin. Havan ateşinde kopan kabloyu karanlıkta elinle izleyip kopan yeri bulur ve eklersin. Zirvedeki eski kale yıkıntısını alır, hattı gözcü siperindeki sahra telefonuna bağlarsın; topçu artık tepenin gözüyle ateş eder. Kabloyu kesen Alman sızma timini bulup temizler, şafakta Alman paraşütçülerinin karşı saldırısında tepeyi tutarsın. Çekilme emri gelince yaralı Zaremba'yı sırtında sargı yerine, sıhhiyeci Dudek'e taşırsın.
-- Manastır Tepesi ve sonraki bölümler birer sıra ileri kaydı. Eski kayıtlar bozulmaz: kayıtlar ve bitirilen bölümler açılışta kendiliğinden yeni sıraya geçer. Telsiz Hattı, oynayana dek Bölüm Seç ekranında "Yeni bölüm · henüz oynamadın" olarak durur.
-- Manastır Tepesi'nde Harris artık Cenk'le Tepe 593'teki geceden sonra yeniden buluştuğunu anıyor.
+- Brest Kalesi: son düşmanın girişi olmayan bir yere sıkışması düzeltildi, bölüm artık bitirilebiliyor. Makineli taşıyan asker kilisenin sahnesiyle duvarın arasına düşüyor, ne görülüyor ne de vurulabiliyordu.
+- Brest Kalesi: kışla savunmasında temizlenen dalganın ardından yenisi bekletmeden geliyor, dalgalar da kalabalıklaştı. Terespol ve Holm kapılarında takviye askerleri artık köprüden geçip kapıdan giriyor; eskiden surların çevresini dolaşıyor, bu yüzden dokuz düşman öldükten sonra uzun süre beklemek gerekiyordu.
+- Bütün bölümler: düşman, hedefine yolu olmayan kapalı bir yerde doğmuyor. Yine de bir yere sıkışan, yerin altına batan ya da saklanıp hiç çıkmayan son düşman kendiliğinden kurtarılıyor ve Cenk'in üstüne geliyor. Savunma görevlerinde kalan son üç düşman haritada ve pusulada işaretli.
+- Seeadler: gemiye çıkan iskele yeniden yapıldı. Rampa sağlam, iki yanı korkuluklu; geçidin yanları brandayla kapalı. Rıhtımın kenarında görünmeyen ve denize düşüren boşluk kapatıldı, kenara zincirli dikmeler kondu.
+- Seeadler: denize düşen Cenk artık çıkabiliyor. Rıhtım boyunca ışıklı, can simitli demir merdivenler var; Cenk yüzerken en yakın merdivenin yönü ve uzaklığı ekranda yazıyor.
+- Deniz Kurdu: rıhtım kenarındaki görünmeyen boşluk kapatıldı, Cenk yürürken kanala düşmüyor.
 
 </details>
 
