@@ -25,20 +25,24 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.81** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **95 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.82** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **96 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni bölüm: Flak Kulesi (Berlin, 30 Nisan 1945). Hayvanat Bahçesi'nin üstünde yükselen, duvarları üç metre kalınlığındaki uçaksavar kulesini ele geçiriyorsun. Çukurdan çukura parkı geç, kablo tünelinden içeri gir, katları birer birer çık, çatıdaki dört ikiz topu havaya uçur.
-- Flak Kulesi: kulenin her katı başka bir yer. Jeneratörler, asansörlü cephanelik, müze sandıklarının saklandığı kat, silah kullanılmayan bir hastane, garnizon koğuşu ve komuta odası.
-- Dost askerler dar yerde yolunu kesmiyor. Merdivende, koridorda ya da kapıda önünde duran asker, ona yaslanınca kenara çekiliyor. Bu bütün bölümlerde geçerli.
-- Sovyet askerleri nisan ayında kürklü kışlık şapka yerine çelik miğfer ve bahar üniforması giyiyor; kışın giydikleri kürklü şapka da gözlerini kapatmıyor.
-- Yıkık evlerin içindeki moloz taşları artık beyaz mermer gibi parlamıyor.
-- Kalabalık çatışmalarda oyunun işlemciye yükü yarıya yakın azaldı (askerler ve ekrandaki göstergeler). Zayıf bilgisayarlarda oyun daha akıcı.
-- Ayarlar > Görüntü: "Ayrıntı uzaklığı" eklendi. Uzakta birkaç nokta gibi kalan küçük parçalar çizilmez; zayıf bilgisayarda en çok hız kazandıran ayar budur. Dürbünle bakınca parçalar geri gelir.
-- Ayarlar > Görüntü: "Efekt yoğunluğu" (duman, toz, kıvılcım, yağmur) eklendi. Zayıf bilgisayarda azaltılabilir, güçlü bilgisayarda efektler yoğunlaştırılabilir.
-- Güçlü ekran kartları için iki yeni efekt: ıslak ve parlak zeminde ekran yansımaları, uzadıkça yumuşayan gerçekçi güneş gölgesi. İkisi de Ayarlar > Görüntü'den ayrı ayrı açılıp kapanır.
+- Yeni bölüm: Elçinin Kasası (Ankara, Ocak 1944). Bu kez elinde silah değil fotoğraf makinesi var. Karlı bir gecede elçinin konutuna sız, davet sürerken kasayı aç, gizli belgelerin fotoğrafını çek ve onları satan adamı suçüstü yakala.
+- Elçinin Kasası: sağ tıkla makineyi gözüne kaldır, sol tıkla deklanşöre bas. Çektiğin kareler bölümün sonunda karanlık odada karşına çıkıyor.
+- Elçinin Kasası: nöbetçileri oyalamak için G ile bozuk para atabilirsin; şıngırtının geldiği yere bakmaya gidiyorlar.
+- Elçinin Kasası: kasadan çıkan adamı Ankara sokaklarında görünmeden izliyorsun. Çok yaklaşırsan ya da koşarsan fark ediyor, uzak kalırsan gözden kayboluyor.
+- Tarih Arşivi'ne iki yeni sayfa eklendi: Elçinin Kasası ve Sahte Sterlinler.
+- Yeni bölüm: Patlamamış Bomba (Londra, Mart 1944). Boşaltılmış bir sokağın ortasında, toprağın altında bir bomba bekliyor. Kuyuya in, çamuru sil, fünyeyi dinle ve kendi ellerinle sök.
+- Patlamamış Bomba: bombanın başında her adımı fareyle sen yapıyorsun. Steteskopla saatin tıkırtısını arıyor, anahtara eşit güç veriyor, fünyeyi yavaş yavaş çekiyorsun. Acele eden ya da eli kayan üç hatadan sonra sokağı havaya uçuruyor.
+- Patlamamış Bomba: gece Londra'ya hava akını başlıyor. Yangın bombalarını kumla boğ, Bofors uçaksavarıyla bombardıman uçaklarını düşür, ambara inen Alman mürettebatıyla çatış. Sonra demiryolu köprüsünün altında çok daha büyük bir bomba seni bekliyor.
+- Tarih Arşivi'ne Londra'nın bomba imha bölükleri için iki yeni sayfa eklendi.
+- Kapıların boyası bütün bölümlerde daha gerçekçi: renkler solgun, tahtanın damarı daha yumuşak, kollar eskimiş pirinç renginde.
+- Uçaksavarla vurulan uçakta artık "BATTI" yerine "DÜŞTÜ" yazıyor; topun ya da makinelinin başındayken görev işareti nişangâhın üstüne gelmiyor.
+- Ara filmlerde görev yerinin parıltısı görünmüyor.
+- Ara filmlerde uzun altyazılar artık görüntünün üstüne taşmıyor, siyah şeridin içinde iki satırda kalıyor.
 
 </details>
 
