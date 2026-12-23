@@ -165,6 +165,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Flak Kulesi | Hayvanat Bahçesi, Berlin | 30 Nisan 1945 |
 | Son Perde | Berlin, Almanya | Nisan 1945 |
 | Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
+| Eve Dönüş | Sapanca | 2 Eylül 1945 |
 
 *Anı* yazan bölümler, Cenk'in daha önce yaşadıklarıdır.
 
