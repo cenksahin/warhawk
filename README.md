@@ -144,6 +144,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Sidi Haneish *(anı)* | Mısır | Temmuz 1942 |
 | Yüzük *(anı)* | Stalingrad, Sovyetler Birliği | Ocak 1943 |
 | Veluwe | Hollanda | 8 Kasım 1944 |
+| Beyaz Sessizlik *(anı)* | Kuzeydoğu Grönland | 24–25 Mayıs 1943 |
 | Kiska *(anı)* | Aleut Adaları, Alaska | Haziran 1943 |
 | Prohorovka *(anı)* | Kursk, Sovyetler Birliği | Temmuz 1943 |
 | Hürtgen Ormanı | Bergstein, Almanya | 6–8 Aralık 1944 |
