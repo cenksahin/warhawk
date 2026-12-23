@@ -25,16 +25,17 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.85** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **99 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.86** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **100 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni bölüm: Beyaz Sessizlik (Doğu Grönland, Mayıs 1943). Gecesi olmayan bir baharda, köpekli kızakla deniz buzunun üstünde gizli bir Alman hava istasyonunu arıyorsun.
-- Beyaz Sessizlik: köpekli kızağı sen sürüyorsun. Çatlaklardan kaç, köpekleri yorma, telsizin yön bulucusuyla istasyonun yerini iki ayrı noktadan kestir.
-- Beyaz Sessizlik: bombardıman uçaklarına dürbünle hedef gösteriyor, atışlarını düzeltiyorsun.
-- Tarih Arşivi'ne kızak devriyesi için yeni sayfalar eklendi.
-- Kış bölümlerinde (Stalingrad, Doğu Treni) askerlerin kürk şapkaları artık gerçek tüylü görünüyor; önceden yakından düz ve pürüzsüzdü.
+- Yeni son bölüm: Eve Dönüş (Sapanca, 2 Eylül 1945). Cenk terhis treniyle eve dönüyor. Önünde bir köprü, bir istasyon, bir kahve, bir fırın ve bir bahçe kapısı var.
+- Oyunun sonu yenilendi: savaş yılları bir film şeridinde geçiyor, son kareler Cenk'in evinde bitiyor.
+- Cenk'in günlüğünde artık evinden haberler de var: karısına yazdıkları ve bahçe kapısı.
+- Jenerikteki son söz yeni sona göre yazıldı.
+- Telgraf ve elektrik telleri uzaktan kesik kesik görünmüyor (demiryolu olan bölümler).
+- Eski ekran kartlarında ve Düşük ayarda okaliptüs ve çınar gövdeleri artık kapkara görünmüyor.
 
 </details>
 
