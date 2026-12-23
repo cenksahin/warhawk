@@ -137,6 +137,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Waal Geçişi | Nijmegen, Hollanda | 20 Eylül 1944 |
 | Tel Örgü | Kleve yakını, Almanya | Ekim 1944 |
 | Brest Kalesi *(anı)* | Brest, Sovyetler Birliği | 22–24 Haziran 1941 |
+| Wake Adası *(anı)* | Pasifik Okyanusu | 11 Aralık 1941 |
 | Doğu Treni | Westfalya, Almanya | 18 Ekim 1944 |
 | Sidi Haneish *(anı)* | Mısır | Temmuz 1942 |
 | Yüzük *(anı)* | Stalingrad, Sovyetler Birliği | Ocak 1943 |
