@@ -6,7 +6,15 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 23.12.2026 itibarıyla toplam **98 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 23.12.2026 itibarıyla toplam **99 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.85 (23.12.2026)
+
+- Yeni bölüm: Beyaz Sessizlik (Doğu Grönland, Mayıs 1943). Gecesi olmayan bir baharda, köpekli kızakla deniz buzunun üstünde gizli bir Alman hava istasyonunu arıyorsun.
+- Beyaz Sessizlik: köpekli kızağı sen sürüyorsun. Çatlaklardan kaç, köpekleri yorma, telsizin yön bulucusuyla istasyonun yerini iki ayrı noktadan kestir.
+- Beyaz Sessizlik: bombardıman uçaklarına dürbünle hedef gösteriyor, atışlarını düzeltiyorsun.
+- Tarih Arşivi'ne kızak devriyesi için yeni sayfalar eklendi.
+- Kış bölümlerinde (Stalingrad, Doğu Treni) askerlerin kürk şapkaları artık gerçek tüylü görünüyor; önceden yakından düz ve pürüzsüzdü.
 
 ## 1.1.84 (23.12.2026)
 
