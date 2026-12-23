@@ -133,6 +133,8 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Chiunzi Geçidi | Salerno, İtalya | 18 Eylül 1943 |
 | İleryoz | Leros, Onikiadalar | Kasım 1943 |
 | Küçük Stalingrad | Ortona, İtalya | 25 Aralık 1943 |
+| Elçinin Kasası | Ankara, Türkiye | Ocak 1944 |
+| Patlamamış Bomba | Londra, İngiltere | Mart 1944 |
 | Sömbeki Baskını | Simi, Onikiadalar | Nisan 1944 |
 | Telsiz Hattı | Monte Cassino, İtalya | 11–12 Mayıs 1944 |
 | Manastır Tepesi | Monte Cassino, İtalya | Mayıs 1944 |
