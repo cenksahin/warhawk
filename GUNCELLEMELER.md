@@ -6,7 +6,13 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 23.12.2026 itibarıyla toplam **96 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 23.12.2026 itibarıyla toplam **98 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.83 (23.12.2026)
+
+- Yeni bölüm: Wake Adası (Pasifik, 11 Aralık 1941). Cenk'in bir anısı: küçük bir mercan adasında, sayıca kat kat üstün bir filonun karşısında beklemek gerekiyor. Işıkları söndür, telefon telini bağla, kıyı topunun başına geç ve emir gelmeden ateş etme.
+- Wake Adası: 127 milimetrelik kıyı topuna mermiyi kendi ellerinle taşıyor, uzaklığı ölçüp gemileri tek tek vuruyorsun.
+- Tarih Arşivi'ne Wake Adası için yeni sayfalar eklendi.
 
 ## 1.1.82 (23.12.2026)
 
