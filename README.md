@@ -25,14 +25,12 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.83** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **98 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.84** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **98 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni bölüm: Wake Adası (Pasifik, 11 Aralık 1941). Cenk'in bir anısı: küçük bir mercan adasında, sayıca kat kat üstün bir filonun karşısında beklemek gerekiyor. Işıkları söndür, telefon telini bağla, kıyı topunun başına geç ve emir gelmeden ateş etme.
-- Wake Adası: 127 milimetrelik kıyı topuna mermiyi kendi ellerinle taşıyor, uzaklığı ölçüp gemileri tek tek vuruyorsun.
-- Tarih Arşivi'ne Wake Adası için yeni sayfalar eklendi.
+- Sorvella (Dağdaki Otel): son güncellemelerde vadinin kireçtaşı kayalıkları ve otlu çayırı eksik görünüyordu; ikisi de geri geldi.
 
 </details>
 
