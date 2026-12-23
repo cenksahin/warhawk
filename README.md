@@ -161,6 +161,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 | Skagerrak | Skagerrak Boğazı | Nisan 1945 |
 | Seeadler | Kiel, Almanya | Nisan 1945 |
 | Brunsbüttel | Elbe ağzı, Almanya | Nisan 1945 |
+| Flak Kulesi | Hayvanat Bahçesi, Berlin | 30 Nisan 1945 |
 | Son Perde | Berlin, Almanya | Nisan 1945 |
 | Son Nöbet | Haydarpaşa, İstanbul | Haziran 1945 |
 
