@@ -6,7 +6,19 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 22.12.2026 itibarıyla toplam **93 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 23.12.2026 itibarıyla toplam **95 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.81 (23.12.2026)
+
+- Yeni bölüm: Flak Kulesi (Berlin, 30 Nisan 1945). Hayvanat Bahçesi'nin üstünde yükselen, duvarları üç metre kalınlığındaki uçaksavar kulesini ele geçiriyorsun. Çukurdan çukura parkı geç, kablo tünelinden içeri gir, katları birer birer çık, çatıdaki dört ikiz topu havaya uçur.
+- Flak Kulesi: kulenin her katı başka bir yer. Jeneratörler, asansörlü cephanelik, müze sandıklarının saklandığı kat, silah kullanılmayan bir hastane, garnizon koğuşu ve komuta odası.
+- Dost askerler dar yerde yolunu kesmiyor. Merdivende, koridorda ya da kapıda önünde duran asker, ona yaslanınca kenara çekiliyor. Bu bütün bölümlerde geçerli.
+- Sovyet askerleri nisan ayında kürklü kışlık şapka yerine çelik miğfer ve bahar üniforması giyiyor; kışın giydikleri kürklü şapka da gözlerini kapatmıyor.
+- Yıkık evlerin içindeki moloz taşları artık beyaz mermer gibi parlamıyor.
+- Kalabalık çatışmalarda oyunun işlemciye yükü yarıya yakın azaldı (askerler ve ekrandaki göstergeler). Zayıf bilgisayarlarda oyun daha akıcı.
+- Ayarlar > Görüntü: "Ayrıntı uzaklığı" eklendi. Uzakta birkaç nokta gibi kalan küçük parçalar çizilmez; zayıf bilgisayarda en çok hız kazandıran ayar budur. Dürbünle bakınca parçalar geri gelir.
+- Ayarlar > Görüntü: "Efekt yoğunluğu" (duman, toz, kıvılcım, yağmur) eklendi. Zayıf bilgisayarda azaltılabilir, güçlü bilgisayarda efektler yoğunlaştırılabilir.
+- Güçlü ekran kartları için iki yeni efekt: ıslak ve parlak zeminde ekran yansımaları, uzadıkça yumuşayan gerçekçi güneş gölgesi. İkisi de Ayarlar > Görüntü'den ayrı ayrı açılıp kapanır.
 
 ## 1.1.80 (22.12.2026)
 
