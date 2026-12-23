@@ -25,15 +25,20 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.80** (22.12.2026). Oyun GitHub'dan 22.12.2026 itibarıyla toplam **93 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.81** (23.12.2026). Oyun GitHub'dan 23.12.2026 itibarıyla toplam **95 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Tank Avcısı: Alman tankları artık yerinde durmuyor. Panzer IV, StuG ve Panther ileri geri gidip geliyor, durunca nişan alıp ateş ediyor, ateş ettikten ya da vurulduktan sonra yer değiştiriyor. Yürürken topunu ateşlemiyor: durduğu anı kolla ya da biraz önüne nişan al.
-- Tank Avcısı: taretsiz StuG seni görünce gövdesini sana döndürüyor; ama sokağın yönünden fazla sapmıyor, yanı açık kalıyor. Hızlı davran ve yer değiştir.
-- Tank Avcısı: Panther açıkta gördüğü Cenk'e nişan alıyor, sipere girince seni kaybediyor.
-- Tank Avcısı: Panther'i koruyan piyadenin geleceği yer görev başlar başlamaz haritada görünüyor.
+- Yeni bölüm: Flak Kulesi (Berlin, 30 Nisan 1945). Hayvanat Bahçesi'nin üstünde yükselen, duvarları üç metre kalınlığındaki uçaksavar kulesini ele geçiriyorsun. Çukurdan çukura parkı geç, kablo tünelinden içeri gir, katları birer birer çık, çatıdaki dört ikiz topu havaya uçur.
+- Flak Kulesi: kulenin her katı başka bir yer. Jeneratörler, asansörlü cephanelik, müze sandıklarının saklandığı kat, silah kullanılmayan bir hastane, garnizon koğuşu ve komuta odası.
+- Dost askerler dar yerde yolunu kesmiyor. Merdivende, koridorda ya da kapıda önünde duran asker, ona yaslanınca kenara çekiliyor. Bu bütün bölümlerde geçerli.
+- Sovyet askerleri nisan ayında kürklü kışlık şapka yerine çelik miğfer ve bahar üniforması giyiyor; kışın giydikleri kürklü şapka da gözlerini kapatmıyor.
+- Yıkık evlerin içindeki moloz taşları artık beyaz mermer gibi parlamıyor.
+- Kalabalık çatışmalarda oyunun işlemciye yükü yarıya yakın azaldı (askerler ve ekrandaki göstergeler). Zayıf bilgisayarlarda oyun daha akıcı.
+- Ayarlar > Görüntü: "Ayrıntı uzaklığı" eklendi. Uzakta birkaç nokta gibi kalan küçük parçalar çizilmez; zayıf bilgisayarda en çok hız kazandıran ayar budur. Dürbünle bakınca parçalar geri gelir.
+- Ayarlar > Görüntü: "Efekt yoğunluğu" (duman, toz, kıvılcım, yağmur) eklendi. Zayıf bilgisayarda azaltılabilir, güçlü bilgisayarda efektler yoğunlaştırılabilir.
+- Güçlü ekran kartları için iki yeni efekt: ıslak ve parlak zeminde ekran yansımaları, uzadıkça yumuşayan gerçekçi güneş gölgesi. İkisi de Ayarlar > Görüntü'den ayrı ayrı açılıp kapanır.
 
 </details>
 
