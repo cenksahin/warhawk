@@ -25,19 +25,16 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.91** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **104 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.92** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **105 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Tank Avcısı: görüntüsü yenilenen ikinci bölüm. Köln'ün yıkık sokakları baştan yapıldı: sıvası dökülmüş, tuğlası açılmış cepheler, kırık çatılar, eğilmiş sokak lambaları, tramvay rayları ve yanmış bir tramvay.
-- Tank Avcısı: katedral yeniden modellendi. Oymalı pencereleri, aziz heykelli kapıları, dantel gibi delikli kuleleri var; kuzey kulesindeki bomba yarası savaşta olduğu gibi tuğlayla kapatılmış.
-- Tank Avcısı: istasyonun çelik kemerleri ve Ren'deki köprüler sisin içinde görünüyor.
-- Tank Avcısı: evlerin içi döküldü: soyulmuş duvar kâğıtları, nem lekeli tavanlar, dağılmış eşyalar.
-- Tank Avcısı: alçak kış güneşi sokağa yandan vuruyor, su birikintileri katedrali yansıtıyor (yansıma üst görüntü ayarlarında).
-- Ayarlar > Görüntü: yeni seçenek "Zamansal yumuşatma (FSR 2)". Uzaktaki tuğla, tel ve kiremit titremeden, daha net görünür; gelişmiş motorda çalışır, istenirse açılır.
-- Oyun sürerken görüntü ayarı değiştirilince eldeki silah bulanık kalıyordu, düzeltildi (gelişmiş motor).
-- En üst ayarlarda ekran kartının belleği yetmeyince görüntü bozulmasın diye çizim çözünürlüğü kendiliğinden, yalnız gerektiği kadar düşüyor.
+- Son Perde: görüntüsü yenilenen üçüncü bölüm. Berlin'in sokakları baştan yapıldı: yıkık apartman cepheleri, moloz yığınları, tramvay rayları, ilan kuleleri ve dağılmış ev içleri var.
+- Son Perde: Başbakanlık yeniden modellendi. Kurşun ve bomba yemiş yivli sütunları, dişli taş saçağı, yere devrilmiş sütun parçaları var; binanın duvarındaki renkli şeritler de düzeldi.
+- Son Perde: alçak güneş sokağa yandan vuruyor, duman ve toz ışığı süzüyor.
+- Düşük ve Orta ayar: askerlerin elindeki silahlar gölgede mavi parlamıyor, askerler turuncuya dönmüyor. Raylar, çatılar ve kapılar olduğundan koyu görünüyordu, düzeldi.
+- Yenilenen bölümlerde gölgedeki askerlerin yüzleri artık seçiliyor, kapkara kalmıyor.
 
 </details>
 
