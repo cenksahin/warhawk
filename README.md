@@ -27,16 +27,27 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.92** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **105 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.94** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **107 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Son Perde: görüntüsü yenilenen üçüncü bölüm. Berlin'in sokakları baştan yapıldı: yıkık apartman cepheleri, moloz yığınları, tramvay rayları, ilan kuleleri ve dağılmış ev içleri var.
-- Son Perde: Başbakanlık yeniden modellendi. Kurşun ve bomba yemiş yivli sütunları, dişli taş saçağı, yere devrilmiş sütun parçaları var; binanın duvarındaki renkli şeritler de düzeldi.
-- Son Perde: alçak güneş sokağa yandan vuruyor, duman ve toz ışığı süzüyor.
-- Düşük ve Orta ayar: askerlerin elindeki silahlar gölgede mavi parlamıyor, askerler turuncuya dönmüyor. Raylar, çatılar ve kapılar olduğundan koyu görünüyordu, düzeldi.
-- Yenilenen bölümlerde gölgedeki askerlerin yüzleri artık seçiliyor, kapkara kalmıyor.
+- Beyaz Sessizlik: fırtınada bayrakları izleme görevi, üçüncü çatlağa varılsa da bitmiyordu; bölüm orada kilitleniyordu. Düzeltildi: kaydınızı açıp kaldığınız yerden sürdürebilirsiniz.
+- Beyaz Sessizlik: buzuldaki yol artık adım adım anlatılıyor. Görev yazısı, pusula ve harita sırayla ilk çatlağın kar köprüsünü, ikinci çatlağın tahta merdivenini ve üçüncü çatlağın kenarını gösterir. Her geçidin iki yanında kırmızı bayrak var, geçtikçe oyun kaydedilir.
+- Beyaz Sessizlik: baş köpek Nanok artık buzulda yanınızda. Fırtınada önünüzden yürüyüp bayrakların yolunu gösterir, geride kalırsanız durup havlar. Çatlağa düştüğü anı görürsünüz, kurtarınca sizi buz mağarasına o götürür.
+- Beyaz Sessizlik: Nanok'u kurtarırken ipin kaç kez çekildiği görev yazısında görünür.
+- Beyaz Sessizlik: avcı Aksel kulübede masanın üstüne çıkıp başı tavanın içinde kalıyordu, düzeltildi. Hiçbir bölümde bekleyen bir dost artık masaya, tabureye tırmanmaz.
+- Beyaz Sessizlik: köpek kızağı giderken kızaktaki yolcular ve köpekler bulanıklaşıyordu, düzeltildi: onlar net kalır, yalnız yanınızdan akıp giden kar bulanır.
+- Köpek kızağında, botta, uçak kabininde ve paraşütte ateş edilemediği sürece ekranın ortasındaki nişan işareti görünmez.
+- Kanallar: görüntüsü yenilenen dördüncü bölüm. Yanan Varşova'nın sokakları baştan yapıldı: yıkık ve isli apartman cepheleri, moloz yığınları, dağılmış ev içleri, yangınların aydınlattığı duman.
+- Kanallar: yer altı yeniden modellendi. Yuvarlak tuğla tonozlar, duvarlarda kireç ve balçık izi, döküm borular, ıslak zemin ve lamba ışığının suda yansıması var.
+- Cenk'in yüzü baştan yapıldı: daha gerçekçi bir baş biçimi, kıl kıl kaşlar, geriye taranmış kumral saç, ela gözler, birkaç günlük sakal ve ince alın çizgileri. Konuşurken, bağırırken ve gözünü kırparken de doğal durur.
+- Yüzbaşı Volkan, Orgeneral Furkan Ataman, Binbaşı Kemal ve Uğur Sarı yeni, birbirinden ayrı yüzler aldı: tek tek çizilmiş kaş, bıyık ve sakal, yaşlarına uygun ten.
+- Alman miğferleri gerçek biçimini aldı: kenarları artık çeneye kadar inmiyor. Perçinleri ve çene kayışı da var.
+- Alman halk ordusunun yaşlı askerleri kır bıyıklı ve kır sakallı yeni yüzler aldı.
+- Göz kırpan askerlerin kaşları artık göz kapağıyla birlikte aşağı çekilmiyor.
+- Askerlerin yüzleri yenilendi: görüntüsü yenilenen bölümlerde artık her birinin kendi yüzü var. Yaşı, teni, göz rengi, saçı ve sakalı birbirinden farklı.
+- En yüksek ayar: miğferin altındaki yüzler benek benek görünmüyor; dar sokaklarda oyuncunun hemen önündeki gölge de artık kaybolmuyor. Bu ayar biraz da hızlandı.
 
 </details>
 
