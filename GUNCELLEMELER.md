@@ -6,7 +6,25 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 25.12.2026 itibarıyla toplam **110 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 25.12.2026 itibarıyla toplam **111 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.98 (25.12.2026)
+
+- Oyun yeni bir açılış filmiyle başlıyor: birlikler Köln sokaklarında ilerler, hücuma kalkar, top ateş eder; ardından oyunun metal başlığı gelir ve menü açılır. Bir tuşla geçilir, Ayarlar'dan kapatılabilir.
+- Patlamalar baştan yapıldı: beyaz parlama, kıvrılan ateş topu, içinde kor kalan is ve dağılan koyu duman gerçek akışkan hesabıyla üretildi.
+- Yavaş bilgisayarda bir patlamanın ateşi, kırılan camın parçaları ve kısa süren öbür efektler bazen hiç görünmüyordu. Düzeltildi.
+- Tank ve top atışında namludan ileri barut dumanı fışkırır, alçak namlu yerden toz kaldırır.
+- Pilot ve Sovyet tankçı başlıkları başa oturur, alın artık başlığı delmez. Japon miğferi ve geniş kenarlı orman şapkası gözlerin üstüne inmiyor, bere saça oturuyor.
+- Askerlerin kol bantları gömleğin koluna sarılır, ceketlerin yen ağzı bileği düzgünce sarar (el kumaşı delmiyor), atletin yakası biyeli. Üniforma kumaşındaki koyu lekeler kalktı.
+- Silahı tutan eller yenilendi: boğumu, damarı, tırnağı ve avuç çizgileri gerçek bir elden. Tabancada işaret parmağı tetikte durur, başparmak gövdenin yanında uzanır; tüfekte parmaklar kundağı sarar. Bıçak, pense ve öbür aletler de yeni elle tutulur.
+- P38 tabancanın çeliği koyu gri, lacivert durmuyor; kabzasındaki mavi bant koyu deri sargı oldu.
+- Şehir bölümleri (Köln, Berlin, Varşova, Ortona) daha hızlı çalışır: moloz, cephe süsü, perde ve mobilya uzaktayken görüntü aynı kalarak daha az üçgenle çizilir.
+- Köln, Berlin, Varşova ve Ortona'da gölgedeki yüzler lacivert durmuyor: yerden yansıyan ışık artık taşın ve toprağın renginde.
+- Aynı şehirlerde meşe, kayın, dişbudak ve çınarların tacı yuvarlak kubbe biçiminde, tepeleri düz kesik durmuyor; uzaktaki ağaç yaklaşınca biçim ve renk değiştirmiyor.
+- Gökte güneşin çevresinde görünen köşeli, koyu gölge kalktı.
+- Cenk'in, Volkan'ın, Uğur'un, Furkan'ın ve Kemal'in kaşları tek tek kıl kıl görünür; yakından boyanmış gibi durmuyor. Cenk'in göz çevresindeki sert çizgi kalktı.
+- Cenk'in saçı her ışıkta kumral, gözleri ela görünür; gölgede saçı siyaha, gözleri griye dönmüyor.
+- Açık yakalı ceketlerde gömleğin yakası dikişli ve gölgeli; boynun altındaki üçgen levha kalktı. Kravatların düğümü ve kıvrımı gerçeği gibi.
 
 ## 1.1.96 (25.12.2026)
 
