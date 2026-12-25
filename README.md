@@ -25,23 +25,19 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.90** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **103 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.91** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **104 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Görüntü yenileniyor: bölümler sırayla baştan elden geçiriliyor. İlk yenilenen bölüm Küçük Stalingrad (Ortona Sokakları).
-- Küçük Stalingrad: evler yeniden yapıldı. Sıva yer yer dökülüyor, altından taş ve tuğla çıkıyor; pencerelerde taş söveler, balkonlar, kiremit çatılar, eski dükkân vitrinleri var.
-- Küçük Stalingrad: yıkıntılar gerçek kırık tuğla, sıva ve kiremit parçalarından oluşuyor. Meydandaki çeşme de yenilendi; belediyenin artık taş kemerli bir revağı ve durmuş bir saati, önünde bırakılmış bir pazar yeri, karşısında devrilmiş kahve masaları var.
-- Küçük Stalingrad: kasabanın ucundaki Aragon kalesinin burçları gerçek birer yıkıntı oldu: kesme taş örgü, mazgallar, top yemiş duvarlar ve kırık tepeler.
-- Küçük Stalingrad: ışık baştan kuruldu. Alçak sabah güneşi sokağa yandan vuruyor, ıslak taşlar ve su birikintileri çevresini yansıtıyor (yansıma üst görüntü ayarlarında).
-- Küçük Stalingrad: askerlerin üniforması ve teçhizatı çamurlu, ıslak ve yıpranmış; yüzlerde gözenek, kırışık ve sakal ayrıntısı var, kaşlar kıl kıl. Cenk, Volkan, Furkan, Uğur ve Kemal'in yüzleri de elden geçti. Ceket ve pantolonlar gerçek kumaş gibi kıvrılıyor.
-- Küçük Stalingrad: duman, alev, kıvılcım, mermi izi ve yanık izleri yeniden yapıldı.
-- Küçük Stalingrad: Cenk'in elindeki silah ve kolu bulunduğu yerin ışığını alıyor: gölgede kararıyor, yağmurda ıslanıyor. Ceketin yeni gerçek kumaş gibi buruşuyor.
-- Küçük Stalingrad: kasabanın doğusundaki deniz artık gerçek dalgalarla kıpırdıyor.
-- Bölümden bölüme geçerken önceki bölümün modelleri ve dokuları ekran kartının belleğinden boşaltılıyor: uzun oturumlarda bellek dolmuyor.
-- Güncelleme penceresi artık GitHub'dan inen dosyanın gerçek adını yazıyor: The.War.Hawk.exe.
-- Askerler artık şarjör ve tarak değiştiriyor, sürgü çekiyor, bombayı savurarak atıyor, vurulunca sarsılıyor. Amerikan askerleri kendi tüfekleri Garand'ı taşıyor.
+- Tank Avcısı: görüntüsü yenilenen ikinci bölüm. Köln'ün yıkık sokakları baştan yapıldı: sıvası dökülmüş, tuğlası açılmış cepheler, kırık çatılar, eğilmiş sokak lambaları, tramvay rayları ve yanmış bir tramvay.
+- Tank Avcısı: katedral yeniden modellendi. Oymalı pencereleri, aziz heykelli kapıları, dantel gibi delikli kuleleri var; kuzey kulesindeki bomba yarası savaşta olduğu gibi tuğlayla kapatılmış.
+- Tank Avcısı: istasyonun çelik kemerleri ve Ren'deki köprüler sisin içinde görünüyor.
+- Tank Avcısı: evlerin içi döküldü: soyulmuş duvar kâğıtları, nem lekeli tavanlar, dağılmış eşyalar.
+- Tank Avcısı: alçak kış güneşi sokağa yandan vuruyor, su birikintileri katedrali yansıtıyor (yansıma üst görüntü ayarlarında).
+- Ayarlar > Görüntü: yeni seçenek "Zamansal yumuşatma (FSR 2)". Uzaktaki tuğla, tel ve kiremit titremeden, daha net görünür; gelişmiş motorda çalışır, istenirse açılır.
+- Oyun sürerken görüntü ayarı değiştirilince eldeki silah bulanık kalıyordu, düzeltildi (gelişmiş motor).
+- En üst ayarlarda ekran kartının belleği yetmeyince görüntü bozulmasın diye çizim çözünürlüğü kendiliğinden, yalnız gerektiği kadar düşüyor.
 
 </details>
 
