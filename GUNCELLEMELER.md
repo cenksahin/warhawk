@@ -6,7 +6,18 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 25.12.2026 itibarıyla toplam **103 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 25.12.2026 itibarıyla toplam **104 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.91 (25.12.2026)
+
+- Tank Avcısı: görüntüsü yenilenen ikinci bölüm. Köln'ün yıkık sokakları baştan yapıldı: sıvası dökülmüş, tuğlası açılmış cepheler, kırık çatılar, eğilmiş sokak lambaları, tramvay rayları ve yanmış bir tramvay.
+- Tank Avcısı: katedral yeniden modellendi. Oymalı pencereleri, aziz heykelli kapıları, dantel gibi delikli kuleleri var; kuzey kulesindeki bomba yarası savaşta olduğu gibi tuğlayla kapatılmış.
+- Tank Avcısı: istasyonun çelik kemerleri ve Ren'deki köprüler sisin içinde görünüyor.
+- Tank Avcısı: evlerin içi döküldü: soyulmuş duvar kâğıtları, nem lekeli tavanlar, dağılmış eşyalar.
+- Tank Avcısı: alçak kış güneşi sokağa yandan vuruyor, su birikintileri katedrali yansıtıyor (yansıma üst görüntü ayarlarında).
+- Ayarlar > Görüntü: yeni seçenek "Zamansal yumuşatma (FSR 2)". Uzaktaki tuğla, tel ve kiremit titremeden, daha net görünür; gelişmiş motorda çalışır, istenirse açılır.
+- Oyun sürerken görüntü ayarı değiştirilince eldeki silah bulanık kalıyordu, düzeltildi (gelişmiş motor).
+- En üst ayarlarda ekran kartının belleği yetmeyince görüntü bozulmasın diye çizim çözünürlüğü kendiliğinden, yalnız gerektiği kadar düşüyor.
 
 ## 1.1.90 (25.12.2026)
 
