@@ -6,6 +6,8 @@
 
 Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım**. Fikir, tasarım ve yönlendirme bana ait.
 
+**📱 Çok yakında mobilde...**
+
 **[⬇ Oyunu indir (Windows)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
 İndirdikten sonra dosyayı yeni, boş bir klasöre taşı ve oyunu her zaman oradan aç. Ayrıntısı aşağıda, **[Nasıl oynanır](#nasıl-oynanır)** bölümünde.
