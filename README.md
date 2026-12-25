@@ -27,27 +27,68 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.94** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **107 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.96** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **110 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Beyaz Sessizlik: fırtınada bayrakları izleme görevi, üçüncü çatlağa varılsa da bitmiyordu; bölüm orada kilitleniyordu. Düzeltildi: kaydınızı açıp kaldığınız yerden sürdürebilirsiniz.
-- Beyaz Sessizlik: buzuldaki yol artık adım adım anlatılıyor. Görev yazısı, pusula ve harita sırayla ilk çatlağın kar köprüsünü, ikinci çatlağın tahta merdivenini ve üçüncü çatlağın kenarını gösterir. Her geçidin iki yanında kırmızı bayrak var, geçtikçe oyun kaydedilir.
-- Beyaz Sessizlik: baş köpek Nanok artık buzulda yanınızda. Fırtınada önünüzden yürüyüp bayrakların yolunu gösterir, geride kalırsanız durup havlar. Çatlağa düştüğü anı görürsünüz, kurtarınca sizi buz mağarasına o götürür.
-- Beyaz Sessizlik: Nanok'u kurtarırken ipin kaç kez çekildiği görev yazısında görünür.
-- Beyaz Sessizlik: avcı Aksel kulübede masanın üstüne çıkıp başı tavanın içinde kalıyordu, düzeltildi. Hiçbir bölümde bekleyen bir dost artık masaya, tabureye tırmanmaz.
-- Beyaz Sessizlik: köpek kızağı giderken kızaktaki yolcular ve köpekler bulanıklaşıyordu, düzeltildi: onlar net kalır, yalnız yanınızdan akıp giden kar bulanır.
-- Köpek kızağında, botta, uçak kabininde ve paraşütte ateş edilemediği sürece ekranın ortasındaki nişan işareti görünmez.
-- Kanallar: görüntüsü yenilenen dördüncü bölüm. Yanan Varşova'nın sokakları baştan yapıldı: yıkık ve isli apartman cepheleri, moloz yığınları, dağılmış ev içleri, yangınların aydınlattığı duman.
-- Kanallar: yer altı yeniden modellendi. Yuvarlak tuğla tonozlar, duvarlarda kireç ve balçık izi, döküm borular, ıslak zemin ve lamba ışığının suda yansıması var.
-- Cenk'in yüzü baştan yapıldı: daha gerçekçi bir baş biçimi, kıl kıl kaşlar, geriye taranmış kumral saç, ela gözler, birkaç günlük sakal ve ince alın çizgileri. Konuşurken, bağırırken ve gözünü kırparken de doğal durur.
-- Yüzbaşı Volkan, Orgeneral Furkan Ataman, Binbaşı Kemal ve Uğur Sarı yeni, birbirinden ayrı yüzler aldı: tek tek çizilmiş kaş, bıyık ve sakal, yaşlarına uygun ten.
-- Alman miğferleri gerçek biçimini aldı: kenarları artık çeneye kadar inmiyor. Perçinleri ve çene kayışı da var.
-- Alman halk ordusunun yaşlı askerleri kır bıyıklı ve kır sakallı yeni yüzler aldı.
-- Göz kırpan askerlerin kaşları artık göz kapağıyla birlikte aşağı çekilmiyor.
-- Askerlerin yüzleri yenilendi: görüntüsü yenilenen bölümlerde artık her birinin kendi yüzü var. Yaşı, teni, göz rengi, saçı ve sakalı birbirinden farklı.
-- En yüksek ayar: miğferin altındaki yüzler benek benek görünmüyor; dar sokaklarda oyuncunun hemen önündeki gölge de artık kaybolmuyor. Bu ayar biraz da hızlandı.
+- Beyaz Sessizlik: kerterizden sonra işaret önce köpekli kızağı gösterir. Binince bayraklı yolun sıradaki dönemecini, sonunda varacağınız yeri gösterir; yol haritada da çizilidir.
+- Beyaz Sessizlik: bekleyen köpekler karda oturur, çevreye bakınır; gözleri görünür. Bacakları oynamadan kayma düzeltildi, koşarken bacakları dizden ve topuktan bükülür.
+- Beyaz Sessizlik: Aksel sizinle kızağa yürür, Kunuk kızağın yanında bekler. İkisi yanlardan oturunca köpekler kalkar; varınca yanınızda inerler.
+- Beyaz Sessizlik: Alman devriyesi siz sırta varmadan önce kızaklarının başındadır, ilk atışı siz yapabilirsiniz. Sizi fark edince buz levhalarının ardına koşar. Kırık buz artık gerçek siper: mermiyi ve düşmanın görüşünü keser.
+- Beyaz Sessizlik: sırttan buzula giden kızak yolu iki katından uzun. Kırık buzun dışından, buzdağlarının arasından dolanır.
+- Beyaz Sessizlik: çatlağa düşen arkadaşınız orada kalmaz, yanınıza çıkar.
+- Sahil ve gemi toplarında menzil şeridi uzun altyazıların sonunu kapatmaz; bölüm girişindeki yer ve tarih yazısı uzun görev metninin üstüne binmez.
+- Patlamamış Bomba: sokaktaki kum kutularının içi gerçekten kum dolu.
+- Elçinin Kasası: evde fark edilmek daha uzun sürer. Arkası dönük nöbetçiye çömelerek yaklaşıp V ile sessizce bayıltabilirsiniz.
+- Elçinin Kasası: nöbetçilerin üstünde kırmızı işaret var. Göz açıksa sizden yana bakıyor demektir, çevresindeki halka kuşkusunu gösterir.
+- Elçinin Kasası: kasanın başında artık bir nöbetçi dolaşıyor. Onu bayıltıp uşak gelmeden perdenin ardına taşımanız gerekiyor. Kasa açılırken anahtar elinizde görünür.
+- Elçinin Kasası: evden çıkış iki adımlı oldu. Ekranda "BEKLE" ya da "ŞİMDİ ÇIK" yazar; önce çitin ardına, ikinci işarette bahçe kapısına geçersiniz. "Şimdi" yalnız yol gerçekten açıkken söylenir.
+- Elçinin Kasası: uşak duvarın içinden geçmiyor, bahçe kapısını açıp çıkıyor; takip oradan başlıyor.
+- Silahınız yokken aldığınız cephane cebinize girer, Cenk bunu söyler; silahı alınca yedeğinize eklenir.
+- Elçinin Kasası: Çavuş Hasan fotoğraftan sonra birden yanınızda belirmiyor, arkanızdan seslenerek geliyor. İlk saniyelerde ona yanlışlıkla ateş etmek görevi bozmaz.
+- Otomobiller vurulunca duman çıkarır, sonra yanar. Mermi görünen saca çarpar, otomobilin yanından geçen mermi artık durmaz.
+- Uzun görev başlıkları ve "GÖREV TAMAMLANDI" kutusu artık soldaki görev yazısının üstüne binmez.
+- Patlamamış Bomba: elektriği boşaltırken alet iki uca değince kendini tutar, titreme azalır ve voltaj geri yükselmez. Yüksek fare hassasiyetine gerek kalmadı.
+- Patlamamış Bomba: yangın bombaları artık tabancayla değil, elinize aldığınız kum torbasıyla söndürülüyor. Torbayı kırmızı kum kutusundan alırsınız, kum bombanın üstüne gerçekten dökülür.
+- Patlamamış Bomba: uçaksavarın başında düşman uçakları kırmızı çerçeveyle, önüne nişan alınacak yer turuncu halkayla görünür. Uçaklar artık kendi kendine düşmez, yalnız sizin vurduklarınız sayılır.
+- Wake Adası, Kiska ve Burma: Japon askerleri kendi silahlarını taşır ve düşürür. Arisaka tüfeğini, dürbünlü Arisaka'yı, Nambu hafif makineliyi ve Nambu tabancayı siz de kullanabilirsiniz.
+- Wake Adası: kesik telefon tellerini Cenk elleriyle ve penseyle bağlar, silahı elinden iner.
+- Wake Adası: mermilerin alınacağı ve bırakılacağı yer artık adıyla işaretli. Görev yazısı sırayla mermi siperini ve batıdaki topun arkasındaki boş tahta beşiği gösterir.
+- Wake Adası: sahil topunun başında göz daha yukarıda durur, topun gövdesi nişanı ve gemileri kapatmaz.
+- Wake Adası: kucakladığınız top mermisi artık elinizde görünür.
+- Skagerrak: gemiye saldıran bombardıman uçakları ikinci geçişten sonra uzaklaşır; eskiden ufukta dönüp kendi kendine düşebiliyordu.
+- Aynı adı taşıyan çok hedef olduğunda yazılar artık üst üste binmez; ad yalnız en yakın ikisinde yazar, ötekilerde uzaklık.
+- Alman, Türk, Japon ve Sovyet askerlerinin ceketleri dönemindeki gibi boğaza kadar kapalı; yakaları yeniden modellendi. Koltuk altındaki yırtık ve göğüsteki açık lekeler giderildi.
+- Wake Adası: topun üstündeki dalları temizlerken her işte yalnız elinizi attığınız dal düşer.
+- Wake Adası: topun başında düşman gemileri kırmızı çerçeveyle, dürbünde turuncu halkayla görünür; uzaklıkları yazar. Görünmeyen geminin yönünü ok gösterir.
+- Wake Adası: atış düzeltmeleri artık sizin baktığınız yöne göre. Mermi düşünce ekranda hem nereye düştüğü hem hangi tuşla düzelteceğiniz yazar, Bedell de arkanızdan sesle düzeltir.
+- Beyaz Sessizlik: Nanok'un halatı buza çakılı demir kazığa bağlı. Çekerken silah iner, Cenk halatı iki eliyle çeker.
+- Beyaz Sessizlik: gözetleme yerinde Aksel'in dürbünü siperin üstünde durur, E ile alınır. W yaklaştırır, S uzaklaştırır; fare tekeri de çalışır.
+- Beyaz Sessizlik: dürbünden sonra yamaçtan tırmanan Alman devriyesi önce temizlenir, telsiz ondan sonra kullanılır.
+- Beyaz Sessizlik: vericiyi Cenk bıçağıyla parçalar: göstergeler tek tek kırılıp söner, sonunda duman çıkar.
+- Hürtgen Ormanı: kabarmış toprak gerçekten süngüyle yoklanır, silah o sırada iner.
+- Hürtgen Ormanı, Pointe du Hoc, Telsiz Hattı ve Brest Kalesi: mayına basmak artık ağır yaralar; canınız azsa öldürür ve son kayda dönersiniz.
+- Hürtgen Ormanı: tepenin yamacında yeni kum torbalı çukurlar var, savunanların sayısı iki katına yaklaştı, zirveden de takviye iniyor.
+- Hürtgen Ormanı: gözetleme sığınağının önünü, yanlarını ve kapısını muhafızlar tutuyor.
+- Hürtgen Ormanı: cephane sandığına giderken ve dönerken ağaçların arasında pusu var. Çatışma çıkınca Cenk sandığı yere bırakır, sonra yeniden alırsınız.
+- Hürtgen Ormanı: son saldırıda Almanlar dört dalga hâlinde, gerçekten her yandan geliyor.
+- Ses altyazıları, uzun konuşma altyazısı varken "E basılı tut" yazısının üstüne binmez.
+- Oyunun simgesi yenilendi: tüyleri tek tek işlenmiş metal şahin.
+- Hürtgen Ormanı: cephane sandığı iki elde taşınır ve ekranda görünür; yere bırakılınca geri almak kolaylaştı.
+- Toplarda atış düzeltmesi her zaman görevdeki gemiye göre söylenir, arkadaki başka bir gemiye göre değil.
+- Düşman işaretlerinin yazıları ve okları soldaki görev yazısının üstüne binmez.
+- Kravat ve papyonlar yakanın önünde, gerçek bir düğümle durur.
+- Vurulan askerler artık gerçek bir beden gibi düşer: dizleri geriye bükülür, kalçaları çöker, sonra yere uzanırlar. Eskiden geriye köprü kurar gibi katlanabiliyorlardı.
+- Dürbünlü atış: ağır çekimde izlenen mermi baştan yapıldı. Sivri uçlu, bakır gömlekli, gövdesinde yiv izleri var; çevresinde ince bir basınç dalgası görünür.
+- Dürbünlü atış: vuruştan sonra kamera askerin yanına açılır ve düşüşünü yere varana kadar gösterir. Kan artık ince damlalar halinde.
+- Yere düşen askerin altından kar ya da toz kalkar.
+- Ateş edince her silahtan kendi ölçüsünde pirinç kovan çıkar: silahın yanından fırlar, yere düşüp seker ve orada kalır.
+- Mauser, Kar98k ve dürbünlü tüfeklerin kundağı gerçek biçimini aldı: altı yuvarlak, bileği oval. Bütün silahların ahşabı artık taranmış gerçek ceviz.
+- Brest Kalesi: su kovası elinizde görünür, kulpundan taşınır.
+- Kiska: uzaktaki yanardağ yeniden biçimlendirildi; krater ağzı kırık, yamaçları omuzlu, sis yamaca dalga dalga tırmanır. Çizim yöntemi de değişti, bazı bilgisayarlarda karıncalı görünebiliyordu.
+- Yüksekteki hedefin adı pusulanın üstüne binmez, işaretin altına yazılır.
+- Silahını sırtına asan askerlerin tüfeği artık havada durmaz: omuzdan geçen deri kayışıyla asılıdır.
 
 </details>
 
