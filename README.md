@@ -25,17 +25,23 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.86** (23.12.2026). Oyun GitHub'dan 24.12.2026 itibarıyla toplam **102 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.90** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **103 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni son bölüm: Eve Dönüş (Sapanca, 2 Eylül 1945). Cenk terhis treniyle eve dönüyor. Önünde bir köprü, bir istasyon, bir kahve, bir fırın ve bir bahçe kapısı var.
-- Oyunun sonu yenilendi: savaş yılları bir film şeridinde geçiyor, son kareler Cenk'in evinde bitiyor.
-- Cenk'in günlüğünde artık evinden haberler de var: karısına yazdıkları ve bahçe kapısı.
-- Jenerikteki son söz yeni sona göre yazıldı.
-- Telgraf ve elektrik telleri uzaktan kesik kesik görünmüyor (demiryolu olan bölümler).
-- Eski ekran kartlarında ve Düşük ayarda okaliptüs ve çınar gövdeleri artık kapkara görünmüyor.
+- Görüntü yenileniyor: bölümler sırayla baştan elden geçiriliyor. İlk yenilenen bölüm Küçük Stalingrad (Ortona Sokakları).
+- Küçük Stalingrad: evler yeniden yapıldı. Sıva yer yer dökülüyor, altından taş ve tuğla çıkıyor; pencerelerde taş söveler, balkonlar, kiremit çatılar, eski dükkân vitrinleri var.
+- Küçük Stalingrad: yıkıntılar gerçek kırık tuğla, sıva ve kiremit parçalarından oluşuyor. Meydandaki çeşme de yenilendi; belediyenin artık taş kemerli bir revağı ve durmuş bir saati, önünde bırakılmış bir pazar yeri, karşısında devrilmiş kahve masaları var.
+- Küçük Stalingrad: kasabanın ucundaki Aragon kalesinin burçları gerçek birer yıkıntı oldu: kesme taş örgü, mazgallar, top yemiş duvarlar ve kırık tepeler.
+- Küçük Stalingrad: ışık baştan kuruldu. Alçak sabah güneşi sokağa yandan vuruyor, ıslak taşlar ve su birikintileri çevresini yansıtıyor (yansıma üst görüntü ayarlarında).
+- Küçük Stalingrad: askerlerin üniforması ve teçhizatı çamurlu, ıslak ve yıpranmış; yüzlerde gözenek, kırışık ve sakal ayrıntısı var, kaşlar kıl kıl. Cenk, Volkan, Furkan, Uğur ve Kemal'in yüzleri de elden geçti. Ceket ve pantolonlar gerçek kumaş gibi kıvrılıyor.
+- Küçük Stalingrad: duman, alev, kıvılcım, mermi izi ve yanık izleri yeniden yapıldı.
+- Küçük Stalingrad: Cenk'in elindeki silah ve kolu bulunduğu yerin ışığını alıyor: gölgede kararıyor, yağmurda ıslanıyor. Ceketin yeni gerçek kumaş gibi buruşuyor.
+- Küçük Stalingrad: kasabanın doğusundaki deniz artık gerçek dalgalarla kıpırdıyor.
+- Bölümden bölüme geçerken önceki bölümün modelleri ve dokuları ekran kartının belleğinden boşaltılıyor: uzun oturumlarda bellek dolmuyor.
+- Güncelleme penceresi artık GitHub'dan inen dosyanın gerçek adını yazıyor: The.War.Hawk.exe.
+- Askerler artık şarjör ve tarak değiştiriyor, sürgü çekiyor, bombayı savurarak atıyor, vurulunca sarsılıyor. Amerikan askerleri kendi tüfekleri Garand'ı taşıyor.
 
 </details>
 
