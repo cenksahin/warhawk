@@ -6,7 +6,15 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 25.12.2026 itibarıyla toplam **104 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 25.12.2026 itibarıyla toplam **105 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.92 (25.12.2026)
+
+- Son Perde: görüntüsü yenilenen üçüncü bölüm. Berlin'in sokakları baştan yapıldı: yıkık apartman cepheleri, moloz yığınları, tramvay rayları, ilan kuleleri ve dağılmış ev içleri var.
+- Son Perde: Başbakanlık yeniden modellendi. Kurşun ve bomba yemiş yivli sütunları, dişli taş saçağı, yere devrilmiş sütun parçaları var; binanın duvarındaki renkli şeritler de düzeldi.
+- Son Perde: alçak güneş sokağa yandan vuruyor, duman ve toz ışığı süzüyor.
+- Düşük ve Orta ayar: askerlerin elindeki silahlar gölgede mavi parlamıyor, askerler turuncuya dönmüyor. Raylar, çatılar ve kapılar olduğundan koyu görünüyordu, düzeldi.
+- Yenilenen bölümlerde gölgedeki askerlerin yüzleri artık seçiliyor, kapkara kalmıyor.
 
 ## 1.1.91 (25.12.2026)
 
