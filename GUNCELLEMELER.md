@@ -6,7 +6,26 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **129 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **130 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.110 (26.12.2026)
+
+- Elçinin Kasası: kar altındaki Ankara sokakları, dönemin otomobilleri ve üstü karlı bahçe duvarları yenilendi.
+- Pointe du Hoc: bomba çukurlarının kenarına savrulmuş toprak yığınları, hava yemiş beton sığınaklar ve bulutlu sabah göğü geldi.
+- Çitler: Normandiya'nın çalı duvarlı tarlaları, çayırları ve taş evleri yenilendi.
+- Gökten İniş: uçağın kapısından bakınca tarlaları, yolları ve nehriyle ufka kadar uzanan Hollanda ovası görünüyor; çayırlar gerçek kısa ot, inen paraşütlerin kumaşı buruşuk.
+- Tel Örgü: esir kampının koğuşları mum ve fener ışığıyla yeniden aydınlatıldı; saman şilteler, buruşuk battaniyeler ve döküm soba geldi, saman balyaları, su yolları ve yükleme rampası yeniden yapıldı.
+- Wake Adası: mercan molozuyla örtülü, kütük ve kum torbasıyla desteklenmiş sığınaklar yeniden yapıldı; içlerinde yanan fenerler var.
+- Prohorovka: Panther tanklarının kaybolan kamuflajı geri geldi; bozkır ve biçilmiş çayırlar en üst görüntü ayarında seyrek öbekler yerine sık, rüzgârda dalgalanan otla kaplı.
+- Alman tankları, saldırı topları ve tanksavarları savaşın son iki yılındaki üç renkli kamuflaj boyasını taşıyor (D-Günü, Çitler, Kanallar, Waal Geçişi, Tank Avcısı ve Son Perde); gölgede kapkara görünmüyorlar.
+- Dikenli tel ve telgraf telleri uzaktan kırık kırık görünmüyor.
+- Askerlerin çizmeleri kuru yaz günlerinde siyah deri olarak görünüyor; çamur ve toz yalnız ayak bileğinde kalıyor.
+- Karargâh masalarında o bölgenin sahra haritası duruyor (Kanallar, Hürtgen Ormanı, Wake Adası ve Kiel'deki liman kumandanlığı).
+- Bomba çukurlarının yamaçları yürüyerek çıkılacak kadar yatık; yan yana çukurlarda ayağa takılan görünmez basamaklar kalktı.
+- Yanan gemici fenerlerinin camı artık içten aydınlanıyor; Hürtgen'deki tepe sığınağına ve Kiel'deki liman kumandanlığına masa lambası, büro eşyası ve duvar haritası kondu.
+- Yamaçlardaki çakıllar ve kayalar toprağa oturuyor, havada asılı durmuyor; Tunus'ta top mevzilerinin dik yamaçları gerçek kaya görünümünde.
+- Yerdeki cephane kutuları gölgede ve gecede kapkara görünmüyor; Wake Adası'nın ay ışığında nöbetçiler ve siperler daha iyi seçiliyor.
+- Düşük ve Orta görüntü ayarında gün doğumu ve gün batımında güneşin çevresi sarı bir leke gibi görünmüyor.
 
 ## 1.1.109 (26.12.2026)
 
