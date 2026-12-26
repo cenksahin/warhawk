@@ -6,7 +6,29 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **124 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **125 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.107 (26.12.2026)
+
+- Bölümlerin güncelleme sonrası ilk açılışı Düşük ve Orta ayarda yarıdan kısa sürüyor. Görüntü malzemeleri yükleme ekranında, kaçının hazır olduğunu gösteren sayaçla hazırlanıyor. Önceki sürümlerden kalan gereksiz görüntü önbelleği de kendiliğinden siliniyor.
+- Düşük ve Orta ayarda ilk ateşte, ilk patlamada ve yeni bir yere bakınca yaşanan anlık donmalar giderildi.
+- Bölümler çok daha az bellek kullanıyor; en büyük fark şehirlerde. Belleği az bilgisayarlarda yükleme kısalır, oyun başındaki takılmalar azalır.
+- Seeadler: gece aydınlandı, rıhtım, gemi ve nöbetçiler karanlıkta seçiliyor.
+- Seeadler: kıç ve baş güvertenin eksik kaplaması tamamlandı; güvertede yürürken altta deniz görünmüyor.
+- Seeadler: ambar merdivenlerine binerken ve inerken baş tavandan geçmiyor.
+- Seeadler: motorbota artık halat merdivenle, W ve S tuşlarıyla iniliyor.
+- Seeadler: Harris, işaretli altı nöbetçiden başka askerler de çıkabileceğini ve uçaksavar makinelilerinden uzak durulmasını söylüyor.
+- Seeadler: patlamadan sonra liman ateşi kesiliyor; bölüm, torpido botu tam yol açığa çıkarken bitiyor.
+- Seeadler ve Brunsbüttel: İngiliz torpido botu baştan yapıldı: pencereli dümen evi, içine girilen açık köprü, dümen, direk, kovanlar ve korkuluk. Son sahnede Cenk, Harris ve Dobbs köprüde birlikte duruyor.
+- Brunsbüttel: gece baştan aydınlatıldı; rıhtım, kilit kapıları, kule ve nöbetçiler karanlıkta seçiliyor, rıhtıma granit döşeme geldi.
+- Brunsbüttel: geminin köprüsüne dümen, makine telgrafı, pusula, konuşma boruları, harita masası ve göstergeler kondu; kaptan Ellwood ve gözcü köprüde duruyor.
+- Brunsbüttel: savaş sancağı çekilince komandolar ve topçular güverteye çıkıyor.
+- Brunsbüttel: çıkarma yerindeki Alman askerleri siperlere ve binaların çevresine dağıldı; arkadan, sudan asker gelmiyor.
+- Brunsbüttel: makine ve pompa dairelerine tavandan sarkan lambalar asıldı, içerisi görünür oldu.
+- Brunsbüttel: makine dairesine girmeden önce içerinin korunabileceği söyleniyor.
+- Brunsbüttel: üçüncü patlayıcıdan sonra makine dairesi, pompa dairesi ve kule birlikte patlıyor.
+- Bastogne: sargı yerinin yıkılmış halindeki moloz, bombadan önce de sokakta duruyordu; artık bomba düşünce ortaya çıkıyor.
+- Vurulan askerlerden sıçrayan kan, yuvarlak kırmızı lekeler gibi değil, gerçek damlalar gibi görünüyor.
 
 ## 1.1.106 (26.12.2026)
 
