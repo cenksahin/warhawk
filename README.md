@@ -27,30 +27,20 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.107** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **125 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.108** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **127 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Bölümlerin güncelleme sonrası ilk açılışı Düşük ve Orta ayarda yarıdan kısa sürüyor. Görüntü malzemeleri yükleme ekranında, kaçının hazır olduğunu gösteren sayaçla hazırlanıyor. Önceki sürümlerden kalan gereksiz görüntü önbelleği de kendiliğinden siliniyor.
-- Düşük ve Orta ayarda ilk ateşte, ilk patlamada ve yeni bir yere bakınca yaşanan anlık donmalar giderildi.
-- Bölümler çok daha az bellek kullanıyor; en büyük fark şehirlerde. Belleği az bilgisayarlarda yükleme kısalır, oyun başındaki takılmalar azalır.
-- Seeadler: gece aydınlandı, rıhtım, gemi ve nöbetçiler karanlıkta seçiliyor.
-- Seeadler: kıç ve baş güvertenin eksik kaplaması tamamlandı; güvertede yürürken altta deniz görünmüyor.
-- Seeadler: ambar merdivenlerine binerken ve inerken baş tavandan geçmiyor.
-- Seeadler: motorbota artık halat merdivenle, W ve S tuşlarıyla iniliyor.
-- Seeadler: Harris, işaretli altı nöbetçiden başka askerler de çıkabileceğini ve uçaksavar makinelilerinden uzak durulmasını söylüyor.
-- Seeadler: patlamadan sonra liman ateşi kesiliyor; bölüm, torpido botu tam yol açığa çıkarken bitiyor.
-- Seeadler ve Brunsbüttel: İngiliz torpido botu baştan yapıldı: pencereli dümen evi, içine girilen açık köprü, dümen, direk, kovanlar ve korkuluk. Son sahnede Cenk, Harris ve Dobbs köprüde birlikte duruyor.
-- Brunsbüttel: gece baştan aydınlatıldı; rıhtım, kilit kapıları, kule ve nöbetçiler karanlıkta seçiliyor, rıhtıma granit döşeme geldi.
-- Brunsbüttel: geminin köprüsüne dümen, makine telgrafı, pusula, konuşma boruları, harita masası ve göstergeler kondu; kaptan Ellwood ve gözcü köprüde duruyor.
-- Brunsbüttel: savaş sancağı çekilince komandolar ve topçular güverteye çıkıyor.
-- Brunsbüttel: çıkarma yerindeki Alman askerleri siperlere ve binaların çevresine dağıldı; arkadan, sudan asker gelmiyor.
-- Brunsbüttel: makine ve pompa dairelerine tavandan sarkan lambalar asıldı, içerisi görünür oldu.
-- Brunsbüttel: makine dairesine girmeden önce içerinin korunabileceği söyleniyor.
-- Brunsbüttel: üçüncü patlayıcıdan sonra makine dairesi, pompa dairesi ve kule birlikte patlıyor.
-- Bastogne: sargı yerinin yıkılmış halindeki moloz, bombadan önce de sokakta duruyordu; artık bomba düşünce ortaya çıkıyor.
-- Vurulan askerlerden sıçrayan kan, yuvarlak kırmızı lekeler gibi değil, gerçek damlalar gibi görünüyor.
+- Hürtgen Ormanı: sık ve loş ladin ormanı, yağmurla ıslanmış çamurlu zemin, düşmüş dallar, kütükler, yosunlu taşlar ve eğreltiler; gece hücumunda çevre artık seçiliyor, göz gözü görmez karanlık kalktı.
+- İleryoz: kuru yaz otları, taş duvarlı yamaçlar, ağarmış toprak yollar ve gerçekçi deniz kıyısı yenilendi.
+- Manastır Tepesi: harabe manastırın kesme taşı, moloz yığınları, taraçalı yamaçlar ve sabah pusu yenilendi.
+- Karlı Orman: köyün çevresine ve yol kenarlarına karlı ladin koruları, kapalı kar göğü, taş evler geldi; top mermisi çukurlarında kar tozu ve savrulan toprak görünüyor.
+- Son Nöbet: Haydarpaşa Garı gerçeğine uygun olarak yeniden yapıldı (arduvaz çatı, çatı pencereleri, saatli alınlıklar, denize bakan külahlı kuleler).
+- Askerlerin yüzünde ve boynunda kir artık doğal dağılıyor, boyundaki köşeli leke giderildi.
+- Patlayan cephane yığınları boyalı ahşap sandıklardan oluşuyor.
+- Şehir bölümleri (İstanbul, Ortona) belleğin yaklaşık yarısıyla açılıyor.
+- Kiska: bölüm eskisinin yaklaşık yarısı sürede açılıyor.
 
 </details>
 
