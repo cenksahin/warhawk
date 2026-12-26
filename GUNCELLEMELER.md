@@ -6,7 +6,19 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **125 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **127 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.108 (26.12.2026)
+
+- Hürtgen Ormanı: sık ve loş ladin ormanı, yağmurla ıslanmış çamurlu zemin, düşmüş dallar, kütükler, yosunlu taşlar ve eğreltiler; gece hücumunda çevre artık seçiliyor, göz gözü görmez karanlık kalktı.
+- İleryoz: kuru yaz otları, taş duvarlı yamaçlar, ağarmış toprak yollar ve gerçekçi deniz kıyısı yenilendi.
+- Manastır Tepesi: harabe manastırın kesme taşı, moloz yığınları, taraçalı yamaçlar ve sabah pusu yenilendi.
+- Karlı Orman: köyün çevresine ve yol kenarlarına karlı ladin koruları, kapalı kar göğü, taş evler geldi; top mermisi çukurlarında kar tozu ve savrulan toprak görünüyor.
+- Son Nöbet: Haydarpaşa Garı gerçeğine uygun olarak yeniden yapıldı (arduvaz çatı, çatı pencereleri, saatli alınlıklar, denize bakan külahlı kuleler).
+- Askerlerin yüzünde ve boynunda kir artık doğal dağılıyor, boyundaki köşeli leke giderildi.
+- Patlayan cephane yığınları boyalı ahşap sandıklardan oluşuyor.
+- Şehir bölümleri (İstanbul, Ortona) belleğin yaklaşık yarısıyla açılıyor.
+- Kiska: bölüm eskisinin yaklaşık yarısı sürede açılıyor.
 
 ## 1.1.107 (26.12.2026)
 
