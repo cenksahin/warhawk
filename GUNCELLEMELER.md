@@ -6,7 +6,32 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **115 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **117 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.103 (26.12.2026)
+
+- Kanatlar: İç Anadolu gökten bakınca baştan yapıldı: sürülmüş tarlalar, kavak sıraları, ufukta sıradağlar. Pist yamalı ve lastik izli, atış hedefleri yamalı, kurşun delikli keten panolar.
+- Gelgit: Trakya kıyısı, tarlaları ve ağaç sıralarıyla gerçek bir ova; deniz doğal mavi, havaalanlarının pistleri yıpranmış ve otla çevrili.
+- Uçan Bombalar: Kent kırı çitli tarlalar, korular ve tebeşir yarlarıyla kuruldu.
+- Fiyort Avı: fiyordun iki yakası karlı çam ormanı, dağları gerçek kaya ve kar; su yansımalı.
+- Kara Perşembe: uçağın içi artık karanlık değil, çıplak alüminyum gövde pencereden giren ışığı yansıtıyor. Seyir masasında gerçek harita, pergel ve hesap diski, telsiz odasında defter, bomba yuvasında işaretli bombalar var; tavandan içeri sarkan parçalar kalktı, dış boyası ve perçinleri düzeldi.
+- Bölümlerde bulunan gizli dosyalar artık havada dönen kutular değil: yerde ya da masada duran, damgalı ve ataşlı gerçek karton dosyalar.
+- Türk Mauser'i ve Alman tüfeğinin emniyet mandalı, tetik korkuluğu ve sürgü topuzu düzeltildi.
+- Dalgaların üstündeki sarı lekeler gitti, uzaktaki deniz daha doğal köpürüyor.
+- Düşük ve Orta ayarda uzak ağaçlar gerçek ağaç gibi görünüyor, oyun da biraz hızlandı.
+- Havadan bakınca ağaçlar simsiyah değil, güneş alan yeşil taçlar.
+- Düşük ve Orta ayarlarda deniz, göl ve nehirler artık üst ayarlardaki gerçek dalgalarla çiziliyor; su yakından kum tepeleri gibi durmuyor, dibi de derinlikle kararıyor.
+- Hangarlar yenilendi: tek tek seçilen oluklu sac levhalar, akan pas, çok gözlü pencereler, arka kapı ve havalandırma panjuru.
+- Uçakların gölgede kalan yanı artık simsiyah değil, güneşli topraktan yansıyan ışığı alıyor.
+- Dükkân vitrinlerinin dökülen boyası yakından basamak basamak görünmüyor, gerçek ahşaptaki gibi lif lif kalkıyor.
+- Karlı fiyortlarda su kenarında ıslak, karsız bir kaya kuşağı var.
+- Bastogne: kasaba, ormanlar ve bütün evreler (sisli sabah, ayaz gün, Noel gecesi, şafak, akşam) yeni ışıkla kuruldu: taş evler, karlı ladinler, kürenmiş kar yığınları, çiğnenmiş karda bot izleri.
+- Sisli havada uzak ağaçlar ve tepeler artık doğal biçimde pusta eriyor; ufukta koyu ya da gökten parlak bir bant kalmıyor. Bütün ayarlarda geçerli.
+- Tank ve kamyonların gölgede kalan yanı simsiyah kesilmiyor; Düşük ve Orta ayarda boyaları güneşte solmuş gibi açık durmuyor, ıslak zırh ayna gibi bembeyaz parlamıyor.
+- Yokuş yukarı giden kaldırım taşları merdiven gibi basamaklanmıyor.
+- Kar, parke taşı, çakıl ve tuğla yüzeyleri ışığı artık doğru yönden alıyor (dokular yana yatıkmış gibi aydınlanıyordu).
+- Projektör huzmeleri yakından bembeyaz bir çubuk gibi durmuyor, arkasındaki gemi ve binalar görünüyor.
+- Tuğla binaların taş temeli ve kapı basamakları güneşte beyazlamıyor, gerçek granit rengini aldı.
 
 ## 1.1.102 (26.12.2026)
 
