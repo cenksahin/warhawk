@@ -6,7 +6,34 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 25.12.2026 itibarıyla toplam **111 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **114 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.100 (26.12.2026)
+
+- Uzun kiremit çatılar ortada fazla bel verip altındaki koyu tahtayı açıkta bırakıyordu (Eğitim kampının karargâhı gibi); kiremit yüzü artık bütün.
+- İstanbul'daki motorlu teknenin havalandırma boruları yuvarlak dirsekli ve kıvrık ağızlı.
+- Eğitim kampı, Kuzey Afrika, İstanbul, Adana, Sicilya, Chiunzi Geçidi, Normandiya, Prohorovka ve Flak Kulesi yeni ışıkla kuruldu: güneş duvardan ve topraktan yansıyıp gölgeyi aydınlatır, pusun içinden ışık süzülür, gölgeler yerine oturur.
+- Harita kenarının ötesi artık boş bir ova değil: Sicilya'da tarlalar, zeytinlikler ve dağlar, Adana'da Toroslar, Normandiya'da çitli tarlalar ve korular görünür.
+- Chiunzi Geçidi: ovanın ucunda Vezüv yükseliyor, geçidi çeviren dağlar kayalık ve ormanlık.
+- Prohorovka: buğday tek tek başaklı, rüzgârda dalgalanan sık bir tarla oldu; tank paletinin ezdiği yerde sapları yatıyor.
+- Yanan kentlerin ufkunda rüzgârla eğilen yüksek duman sütunları var (Flak Kulesi, Berlin, Köln, Varşova, Ortona).
+- Demiryolu baştan yapıldı: gerçek kesitli paslı ray, üstünde tekerleğin parlattığı yüz, bağlantı plakaları, çatlak ahşap traversler ve kırma taş balast.
+- Flak Kulesi'nin damı günlerce dövülmüş görünüyor: is izleri, kopmuş beton, kovan yığınları, toplara giden kablolar. Tünel ve katlardaki borular düz, paslı çelik.
+- İstanbul rıhtımının taşı yağmurda ıslak parlar.
+- Tarla ve teras duvarları düz bir kutu yerine taş taş örülü kuru duvar oldu; yer yer yıkık, araziye uyarak iner çıkar (Troina Tepesi, Chiunzi Geçidi, Normandiya).
+- Troina'nın yamaçları çıplak kum gibiydi; ağustosta sararmış, rüzgârda dalgalanan otla kaplandı. Eğitim kampının bozkırında da kuru ot var.
+- Ağaç ve çalıların oyuncak gibi canlı yeşili doğal, zeytine çalan bir yeşile çekildi; zeytin ağaçlarının yaprağı artık gümüş grisi.
+- Düşük ve Orta ayarda gölgede kalan duvarlar, ağaçlar ve askerler neredeyse simsiyah çiziliyordu; gölgeler artık en yüksek ayardaki gibi gökten ve yerden aydınlanıyor, güneşli duvarlar da bembeyaz parlamıyor. Zayıf bilgisayardaki görüntü en yüksek ayara çok yaklaştı (yenilenen bölümlerde).
+- Uzaktaki ağaçlar yakındakilerden iki üç kat açık renkli görünüyordu; koyulukları eşitlendi, düz bir keçe gibi duran taçlarında yaprak öbekleri seçiliyor, ağaç sıraları manzarada doğal duruyor.
+- Eğitim kampının atış yerinde kalas kaplı, arkası toprak yığma gerçek bir kurşun seti var; Troina kapısının iki yanındaki sur taş örgülü ve tepesi yıkık.
+- Beyaz Sessizlik: denizdeki buzdağları yumuşak tepecikler gibi değil, kırık yüzlü, katmanlı gerçek buz gibi duruyor.
+- Evlerin taban taşı duvarın altında simsiyah bir kuşak gibi duruyordu; gerçek kesme taş rengine getirildi.
+- Çayırdaki kuru ot öbekleri turuncuya kaçmıyor, soluk saman renginde.
+- Yamaçtaki sandıklar zemine yatıyor, bir köşeleri havada kalmıyor.
+- Düşük ve Orta ayarda kameranın yanından geçen iz mermisi ekranı kesen beyaz bir şerit gibi duruyordu; artık ince, parlayan bir çizgi.
+- Düşük ve Orta ayarda motosikletin tekerlekleri dolu birer disk gibi duruyordu; jantın telleri artık görünüyor.
+- Düşük ve Orta ayarda gece sokaktaki su birikintileri simsiyah birer leke gibi duruyordu; artık ıslak taş gibi görünüyor.
+- Kuzey Afrika'da iki top mevzisindeki sandık ve variller düşman erinin üstüne denk geliyordu; yerleri düzeltildi.
 
 ## 1.1.98 (25.12.2026)
 
