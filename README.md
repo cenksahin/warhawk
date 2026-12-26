@@ -27,26 +27,35 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.98** (25.12.2026). Oyun GitHub'dan 25.12.2026 itibarıyla toplam **111 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.100** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **114 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Oyun yeni bir açılış filmiyle başlıyor: birlikler Köln sokaklarında ilerler, hücuma kalkar, top ateş eder; ardından oyunun metal başlığı gelir ve menü açılır. Bir tuşla geçilir, Ayarlar'dan kapatılabilir.
-- Patlamalar baştan yapıldı: beyaz parlama, kıvrılan ateş topu, içinde kor kalan is ve dağılan koyu duman gerçek akışkan hesabıyla üretildi.
-- Yavaş bilgisayarda bir patlamanın ateşi, kırılan camın parçaları ve kısa süren öbür efektler bazen hiç görünmüyordu. Düzeltildi.
-- Tank ve top atışında namludan ileri barut dumanı fışkırır, alçak namlu yerden toz kaldırır.
-- Pilot ve Sovyet tankçı başlıkları başa oturur, alın artık başlığı delmez. Japon miğferi ve geniş kenarlı orman şapkası gözlerin üstüne inmiyor, bere saça oturuyor.
-- Askerlerin kol bantları gömleğin koluna sarılır, ceketlerin yen ağzı bileği düzgünce sarar (el kumaşı delmiyor), atletin yakası biyeli. Üniforma kumaşındaki koyu lekeler kalktı.
-- Silahı tutan eller yenilendi: boğumu, damarı, tırnağı ve avuç çizgileri gerçek bir elden. Tabancada işaret parmağı tetikte durur, başparmak gövdenin yanında uzanır; tüfekte parmaklar kundağı sarar. Bıçak, pense ve öbür aletler de yeni elle tutulur.
-- P38 tabancanın çeliği koyu gri, lacivert durmuyor; kabzasındaki mavi bant koyu deri sargı oldu.
-- Şehir bölümleri (Köln, Berlin, Varşova, Ortona) daha hızlı çalışır: moloz, cephe süsü, perde ve mobilya uzaktayken görüntü aynı kalarak daha az üçgenle çizilir.
-- Köln, Berlin, Varşova ve Ortona'da gölgedeki yüzler lacivert durmuyor: yerden yansıyan ışık artık taşın ve toprağın renginde.
-- Aynı şehirlerde meşe, kayın, dişbudak ve çınarların tacı yuvarlak kubbe biçiminde, tepeleri düz kesik durmuyor; uzaktaki ağaç yaklaşınca biçim ve renk değiştirmiyor.
-- Gökte güneşin çevresinde görünen köşeli, koyu gölge kalktı.
-- Cenk'in, Volkan'ın, Uğur'un, Furkan'ın ve Kemal'in kaşları tek tek kıl kıl görünür; yakından boyanmış gibi durmuyor. Cenk'in göz çevresindeki sert çizgi kalktı.
-- Cenk'in saçı her ışıkta kumral, gözleri ela görünür; gölgede saçı siyaha, gözleri griye dönmüyor.
-- Açık yakalı ceketlerde gömleğin yakası dikişli ve gölgeli; boynun altındaki üçgen levha kalktı. Kravatların düğümü ve kıvrımı gerçeği gibi.
+- Uzun kiremit çatılar ortada fazla bel verip altındaki koyu tahtayı açıkta bırakıyordu (Eğitim kampının karargâhı gibi); kiremit yüzü artık bütün.
+- İstanbul'daki motorlu teknenin havalandırma boruları yuvarlak dirsekli ve kıvrık ağızlı.
+- Eğitim kampı, Kuzey Afrika, İstanbul, Adana, Sicilya, Chiunzi Geçidi, Normandiya, Prohorovka ve Flak Kulesi yeni ışıkla kuruldu: güneş duvardan ve topraktan yansıyıp gölgeyi aydınlatır, pusun içinden ışık süzülür, gölgeler yerine oturur.
+- Harita kenarının ötesi artık boş bir ova değil: Sicilya'da tarlalar, zeytinlikler ve dağlar, Adana'da Toroslar, Normandiya'da çitli tarlalar ve korular görünür.
+- Chiunzi Geçidi: ovanın ucunda Vezüv yükseliyor, geçidi çeviren dağlar kayalık ve ormanlık.
+- Prohorovka: buğday tek tek başaklı, rüzgârda dalgalanan sık bir tarla oldu; tank paletinin ezdiği yerde sapları yatıyor.
+- Yanan kentlerin ufkunda rüzgârla eğilen yüksek duman sütunları var (Flak Kulesi, Berlin, Köln, Varşova, Ortona).
+- Demiryolu baştan yapıldı: gerçek kesitli paslı ray, üstünde tekerleğin parlattığı yüz, bağlantı plakaları, çatlak ahşap traversler ve kırma taş balast.
+- Flak Kulesi'nin damı günlerce dövülmüş görünüyor: is izleri, kopmuş beton, kovan yığınları, toplara giden kablolar. Tünel ve katlardaki borular düz, paslı çelik.
+- İstanbul rıhtımının taşı yağmurda ıslak parlar.
+- Tarla ve teras duvarları düz bir kutu yerine taş taş örülü kuru duvar oldu; yer yer yıkık, araziye uyarak iner çıkar (Troina Tepesi, Chiunzi Geçidi, Normandiya).
+- Troina'nın yamaçları çıplak kum gibiydi; ağustosta sararmış, rüzgârda dalgalanan otla kaplandı. Eğitim kampının bozkırında da kuru ot var.
+- Ağaç ve çalıların oyuncak gibi canlı yeşili doğal, zeytine çalan bir yeşile çekildi; zeytin ağaçlarının yaprağı artık gümüş grisi.
+- Düşük ve Orta ayarda gölgede kalan duvarlar, ağaçlar ve askerler neredeyse simsiyah çiziliyordu; gölgeler artık en yüksek ayardaki gibi gökten ve yerden aydınlanıyor, güneşli duvarlar da bembeyaz parlamıyor. Zayıf bilgisayardaki görüntü en yüksek ayara çok yaklaştı (yenilenen bölümlerde).
+- Uzaktaki ağaçlar yakındakilerden iki üç kat açık renkli görünüyordu; koyulukları eşitlendi, düz bir keçe gibi duran taçlarında yaprak öbekleri seçiliyor, ağaç sıraları manzarada doğal duruyor.
+- Eğitim kampının atış yerinde kalas kaplı, arkası toprak yığma gerçek bir kurşun seti var; Troina kapısının iki yanındaki sur taş örgülü ve tepesi yıkık.
+- Beyaz Sessizlik: denizdeki buzdağları yumuşak tepecikler gibi değil, kırık yüzlü, katmanlı gerçek buz gibi duruyor.
+- Evlerin taban taşı duvarın altında simsiyah bir kuşak gibi duruyordu; gerçek kesme taş rengine getirildi.
+- Çayırdaki kuru ot öbekleri turuncuya kaçmıyor, soluk saman renginde.
+- Yamaçtaki sandıklar zemine yatıyor, bir köşeleri havada kalmıyor.
+- Düşük ve Orta ayarda kameranın yanından geçen iz mermisi ekranı kesen beyaz bir şerit gibi duruyordu; artık ince, parlayan bir çizgi.
+- Düşük ve Orta ayarda motosikletin tekerlekleri dolu birer disk gibi duruyordu; jantın telleri artık görünüyor.
+- Düşük ve Orta ayarda gece sokaktaki su birikintileri simsiyah birer leke gibi duruyordu; artık ıslak taş gibi görünüyor.
+- Kuzey Afrika'da iki top mevzisindeki sandık ve variller düşman erinin üstüne denk geliyordu; yerleri düzeltildi.
 
 </details>
 
