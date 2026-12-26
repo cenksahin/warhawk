@@ -6,7 +6,19 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **117 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **121 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.104 (26.12.2026)
+
+- Düşük ve Orta ayarların görüntüsü en yüksek ayara çok yaklaştı: güneşli toprak, duvar ve araçlar solgun durmuyor, uzaktaki ağaçlar ve tepeler göğün pusuna karışıyor, ıslak kum ve yollar göğü yansıtıyor. Oyun yavaşlamadı.
+- Su birikintilerinin kenarındaki siyah çizgi gitti.
+- Patlamamış Bomba: Marlow Sokağı yeni ışığıyla nemli, puslu bir Londra sabahı; köprünün altındaki çukurun üstünde gerçek kalaslardan bir kapak var.
+- Patlamamış Bomba: Saatçi Finch dönemin dükkâncısı gibi giyindi: uzun iş önlüğü, papyon, kasket, tel gözlük, kır bıyık. Dükkânı daha aydınlık; ayaklı saatin kadranı ve sarkacı camın ardından görünüyor.
+- Duvarlardaki kurşun ve şarapnel izleri içi boş halka gibi değil, derin birer çukur gibi görünüyor.
+- Sömbeki: liman, köy ve tepeler ay ışığında baştan aydınlatıldı. Rıhtımın arkasındaki içinden deniz görünen yarık kapandı, taş plaka döşendi; gece ufku denizle birleşiyor, devriye botunun kamarası boyalı ahşap.
+- Brest Kalesi: şafak, sabah ve gece yeni ışığıyla baştan yapıldı. Kışlanın en yüksek ayarda hiç çizilmeyen pencere ve kapı kemerleri yerine geldi; tuğla duvar boydan boya kesintisiz.
+- Bomba çukurlarının çevresindeki bembeyaz taşların yerine yörenin kendi taşı geldi; araç izlerindeki beyaz su lekeleri kalktı.
+- Askerlerin yüzleri gölgede ve kapalı havada koyu kızıl kalmıyor, tenleri doğal. Yaşlı askerlerin ve saatçinin kaşı ile bıyığı gerçek kır renginde.
 
 ## 1.1.103 (26.12.2026)
 
