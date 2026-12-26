@@ -6,7 +6,26 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **114 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **115 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.102 (26.12.2026)
+
+- Yeni ana menü: gün batımında, yıkık bir köyün önünde mola veren tank ve askerleri; bayrak rüzgârda dalgalanıyor, ufukta duman yükseliyor, görüntü hafifçe kayıyor.
+- Yükleme ekranlarının fotoğrafları oyunun yeni görüntüsüyle baştan çekildi; Bölüm Seç kartlarında da her bölümün kendi yeri görünüyor.
+- Yüzük: Stalingrad'ın meydanları, yanmış evleri ve sokakları yeni ışıkla kuruldu; kar ezilmiş, isli ve çamurlu. Bodrumların tavanı badanalı tuğla tonoz oldu, içleri artık sisle dolmuyor.
+- Seeadler: Kiel tersanesi ve rıhtımı yeni ışıkla kuruldu; beton plaklar, raylar, dökme demir babalar ve örgülü bağlama halatları gerçek görünüyor. Kruvazörün filikaları kaplama çizgileri, mataforaları ve branda bağlarıyla tamamlandı.
+- Waal Geçişi: nehir setleri, çayırlar ve köprü yeni ışıkla kuruldu; kıyıda kavak ve söğüt var, nehir sakin akıyor.
+- Karlı yollarda gerçek bot izleri ve tekerlek izleri var; duvar diplerinde rüzgârın yığdığı doğal kar setleri.
+- Kavaklar üst üste konmuş toplar gibi değil, dolu ve sivrilen gerçek kavak biçiminde. Uzaktaki çalılar artık kaybolmuyor.
+- Tank, kamyon, otomobil ve motosikletin altında temas gölgesi var; kapalı havada araçlar havada duruyormuş gibi görünmüyor.
+- Denizaltının kulesi ayrıntılandı: korkuluk, gömme basamaklar, su boşaltma yarıkları ve tutamak boruları.
+- Limanlarda ve nehirlerde su, açık denizdeki gibi köpürmüyor; sakin ve yansımalı.
+- Bayraklar yakından keskin, dikişli kumaş gibi.
+- Düşük ve Orta ayarda duman ve sis perdesi beyaz pamuk gibiydi, artık gerçek duman renginde. Çayırdaki su birikintilerinin beyaz çerçevesi de kalktı.
+- Son Perde: bazı yanık evlerin duvarları simsiyah kalıyordu, düzeldi.
+- Flak Kulesi: kuleye giden cadde granit parke ve kaldırımlı.
+- Gecede yoldaki su birikintileri ve çalılar daha doğal; yoldaki oval koyu lekeler kalktı.
+- Adana istasyonunun peronu granit bordürlü.
 
 ## 1.1.100 (26.12.2026)
 
