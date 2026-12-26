@@ -6,7 +6,12 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **121 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **124 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.106 (26.12.2026)
+
+- Brunsbüttel: ele geçirilen Alman motorbotu rıhtımdan ayrılmıyor, bölüm bitirilemiyordu; bot artık yol alıyor.
+- Ana menü: bazı ekran kartlarında, bahçedeki tankın ve askerlerin durduğu yerde kısa süreliğine beliren yatay çizgiler giderildi.
 
 ## 1.1.104 (26.12.2026)
 
