@@ -6,7 +6,12 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **127 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 26.12.2026 itibarıyla toplam **129 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.109 (26.12.2026)
+
+- Nişan alınca hedef artık açıkça görünüyor: Mauser, Kar98k, Mosin, Enfield, Arisaka, G43, StG 44, PPSh ve MG 42'de göz geze yaklaşıyor, gezin oyuğu genişledi, arpacık belirginleşti; hedef oyuğun içinde ve arpacığın iki yanında seçiliyor. Kenarlarındaki aşınmış çelik, nişangâhı gece de gösteriyor.
+- Walther P38, Luger, Nambu Tip 14 ve Webley tabancalarının gez oyuğu genişledi. P38'in mermisi artık arpacığın gösterdiği yere gidiyor (önce biraz üstüne vuruyordu), Webley yan yatık durmuyor.
 
 ## 1.1.108 (26.12.2026)
 
