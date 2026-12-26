@@ -27,20 +27,13 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.108** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **127 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.109** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **129 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Hürtgen Ormanı: sık ve loş ladin ormanı, yağmurla ıslanmış çamurlu zemin, düşmüş dallar, kütükler, yosunlu taşlar ve eğreltiler; gece hücumunda çevre artık seçiliyor, göz gözü görmez karanlık kalktı.
-- İleryoz: kuru yaz otları, taş duvarlı yamaçlar, ağarmış toprak yollar ve gerçekçi deniz kıyısı yenilendi.
-- Manastır Tepesi: harabe manastırın kesme taşı, moloz yığınları, taraçalı yamaçlar ve sabah pusu yenilendi.
-- Karlı Orman: köyün çevresine ve yol kenarlarına karlı ladin koruları, kapalı kar göğü, taş evler geldi; top mermisi çukurlarında kar tozu ve savrulan toprak görünüyor.
-- Son Nöbet: Haydarpaşa Garı gerçeğine uygun olarak yeniden yapıldı (arduvaz çatı, çatı pencereleri, saatli alınlıklar, denize bakan külahlı kuleler).
-- Askerlerin yüzünde ve boynunda kir artık doğal dağılıyor, boyundaki köşeli leke giderildi.
-- Patlayan cephane yığınları boyalı ahşap sandıklardan oluşuyor.
-- Şehir bölümleri (İstanbul, Ortona) belleğin yaklaşık yarısıyla açılıyor.
-- Kiska: bölüm eskisinin yaklaşık yarısı sürede açılıyor.
+- Nişan alınca hedef artık açıkça görünüyor: Mauser, Kar98k, Mosin, Enfield, Arisaka, G43, StG 44, PPSh ve MG 42'de göz geze yaklaşıyor, gezin oyuğu genişledi, arpacık belirginleşti; hedef oyuğun içinde ve arpacığın iki yanında seçiliyor. Kenarlarındaki aşınmış çelik, nişangâhı gece de gösteriyor.
+- Walther P38, Luger, Nambu Tip 14 ve Webley tabancalarının gez oyuğu genişledi. P38'in mermisi artık arpacığın gösterdiği yere gidiyor (önce biraz üstüne vuruyordu), Webley yan yatık durmuyor.
 
 </details>
 
