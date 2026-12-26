@@ -27,27 +27,33 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.102** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **115 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.103** (26.12.2026). Oyun GitHub'dan 26.12.2026 itibarıyla toplam **117 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Yeni ana menü: gün batımında, yıkık bir köyün önünde mola veren tank ve askerleri; bayrak rüzgârda dalgalanıyor, ufukta duman yükseliyor, görüntü hafifçe kayıyor.
-- Yükleme ekranlarının fotoğrafları oyunun yeni görüntüsüyle baştan çekildi; Bölüm Seç kartlarında da her bölümün kendi yeri görünüyor.
-- Yüzük: Stalingrad'ın meydanları, yanmış evleri ve sokakları yeni ışıkla kuruldu; kar ezilmiş, isli ve çamurlu. Bodrumların tavanı badanalı tuğla tonoz oldu, içleri artık sisle dolmuyor.
-- Seeadler: Kiel tersanesi ve rıhtımı yeni ışıkla kuruldu; beton plaklar, raylar, dökme demir babalar ve örgülü bağlama halatları gerçek görünüyor. Kruvazörün filikaları kaplama çizgileri, mataforaları ve branda bağlarıyla tamamlandı.
-- Waal Geçişi: nehir setleri, çayırlar ve köprü yeni ışıkla kuruldu; kıyıda kavak ve söğüt var, nehir sakin akıyor.
-- Karlı yollarda gerçek bot izleri ve tekerlek izleri var; duvar diplerinde rüzgârın yığdığı doğal kar setleri.
-- Kavaklar üst üste konmuş toplar gibi değil, dolu ve sivrilen gerçek kavak biçiminde. Uzaktaki çalılar artık kaybolmuyor.
-- Tank, kamyon, otomobil ve motosikletin altında temas gölgesi var; kapalı havada araçlar havada duruyormuş gibi görünmüyor.
-- Denizaltının kulesi ayrıntılandı: korkuluk, gömme basamaklar, su boşaltma yarıkları ve tutamak boruları.
-- Limanlarda ve nehirlerde su, açık denizdeki gibi köpürmüyor; sakin ve yansımalı.
-- Bayraklar yakından keskin, dikişli kumaş gibi.
-- Düşük ve Orta ayarda duman ve sis perdesi beyaz pamuk gibiydi, artık gerçek duman renginde. Çayırdaki su birikintilerinin beyaz çerçevesi de kalktı.
-- Son Perde: bazı yanık evlerin duvarları simsiyah kalıyordu, düzeldi.
-- Flak Kulesi: kuleye giden cadde granit parke ve kaldırımlı.
-- Gecede yoldaki su birikintileri ve çalılar daha doğal; yoldaki oval koyu lekeler kalktı.
-- Adana istasyonunun peronu granit bordürlü.
+- Kanatlar: İç Anadolu gökten bakınca baştan yapıldı: sürülmüş tarlalar, kavak sıraları, ufukta sıradağlar. Pist yamalı ve lastik izli, atış hedefleri yamalı, kurşun delikli keten panolar.
+- Gelgit: Trakya kıyısı, tarlaları ve ağaç sıralarıyla gerçek bir ova; deniz doğal mavi, havaalanlarının pistleri yıpranmış ve otla çevrili.
+- Uçan Bombalar: Kent kırı çitli tarlalar, korular ve tebeşir yarlarıyla kuruldu.
+- Fiyort Avı: fiyordun iki yakası karlı çam ormanı, dağları gerçek kaya ve kar; su yansımalı.
+- Kara Perşembe: uçağın içi artık karanlık değil, çıplak alüminyum gövde pencereden giren ışığı yansıtıyor. Seyir masasında gerçek harita, pergel ve hesap diski, telsiz odasında defter, bomba yuvasında işaretli bombalar var; tavandan içeri sarkan parçalar kalktı, dış boyası ve perçinleri düzeldi.
+- Bölümlerde bulunan gizli dosyalar artık havada dönen kutular değil: yerde ya da masada duran, damgalı ve ataşlı gerçek karton dosyalar.
+- Türk Mauser'i ve Alman tüfeğinin emniyet mandalı, tetik korkuluğu ve sürgü topuzu düzeltildi.
+- Dalgaların üstündeki sarı lekeler gitti, uzaktaki deniz daha doğal köpürüyor.
+- Düşük ve Orta ayarda uzak ağaçlar gerçek ağaç gibi görünüyor, oyun da biraz hızlandı.
+- Havadan bakınca ağaçlar simsiyah değil, güneş alan yeşil taçlar.
+- Düşük ve Orta ayarlarda deniz, göl ve nehirler artık üst ayarlardaki gerçek dalgalarla çiziliyor; su yakından kum tepeleri gibi durmuyor, dibi de derinlikle kararıyor.
+- Hangarlar yenilendi: tek tek seçilen oluklu sac levhalar, akan pas, çok gözlü pencereler, arka kapı ve havalandırma panjuru.
+- Uçakların gölgede kalan yanı artık simsiyah değil, güneşli topraktan yansıyan ışığı alıyor.
+- Dükkân vitrinlerinin dökülen boyası yakından basamak basamak görünmüyor, gerçek ahşaptaki gibi lif lif kalkıyor.
+- Karlı fiyortlarda su kenarında ıslak, karsız bir kaya kuşağı var.
+- Bastogne: kasaba, ormanlar ve bütün evreler (sisli sabah, ayaz gün, Noel gecesi, şafak, akşam) yeni ışıkla kuruldu: taş evler, karlı ladinler, kürenmiş kar yığınları, çiğnenmiş karda bot izleri.
+- Sisli havada uzak ağaçlar ve tepeler artık doğal biçimde pusta eriyor; ufukta koyu ya da gökten parlak bir bant kalmıyor. Bütün ayarlarda geçerli.
+- Tank ve kamyonların gölgede kalan yanı simsiyah kesilmiyor; Düşük ve Orta ayarda boyaları güneşte solmuş gibi açık durmuyor, ıslak zırh ayna gibi bembeyaz parlamıyor.
+- Yokuş yukarı giden kaldırım taşları merdiven gibi basamaklanmıyor.
+- Kar, parke taşı, çakıl ve tuğla yüzeyleri ışığı artık doğru yönden alıyor (dokular yana yatıkmış gibi aydınlanıyordu).
+- Projektör huzmeleri yakından bembeyaz bir çubuk gibi durmuyor, arkasındaki gemi ve binalar görünüyor.
+- Tuğla binaların taş temeli ve kapı basamakları güneşte beyazlamıyor, gerçek granit rengini aldı.
 
 </details>
 
