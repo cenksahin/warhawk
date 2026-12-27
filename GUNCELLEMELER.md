@@ -6,7 +6,12 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 27.12.2026 itibarıyla toplam **135 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 27.12.2026 itibarıyla toplam **137 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.115 (27.12.2026)
+
+- "Son kayıttan devam" (dost ateşinden, ölümden ya da başarısız görevden sonra) ve kayıt yükleme: her dönüşte ekran kartının belleğinde artıklar kalıyor, birkaç dönüşten sonra bellek dolup oyun kapanabiliyordu. Artık her dönüşte tamamen boşalıyor.
+- Oyun ekran kartında daha az bellek kullanıyor: bazı yüzey dokuları sıkıştırılmadan yükleniyordu, düzeltildi.
 
 ## 1.1.114 (27.12.2026)
 
