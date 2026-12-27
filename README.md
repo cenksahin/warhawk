@@ -27,27 +27,21 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.113** (27.12.2026). Oyun GitHub'dan 27.12.2026 itibarıyla toplam **134 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.114** (27.12.2026). Oyun GitHub'dan 27.12.2026 itibarıyla toplam **135 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Doğu Treni: raylar, taş balast ve traversler, hat boyunun otu ve çayırı, sazlı göl kıyısı, kömür yüklü tender, dökümlü branda, ceviz kaplamalı yolcu vagonu, istasyon ve semafor yenilendi.
-- Skagerrak: Kestrel'in topları, radar direği, top idare kulesi, uçaksavarları, korkulukları ve lombozları yeniden yapıldı; gemi suyu köpürterek yarıyor, bacası tütüyor, güvertede kaban ve yağmurluk giymiş tayfa görev başında.
-- Telsiz Hattı: manastır tepesi, çevredeki dağlar ve siperlerin taşları yenilendi; kalenin duvarları taş taş örüldü, gece daha okunaklı.
-- Seeadler (Kiel): rıhtım vinçleri baştan yapıldı (kafes ayak, makine dairesi, camlı kabin, kanca); boş duran rıhtıma kereste, kablo makaraları, halatlar ve örtülü yük kondu, üstü eksik yük vagonları tamamlandı.
-- Deniz Kurdu (Kristiansand): rıhtıma bekleyen yük, liman ofisine gemici fenerleri kondu.
-- Brunsbüttel: avluya kereste, kablo makaraları, ray istifi, kömür yığınları ve su birikintileri kondu; yük vagonlarının eksik gövdeleri tamamlandı.
-- Saatin bölüm içinde ilerlediği yerlerde (Telsiz Hattı, Patlamamış Bomba, Pointe du Hoc, Brest Kalesi, Wake Adası, Beyaz Sessizlik, Hürtgen Ormanı, Bastogne, Meza Nehri) gecenin, şafağın ve gündüzün ışığı ayrı ayrı hesaplandı: duvardan ve yerden yansıyan ışık da artık saatle birlikte değişiyor.
-- Gece bölümlerinde lambasız odalar artık zifiri karanlık değil: Sömbeki Baskını, Deniz Kurdu, Seeadler ve Brunsbüttel; Jet Üssü'nün kışlasına fener kondu.
-- Wake Adası: işçi siperinin çimento torbaları kraft kâğıdı torbalara döndü.
-- Kayık, mavna ve çıkarma teknelerinin ahşap kuşakları basamak basamak duruyordu, artık bordayı düzgün izliyor; İstanbul mavnasının yükü kıvrımlı bir brandayla örtüldü.
-- Kum torbalarının turuncuya kaçan rengi solgun jüt rengine döndü.
-- Yan yana dizilen sandık ve variller artık birbirinin içine girmiyor.
-- Meza Nehri: uzaktaki orman köşeli topaklar yerine gerçek ağaç taçlarıyla, altında çalılarla görünüyor; bambu sapları doğal renginde.
-- Beyaz Sessizlik: buz mağarasının duvarları eriyen suyun oyduğu çukurlar, kabarcıklar ve ince çatlaklarla yeniden yapıldı, ağzı yuvarlandı.
-- Düşük ayarda silahların, araç ve uçak camlarının, bayrakların, ağaç kabuklarının ve yapraklarının, su birikintilerinin, tren damlarının, Kiska kayalarının ve patlamamış bombanın rengi artık en yüksek ayardakiyle aynı.
-- Gemilerde yeşile çalan namlular doğal çelik rengine döndü; Düşük ayarda geminin koyu borda boyası ve pası en yüksek ayardakiyle aynı.
+- Hedef işaretleri sadeleşti: dar sokakta çok düşman olunca ekran kırmızı yazıyla dolmuyor. B tuşuna basınca kalan düşmanların, tankın ve görevin yeri birkaç saniye görünür; Ayarlar > Oynanış'taki "Ekrandaki hedef işaretleri" ile istediğin gibi seçebilirsin.
+- Flak Kulesi: komutanla konuşurken karşıdan ateş açılmıyor, çatışma konuşma bitince başlıyor.
+- Flak Kulesi: kablo tünelindeki nöbetçiler tünele girince ateş ediyor; müze müdürü sen yaklaşırken kendisi sesleniyor.
+- Flak Kulesi: şalter inince hastane katı gerçekten karanlık, yatakların başında gaz lambaları yanıyor.
+- Flak Kulesi: çatı temizlenince dost askerler ateşi kesiyor, susturulan topa ateş edilmiyor; Albay Haller içerideki askerleriyle birlikte teslim oluyor.
+- Son Perde: tanktan önce bazukanın yeri gösteriliyor; Yüzbaşı Volkan sokağın ortasında değil, yoldaki yıkık binanın içinde bekliyor, sen yaklaşınca çıkıp sesleniyor.
+- Son Nöbet: Uğur Sarı ölürse ekranda açık bir uyarı çıkıyor ve son kayda dönülüyor; bacağından ya da omzundan ikinci kez vurulunca yere yığılıp teslim oluyor.
+- Son Nöbet: ikinci antrepo artık daha uzakta, vinçli ve demiryollu geniş bir yük sahasında. İçi sandık istifleri, demir direkler ve kalaslarla gerçek bir ambara döndü, telsizi koruyanlar çoğaldı, dönüş yolunda pusu var.
+- Son Nöbet: Uğur'u götürürken varılacak yerin işaretinde "Gar meydanı" yazıyor.
+- Eve Dönüş: tüfekler açık sandığın içinde duruyor; bekçi Halil çözülünce ayağa kalkıp kulübeden yürüyerek çıkıyor; köprüdeki adamlar ancak bekçi kurtarılınca geliyor; yeşil bayrak görevinde önce kulübe, sonra yol gösteriliyor.
 
 </details>
 
@@ -112,7 +106,7 @@ Oyun açılışta yeni sürüm olup olmadığına kendisi bakar (internet varsa,
 | 1 – 4, fare tekeri | Silah seçme (en çok 4 silah), dürbünde büyütme | F1 / F2 / F3 | Takıma emir |
 | F5 / F9 | Hızlı kayıt / yükleme | Esc | Menü |
 | F | Dış görünüm: Cenk'i omzunun üstünden gör (aç-kapa) | T | Sis bombası (düşman sisin içini göremez) |
-| L | El feneri (aç-kapa) | | |
+| L | El feneri (aç-kapa) | B | Kalan düşmanların ve görevin yerini birkaç saniye gösterme |
 
 Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya da F11, tam ekranla pencere arasında geçer.
 
