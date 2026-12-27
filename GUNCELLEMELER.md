@@ -6,7 +6,26 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 27.12.2026 itibarıyla toplam **133 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 27.12.2026 itibarıyla toplam **134 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.113 (27.12.2026)
+
+- Doğu Treni: raylar, taş balast ve traversler, hat boyunun otu ve çayırı, sazlı göl kıyısı, kömür yüklü tender, dökümlü branda, ceviz kaplamalı yolcu vagonu, istasyon ve semafor yenilendi.
+- Skagerrak: Kestrel'in topları, radar direği, top idare kulesi, uçaksavarları, korkulukları ve lombozları yeniden yapıldı; gemi suyu köpürterek yarıyor, bacası tütüyor, güvertede kaban ve yağmurluk giymiş tayfa görev başında.
+- Telsiz Hattı: manastır tepesi, çevredeki dağlar ve siperlerin taşları yenilendi; kalenin duvarları taş taş örüldü, gece daha okunaklı.
+- Seeadler (Kiel): rıhtım vinçleri baştan yapıldı (kafes ayak, makine dairesi, camlı kabin, kanca); boş duran rıhtıma kereste, kablo makaraları, halatlar ve örtülü yük kondu, üstü eksik yük vagonları tamamlandı.
+- Deniz Kurdu (Kristiansand): rıhtıma bekleyen yük, liman ofisine gemici fenerleri kondu.
+- Brunsbüttel: avluya kereste, kablo makaraları, ray istifi, kömür yığınları ve su birikintileri kondu; yük vagonlarının eksik gövdeleri tamamlandı.
+- Saatin bölüm içinde ilerlediği yerlerde (Telsiz Hattı, Patlamamış Bomba, Pointe du Hoc, Brest Kalesi, Wake Adası, Beyaz Sessizlik, Hürtgen Ormanı, Bastogne, Meza Nehri) gecenin, şafağın ve gündüzün ışığı ayrı ayrı hesaplandı: duvardan ve yerden yansıyan ışık da artık saatle birlikte değişiyor.
+- Gece bölümlerinde lambasız odalar artık zifiri karanlık değil: Sömbeki Baskını, Deniz Kurdu, Seeadler ve Brunsbüttel; Jet Üssü'nün kışlasına fener kondu.
+- Wake Adası: işçi siperinin çimento torbaları kraft kâğıdı torbalara döndü.
+- Kayık, mavna ve çıkarma teknelerinin ahşap kuşakları basamak basamak duruyordu, artık bordayı düzgün izliyor; İstanbul mavnasının yükü kıvrımlı bir brandayla örtüldü.
+- Kum torbalarının turuncuya kaçan rengi solgun jüt rengine döndü.
+- Yan yana dizilen sandık ve variller artık birbirinin içine girmiyor.
+- Meza Nehri: uzaktaki orman köşeli topaklar yerine gerçek ağaç taçlarıyla, altında çalılarla görünüyor; bambu sapları doğal renginde.
+- Beyaz Sessizlik: buz mağarasının duvarları eriyen suyun oyduğu çukurlar, kabarcıklar ve ince çatlaklarla yeniden yapıldı, ağzı yuvarlandı.
+- Düşük ayarda silahların, araç ve uçak camlarının, bayrakların, ağaç kabuklarının ve yapraklarının, su birikintilerinin, tren damlarının, Kiska kayalarının ve patlamamış bombanın rengi artık en yüksek ayardakiyle aynı.
+- Gemilerde yeşile çalan namlular doğal çelik rengine döndü; Düşük ayarda geminin koyu borda boyası ve pası en yüksek ayardakiyle aynı.
 
 ## 1.1.112 (27.12.2026)
 
