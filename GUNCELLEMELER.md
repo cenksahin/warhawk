@@ -6,7 +6,20 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 27.12.2026 itibarıyla toplam **134 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 27.12.2026 itibarıyla toplam **135 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.114 (27.12.2026)
+
+- Hedef işaretleri sadeleşti: dar sokakta çok düşman olunca ekran kırmızı yazıyla dolmuyor. B tuşuna basınca kalan düşmanların, tankın ve görevin yeri birkaç saniye görünür; Ayarlar > Oynanış'taki "Ekrandaki hedef işaretleri" ile istediğin gibi seçebilirsin.
+- Flak Kulesi: komutanla konuşurken karşıdan ateş açılmıyor, çatışma konuşma bitince başlıyor.
+- Flak Kulesi: kablo tünelindeki nöbetçiler tünele girince ateş ediyor; müze müdürü sen yaklaşırken kendisi sesleniyor.
+- Flak Kulesi: şalter inince hastane katı gerçekten karanlık, yatakların başında gaz lambaları yanıyor.
+- Flak Kulesi: çatı temizlenince dost askerler ateşi kesiyor, susturulan topa ateş edilmiyor; Albay Haller içerideki askerleriyle birlikte teslim oluyor.
+- Son Perde: tanktan önce bazukanın yeri gösteriliyor; Yüzbaşı Volkan sokağın ortasında değil, yoldaki yıkık binanın içinde bekliyor, sen yaklaşınca çıkıp sesleniyor.
+- Son Nöbet: Uğur Sarı ölürse ekranda açık bir uyarı çıkıyor ve son kayda dönülüyor; bacağından ya da omzundan ikinci kez vurulunca yere yığılıp teslim oluyor.
+- Son Nöbet: ikinci antrepo artık daha uzakta, vinçli ve demiryollu geniş bir yük sahasında. İçi sandık istifleri, demir direkler ve kalaslarla gerçek bir ambara döndü, telsizi koruyanlar çoğaldı, dönüş yolunda pusu var.
+- Son Nöbet: Uğur'u götürürken varılacak yerin işaretinde "Gar meydanı" yazıyor.
+- Eve Dönüş: tüfekler açık sandığın içinde duruyor; bekçi Halil çözülünce ayağa kalkıp kulübeden yürüyerek çıkıyor; köprüdeki adamlar ancak bekçi kurtarılınca geliyor; yeşil bayrak görevinde önce kulübe, sonra yol gösteriliyor.
 
 ## 1.1.113 (27.12.2026)
 
