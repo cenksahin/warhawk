@@ -24,6 +24,16 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımda: **[youtube.com/@cenksahintr](https://www.youtube.com/@cenksahintr)**
 
+<!-- kisa:bas -->
+### Kısa videolar
+
+Oyunun içinden, yarım dakikalık bir an. Resme tıklayınca YouTube'da açılır.
+
+| <a href="https://youtube.com/shorts/-SIz93qG0fE"><img src="gorseller/kisa_b17.jpg" width="140" alt="B-17, Schweinfurt üstünde"></a> |
+|:---:|
+| **Eksi 45 derece** |
+<!-- kisa:son -->
+
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
