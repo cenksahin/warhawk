@@ -6,7 +6,31 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 26.12.2026 itibarıyla toplam **130 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 27.12.2026 itibarıyla toplam **133 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.112 (27.12.2026)
+
+- Sidi Haneish: çöl gecesi, hava alanı ve uçaklar yeni ışık ve malzemelerle yenilendi.
+- Veluwe: orman yolu, partizan zulası, devrik çamlar ve kesik kütükler gerçek kabuk ve yıl halkasıyla yenilendi.
+- Beyaz Sessizlik: buzul yarıkları, kar köprüleri ve buz mağarası gerçek buz gibi görünüyor; dağlar körfeze basamak basamak iniyor, telsiz kulübesinin göstergeleri, kitapları ve konserveleri yenilendi.
+- Kiska: sisli kıyı, Japon mevzileri ve gemi güvertesi yenilendi; denizaltının kulesi köprüsü, gözcü yerleri, periskopları ve uçaksavarlarıyla baştan yapıldı.
+- Sorvella: yaylanın çayırı geri geldi (bir süredir hiç görünmüyordu); dağ oteli akşamüstü güneşine, sıvalı cephesine, tabelasına, sardunyalı terasına ve taş örgü avlu duvarına kavuştu.
+- Meza Nehri: tik ormanı, çatlamış toprak pist ve beyaz bezden iniş işaretleri yenilendi.
+- Kar Gecesi: ay ışığındaki karlı orman, kök tabağıyla devrilmiş çam, kütük yığınları ve branda örtülü mevzi yenilendi.
+- Kesik kütükler, odun yığınları, devrik gövdeler ve sığınak damları bütün bölümlerde gerçek kabuk, yıl halkası ve çatlaklarla görünüyor (Hürtgen Ormanı, Bastogne, Prohorovka, Flak Kulesi, Tel Örgü ve öbürleri).
+- Elçinin Kasası ve Bastogne: bahçe kulübeleri düz birer kutuydu; tahtaları, kapısı, penceresi ve karlı damıyla yeniden yapıldı.
+- Elçinin Kasası: bölüm kapanınca konutun eşyaları bellekte kalıyordu, düzeltildi.
+- Skagerrak ve gemili öbür bölümler: geminin dümen suyu suyun bir metreye yakın üstünde yüzüyordu, artık dalganın yüzünde.
+- Düşük ayar: güneşte ve gece bembeyaz parlayan küçük taşlar, otlar ve bazı araçlar artık en yüksek ayardaki renginde; gölgedeki otlar kapkara değil, gece çayırları seçiliyor.
+- Jet Üssü: pist, hangarlar, jet uçakları ve motorları, kanalizasyon ağzı ve çevredeki orman yeni ışık ve malzemelerle yenilendi.
+- Kristiansand: boyalı ahşap evler, karlı dağlar, kıyı kayaları, dere ve balıkçı teknesi yenilendi; tekneye küpeşte ve ahşap güverte geldi.
+- Eve Dönüş: Sapanca'nın evleri, çınaraltı kahvesinin meydanı, bahçeler ve göl kıyısı ikindi güneşiyle yenilendi.
+- Evlerin çevresinde gölge tanımayan ikinci bir güneş parlıyordu: çatıların bir bölümü kar yağmış gibi beyaz, gölgedeki taş derzleri ve otlar bembeyaz, güneşli toprak kül rengi duruyordu; bütün bölümlerde düzeldi.
+- Sakin suda (fiyort, liman, dere) kıyı boyunca büyüyüp küçülen bembeyaz köpük lekeleri kalktı.
+- Sisin içindeki güneş parıltısı artık güneşin gerçek yönünde (Bastogne ve öbür sisli bölümler).
+- Duran lokomotifin bacasından benek benek bir sütun değil, ince çıkıp yukarıda kıvrılarak açılan kömür dumanı tütüyor.
+- Ot öbekleri altlarındaki zeminin rengine uyuyor; küçük bacaların dumanı kopuk lekeler yerine kesintisiz tütüyor.
+- Düşük ayar: topraktaki ve kumdaki araç izleri koyu düz şerit değil, zemine basılmış iz gibi görünüyor ve dönemeçlerde yay çiziyor; su birikintileri ağaçları yansıtıyor, orman yolu kül rengine dönmüyor; yanan şehirlerin ufkundaki duman sütunları ve Bastogne'un karı doğru görünüyor.
 
 ## 1.1.110 (26.12.2026)
 
