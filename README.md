@@ -27,32 +27,27 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.112** (27.12.2026). Oyun GitHub'dan 27.12.2026 itibarıyla toplam **133 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.113** (27.12.2026). Oyun GitHub'dan 27.12.2026 itibarıyla toplam **134 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Sidi Haneish: çöl gecesi, hava alanı ve uçaklar yeni ışık ve malzemelerle yenilendi.
-- Veluwe: orman yolu, partizan zulası, devrik çamlar ve kesik kütükler gerçek kabuk ve yıl halkasıyla yenilendi.
-- Beyaz Sessizlik: buzul yarıkları, kar köprüleri ve buz mağarası gerçek buz gibi görünüyor; dağlar körfeze basamak basamak iniyor, telsiz kulübesinin göstergeleri, kitapları ve konserveleri yenilendi.
-- Kiska: sisli kıyı, Japon mevzileri ve gemi güvertesi yenilendi; denizaltının kulesi köprüsü, gözcü yerleri, periskopları ve uçaksavarlarıyla baştan yapıldı.
-- Sorvella: yaylanın çayırı geri geldi (bir süredir hiç görünmüyordu); dağ oteli akşamüstü güneşine, sıvalı cephesine, tabelasına, sardunyalı terasına ve taş örgü avlu duvarına kavuştu.
-- Meza Nehri: tik ormanı, çatlamış toprak pist ve beyaz bezden iniş işaretleri yenilendi.
-- Kar Gecesi: ay ışığındaki karlı orman, kök tabağıyla devrilmiş çam, kütük yığınları ve branda örtülü mevzi yenilendi.
-- Kesik kütükler, odun yığınları, devrik gövdeler ve sığınak damları bütün bölümlerde gerçek kabuk, yıl halkası ve çatlaklarla görünüyor (Hürtgen Ormanı, Bastogne, Prohorovka, Flak Kulesi, Tel Örgü ve öbürleri).
-- Elçinin Kasası ve Bastogne: bahçe kulübeleri düz birer kutuydu; tahtaları, kapısı, penceresi ve karlı damıyla yeniden yapıldı.
-- Elçinin Kasası: bölüm kapanınca konutun eşyaları bellekte kalıyordu, düzeltildi.
-- Skagerrak ve gemili öbür bölümler: geminin dümen suyu suyun bir metreye yakın üstünde yüzüyordu, artık dalganın yüzünde.
-- Düşük ayar: güneşte ve gece bembeyaz parlayan küçük taşlar, otlar ve bazı araçlar artık en yüksek ayardaki renginde; gölgedeki otlar kapkara değil, gece çayırları seçiliyor.
-- Jet Üssü: pist, hangarlar, jet uçakları ve motorları, kanalizasyon ağzı ve çevredeki orman yeni ışık ve malzemelerle yenilendi.
-- Kristiansand: boyalı ahşap evler, karlı dağlar, kıyı kayaları, dere ve balıkçı teknesi yenilendi; tekneye küpeşte ve ahşap güverte geldi.
-- Eve Dönüş: Sapanca'nın evleri, çınaraltı kahvesinin meydanı, bahçeler ve göl kıyısı ikindi güneşiyle yenilendi.
-- Evlerin çevresinde gölge tanımayan ikinci bir güneş parlıyordu: çatıların bir bölümü kar yağmış gibi beyaz, gölgedeki taş derzleri ve otlar bembeyaz, güneşli toprak kül rengi duruyordu; bütün bölümlerde düzeldi.
-- Sakin suda (fiyort, liman, dere) kıyı boyunca büyüyüp küçülen bembeyaz köpük lekeleri kalktı.
-- Sisin içindeki güneş parıltısı artık güneşin gerçek yönünde (Bastogne ve öbür sisli bölümler).
-- Duran lokomotifin bacasından benek benek bir sütun değil, ince çıkıp yukarıda kıvrılarak açılan kömür dumanı tütüyor.
-- Ot öbekleri altlarındaki zeminin rengine uyuyor; küçük bacaların dumanı kopuk lekeler yerine kesintisiz tütüyor.
-- Düşük ayar: topraktaki ve kumdaki araç izleri koyu düz şerit değil, zemine basılmış iz gibi görünüyor ve dönemeçlerde yay çiziyor; su birikintileri ağaçları yansıtıyor, orman yolu kül rengine dönmüyor; yanan şehirlerin ufkundaki duman sütunları ve Bastogne'un karı doğru görünüyor.
+- Doğu Treni: raylar, taş balast ve traversler, hat boyunun otu ve çayırı, sazlı göl kıyısı, kömür yüklü tender, dökümlü branda, ceviz kaplamalı yolcu vagonu, istasyon ve semafor yenilendi.
+- Skagerrak: Kestrel'in topları, radar direği, top idare kulesi, uçaksavarları, korkulukları ve lombozları yeniden yapıldı; gemi suyu köpürterek yarıyor, bacası tütüyor, güvertede kaban ve yağmurluk giymiş tayfa görev başında.
+- Telsiz Hattı: manastır tepesi, çevredeki dağlar ve siperlerin taşları yenilendi; kalenin duvarları taş taş örüldü, gece daha okunaklı.
+- Seeadler (Kiel): rıhtım vinçleri baştan yapıldı (kafes ayak, makine dairesi, camlı kabin, kanca); boş duran rıhtıma kereste, kablo makaraları, halatlar ve örtülü yük kondu, üstü eksik yük vagonları tamamlandı.
+- Deniz Kurdu (Kristiansand): rıhtıma bekleyen yük, liman ofisine gemici fenerleri kondu.
+- Brunsbüttel: avluya kereste, kablo makaraları, ray istifi, kömür yığınları ve su birikintileri kondu; yük vagonlarının eksik gövdeleri tamamlandı.
+- Saatin bölüm içinde ilerlediği yerlerde (Telsiz Hattı, Patlamamış Bomba, Pointe du Hoc, Brest Kalesi, Wake Adası, Beyaz Sessizlik, Hürtgen Ormanı, Bastogne, Meza Nehri) gecenin, şafağın ve gündüzün ışığı ayrı ayrı hesaplandı: duvardan ve yerden yansıyan ışık da artık saatle birlikte değişiyor.
+- Gece bölümlerinde lambasız odalar artık zifiri karanlık değil: Sömbeki Baskını, Deniz Kurdu, Seeadler ve Brunsbüttel; Jet Üssü'nün kışlasına fener kondu.
+- Wake Adası: işçi siperinin çimento torbaları kraft kâğıdı torbalara döndü.
+- Kayık, mavna ve çıkarma teknelerinin ahşap kuşakları basamak basamak duruyordu, artık bordayı düzgün izliyor; İstanbul mavnasının yükü kıvrımlı bir brandayla örtüldü.
+- Kum torbalarının turuncuya kaçan rengi solgun jüt rengine döndü.
+- Yan yana dizilen sandık ve variller artık birbirinin içine girmiyor.
+- Meza Nehri: uzaktaki orman köşeli topaklar yerine gerçek ağaç taçlarıyla, altında çalılarla görünüyor; bambu sapları doğal renginde.
+- Beyaz Sessizlik: buz mağarasının duvarları eriyen suyun oyduğu çukurlar, kabarcıklar ve ince çatlaklarla yeniden yapıldı, ağzı yuvarlandı.
+- Düşük ayarda silahların, araç ve uçak camlarının, bayrakların, ağaç kabuklarının ve yapraklarının, su birikintilerinin, tren damlarının, Kiska kayalarının ve patlamamış bombanın rengi artık en yüksek ayardakiyle aynı.
+- Gemilerde yeşile çalan namlular doğal çelik rengine döndü; Düşük ayarda geminin koyu borda boyası ve pası en yüksek ayardakiyle aynı.
 
 </details>
 
