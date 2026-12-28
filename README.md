@@ -29,9 +29,9 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 
 Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılır.
 
-| <a href="https://youtube.com/shorts/C6DkFieRuwg"><img src="gorseller/kisa_acilis.jpg" width="137" alt="Açılış filmi: Cenk'in Savaşı, Köln 1945"></a> | <a href="https://youtube.com/shorts/NGzJ2str7VE"><img src="gorseller/kisa_mermi.jpg" width="137" alt="Keskin nişancı: mermi kamerası, Ortona"></a> | <a href="https://youtube.com/shorts/l0Y_QDrqYQc"><img src="gorseller/kisa_bomba.jpg" width="137" alt="Londra'da patlamamış bomba"></a> | <a href="https://youtube.com/shorts/-SIz93qG0fE"><img src="gorseller/kisa_b17.jpg" width="137" alt="B-17, Schweinfurt üstünde"></a> | <a href="https://youtube.com/shorts/CR9q0CbPzhU"><img src="gorseller/kisa_kursk.jpg" width="137" alt="Kursk, T-34'ün içinden"></a> | <a href="https://youtube.com/shorts/IrlCszTFcKs"><img src="gorseller/kisa_normandiya.jpg" width="137" alt="Omaha Sahili"></a> |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Cenk'in Savaşı** | **Mermiyi izle** | **Tik tak...** | **Eksi 45 derece** | **Zırhın içinde** | **Siper yok, koş!** |
+| <a href="https://youtube.com/shorts/C6DkFieRuwg"><img src="gorseller/kisa_acilis.jpg" width="117" alt="Açılış filmi: Cenk'in Savaşı, Köln 1945"></a> | <a href="https://youtube.com/shorts/wi2UptzVJYk"><img src="gorseller/kisa_mermi2.jpg" width="117" alt="Merminin yolculuğu: Nijmegen ve Ortona"></a> | <a href="https://youtube.com/shorts/NGzJ2str7VE"><img src="gorseller/kisa_mermi.jpg" width="117" alt="Keskin nişancı: mermi kamerası, Ortona"></a> | <a href="https://youtube.com/shorts/l0Y_QDrqYQc"><img src="gorseller/kisa_bomba.jpg" width="117" alt="Londra'da patlamamış bomba"></a> | <a href="https://youtube.com/shorts/-SIz93qG0fE"><img src="gorseller/kisa_b17.jpg" width="117" alt="B-17, Schweinfurt üstünde"></a> | <a href="https://youtube.com/shorts/CR9q0CbPzhU"><img src="gorseller/kisa_kursk.jpg" width="117" alt="Kursk, T-34'ün içinden"></a> | <a href="https://youtube.com/shorts/IrlCszTFcKs"><img src="gorseller/kisa_normandiya.jpg" width="117" alt="Omaha Sahili"></a> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Cenk'in Savaşı** | **Namludan hedefe** | **Mermiyi izle** | **Tik tak...** | **Eksi 45 derece** | **Zırhın içinde** | **Siper yok, koş!** |
 <!-- kisa:son -->
 
 <!-- guncellemeler:bas -->
