@@ -22,7 +22,11 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 **[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/IfP4LkXF0oc)**
 
-Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımda: **[youtube.com/@cenksahintr](https://www.youtube.com/@cenksahintr)**
+<!-- hesaplar:bas -->
+Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımda. Yenilikleri buralardan izleyebilirsin:
+
+**[YouTube](https://www.youtube.com/@cenksahintr)** · **[X](https://x.com/cenksahintr)** · **[LinkedIn](https://www.linkedin.com/in/cenksahin)**
+<!-- hesaplar:son -->
 
 <!-- kisa:bas -->
 ### Kısa videolar
@@ -199,7 +203,7 @@ Tuşlar **Ayarlar > Kontroller** bölümünden değiştirilebilir. Alt+Enter ya 
 
 ## Emeği geçenler
 
-Hazırlayan ve tasarlayan: **Cenk Şahin** ([YouTube kanalım](https://www.youtube.com/@cenksahintr)). Yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım.
+Hazırlayan ve tasarlayan: **Cenk Şahin** ([YouTube](https://www.youtube.com/@cenksahintr) · [X](https://x.com/cenksahintr) · [LinkedIn](https://www.linkedin.com/in/cenksahin)). Yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım.
 
 Oyun motoru [Godot Engine](https://godotengine.org) (MIT). Oyunda kullanılan ve atıf isteyen eserler:
 
