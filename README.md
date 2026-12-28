@@ -6,7 +6,7 @@
 
 Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullanarak hazırladım**. Fikir, tasarım ve yönlendirme bana ait.
 
-**📱 Çok yakında mobilde...**
+**📱 Çok yakında mobilde: iOS ve Android**
 
 **[⬇ Oyunu indir (Windows)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.exe)** · [Son sürüm](https://github.com/cenksahin/warhawk/releases/latest)
 
@@ -33,11 +33,13 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 
 Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılır.
 
-| <a href="https://youtube.com/shorts/C6DkFieRuwg"><img src="gorseller/kisa_acilis.jpg" width="170" alt="Açılış filmi: Cenk'in Savaşı, Köln 1945"></a> | <a href="https://youtube.com/shorts/9I4I1Q_24P4"><img src="gorseller/kisa_delip.jpg" width="170" alt="Kurşun arkadan çıkıyor: Nijmegen, Monte Cassino, Normandiya"></a> | <a href="https://youtube.com/shorts/wi2UptzVJYk"><img src="gorseller/kisa_mermi2.jpg" width="170" alt="Merminin yolculuğu: Nijmegen ve Ortona"></a> | <a href="https://youtube.com/shorts/NGzJ2str7VE"><img src="gorseller/kisa_mermi.jpg" width="170" alt="Keskin nişancı: mermi kamerası, Ortona"></a> |
-|:---:|:---:|:---:|:---:|
-| **Cenk'in Savaşı** | **Bu mermi durmuyor** | **Namludan hedefe** | **Mermiyi izle** |
-| <a href="https://youtube.com/shorts/l0Y_QDrqYQc"><img src="gorseller/kisa_bomba.jpg" width="170" alt="Londra'da patlamamış bomba"></a> | <a href="https://youtube.com/shorts/-SIz93qG0fE"><img src="gorseller/kisa_b17.jpg" width="170" alt="B-17, Schweinfurt üstünde"></a> | <a href="https://youtube.com/shorts/CR9q0CbPzhU"><img src="gorseller/kisa_kursk.jpg" width="170" alt="Kursk, T-34'ün içinden"></a> | <a href="https://youtube.com/shorts/IrlCszTFcKs"><img src="gorseller/kisa_normandiya.jpg" width="170" alt="Omaha Sahili"></a> |
-| **Tik tak...** | **Eksi 45 derece** | **Zırhın içinde** | **Siper yok, koş!** |
+| <a href="https://youtube.com/shorts/2Rco8oYkIeU"><img src="gorseller/kisa_mobil.jpg" width="170" alt="Çok yakında mobilde: iOS ve Android"></a> | <a href="https://youtube.com/shorts/C6DkFieRuwg"><img src="gorseller/kisa_acilis.jpg" width="170" alt="Açılış filmi: Cenk'in Savaşı, Köln 1945"></a> | <a href="https://youtube.com/shorts/9I4I1Q_24P4"><img src="gorseller/kisa_delip.jpg" width="170" alt="Kurşun arkadan çıkıyor: Nijmegen, Monte Cassino, Normandiya"></a> |
+|:---:|:---:|:---:|
+| **Çok yakında mobilde** | **Cenk'in Savaşı** | **Bu mermi durmuyor** |
+| <a href="https://youtube.com/shorts/wi2UptzVJYk"><img src="gorseller/kisa_mermi2.jpg" width="170" alt="Merminin yolculuğu: Nijmegen ve Ortona"></a> | <a href="https://youtube.com/shorts/NGzJ2str7VE"><img src="gorseller/kisa_mermi.jpg" width="170" alt="Keskin nişancı: mermi kamerası, Ortona"></a> | <a href="https://youtube.com/shorts/l0Y_QDrqYQc"><img src="gorseller/kisa_bomba.jpg" width="170" alt="Londra'da patlamamış bomba"></a> |
+| **Namludan hedefe** | **Mermiyi izle** | **Tik tak...** |
+| <a href="https://youtube.com/shorts/-SIz93qG0fE"><img src="gorseller/kisa_b17.jpg" width="170" alt="B-17, Schweinfurt üstünde"></a> | <a href="https://youtube.com/shorts/CR9q0CbPzhU"><img src="gorseller/kisa_kursk.jpg" width="170" alt="Kursk, T-34'ün içinden"></a> | <a href="https://youtube.com/shorts/IrlCszTFcKs"><img src="gorseller/kisa_normandiya.jpg" width="170" alt="Omaha Sahili"></a> |
+| **Eksi 45 derece** | **Zırhın içinde** | **Siper yok, koş!** |
 <!-- kisa:son -->
 
 <!-- guncellemeler:bas -->
