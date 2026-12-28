@@ -45,29 +45,14 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.116** (28.12.2026). Oyun GitHub'dan 28.12.2026 itibarıyla toplam **139 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.118** (28.12.2026). Oyun GitHub'dan 28.12.2026 itibarıyla toplam **141 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Kara Perşembe: bulutlar yeniden yapıldı, güneşin yönüne göre aydınlanan kabarık kümeler oldu. Uçaksavar patlamaları, yanan uçakların dumanı ve roketlerin izi artık gerçek duman gibi kıvrılıp dağılıyor; avcıların izli mermileri ince ve parlak.
-- Yüzüstü yatan askerler toprağa tam yatıyor, dirsekleri yere dayanıyor.
-- Şarjör değiştirirken artık her silahın şarjörü, tamburu ya da mermi tarağı elde görünüyor (PPSh, Sten, StG 44, G43, MG 42, Mosin, Enfield, Arisaka, Luger, Nambu); dostlar ve düşmanlar da eski şarjörü çıkarıp yenisini takıyor. Dış görünümde Cenk'in elinde de görünüyor.
-- Girilebilen evlerin boş kalan odaları döşendi: köy evlerinde ocak, masa ve yatak, karargâhlarda ranza ve yazı masası, depolarda sandık ve çuval yığınları, kampta koğuş, revir ve mutfak var. Odaların içi gündüz de gece de daha okunur.
-- Kara Perşembe: taretlerdeki nişangâh ve fırlayan kovanlar gerçeğine göre yeniden yapıldı.
-- Fiyort gecesi biraz aydınlandı; yamaçlar ve ormanın içi artık kapkara değil.
-- Düz renkli kalmış son yüzeylere (boru, levha, kasa) gerçek doku verildi.
-- Brunsbüttel: rıhtım taşları kirli, lekeli ve yağmurdan ıslak; su birikintileri göğü yansıtıyor, rıhtım lambaları yanıyor.
-- Eve Dönüş: hat bekçisinin kulübesi eskimiş, kararmış tahtadan; kavaklar sivrilen gerçek biçimini aldı.
-- Casuslar Şehri: handaki depo sandık istifleri, çuvallar, fıçılar ve tezgâhlarla doldu.
-- Prohorovka: Sovyet tankının içi gerçeğine göre yenilendi; tepsi şarjörlü makineli tüfek, Rusça levhalar ve Sovyet nişangâh çizgisi var.
-- Mermi kamerası: merminin arkasındaki hava izi yumuşadı, vuruştan sonra çabuk siliniyor; vuruş anı daha gerçekçi görünüyor.
-- Yağmurlu ve karlı bölümlerde dürbünden bakınca iri damlalar görüşü kapatmıyor.
-- Açılış filminde ve menüde başlığın altındaki "Cenk'in Savaşı" yazısı yenilendi: başlıkla aynı eskimiş metal harfler, kurşunlarla delik deşik; filmde makineli tüfekle taranıyor.
-- Mermi kamerası: kan artık kurşun gövdeye girince çıkıyor; kurşun yolu boyunca görünüyor, vurulan askerin tüfeği görüntüyü kapatmıyor.
-- Mermi kamerası: kurşun bazı atışlarda gövdeyi delip arkadan çıkıyor, kamera askerin arkasına dolanıyor (Ayarlar'dan kan kapatılırsa görünmez).
-- Vurulan askerin silahı elinden gerçekçi biçimde düşüyor.
-- Alman askerlerinin sırtındaki gaz maskesi kutusu gerçek biçimini aldı: yivli sac gövde, kapak ve mandal.
+- Belleği az olan ekran kartlarında (GT 1030, GTX 1050 gibi) görüntünün birden dev üçgenlere, mor ve siyah lekelere bozulması ya da oyunun kapanması giderildi: otomatik kalite görüntüyü ayarlarken ekran kartının belleği artık taşmıyor. Bölüm açılırken de bellek daha az zorlanıyor.
+- Yüksek ve üstü ayarlarda bazı moloz yığınlarının, şarapnel yemiş çatıların ve kırık duvarların kapkara görünmesi giderildi; hepsi kendi taşı, tuğlası ve kiremidiyle görünüyor.
+- Çözünürlük kendiliğinden düştüğünde (Yüksek ve üstü ayarlar) görüntü aşırı keskinleşiyor, duman taneleniyor, gökte ve otta sert çizgiler çıkıyordu; düzeltildi.
 
 </details>
 
