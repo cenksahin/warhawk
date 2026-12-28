@@ -6,7 +6,54 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 28.12.2026 itibarıyla toplam **141 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 28.12.2026 itibarıyla toplam **144 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.119 (28.12.2026)
+
+- Düşük ayarda dalgalanan bayrakların üstünde beliren ince koyu çizgiler kalktı.
+- Bulutlu havada, gölgede, gece ve içeride askerlerin ayaklarının dibine, yerde yatanların altına gölge düşüyor; vurulup düşen asker artık havada asılı gibi görünmüyor.
+- Vurulan askerler düşerken geriye katlanmıyor, bedenleri doğal düşüyor.
+- Mermi kamerası: kurşunun sırttan çıktığı an yenilendi. Kumaş düzensiz yırtılıyor, kopan parçalar koyu ve ıslak, kan ince damlalar halinde saçılıyor; loş sokaklarda parlamıyor.
+- Dışarıdan görünüşte (F) Cenk yere yatınca dirsekleri yere dayanıyor.
+- Askerlerin bel torbası ve matarası gövdelerine oturuyor, sırtlarından ayrı durmuyor.
+- Mermi kamerası: kurşun hedefe varmadan kan görünmüyor.
+- Kursk: Tiger tanklarının mevzileri kazılmış, palet çiğnemiş toprak; altları düz yeşil çim değil.
+- Eğitim kampının ufkunda dağın yamacında havada asılı gibi duran ağaç kümesi kalktı.
+- Gece bölümlerinde çalılar simsiyah leke gibi durmuyor, ay ışığında yaprakları seçiliyor.
+- Düşük ayarda kuru tarlalardaki ot öbekleri kapkara benek gibi durmuyor, toprağın rengine uyuyor.
+- Fiyort: Düşük ayarda gölgede kalan duvarlar ve kayalar simsiyah değil, seçiliyor.
+- Grönland: sırttaki dürbünün taşı havada asılı değil, sertleşmiş karın üstünde duruyor.
+- Grönland: buzdağlarının yüzü gerçek buz gibi katmanlı ve pürtüklü, dibindeki kar yığını zemine yumuşakça iniyor.
+- Patlamaların savurduğu toprak parçaları artık ufalanan gerçek kesekler; köşeli, düz renkli toplar değil.
+- Uzaktaki huş, çınar, sarıçam ve okaliptüslerin gövdesi artık gerçek kabuğuyla görünüyor; Düşük ayarda uzak ağaçlar yakındakilerden koyu kalmıyor.
+- Norveç fiyordu: açık denizdeki adacıklar kesik beton gibi değil, suya yatan karlı kayalıklar; denizle göğün arasındaki keskin çizgi yumuşadı.
+- Bazı bölümlerde haritanın ortasında görülen karanlık ışık lekesi giderildi; ışık bütün bölümlerde yeniden hesaplandı.
+- Güneşi yandan alan yamaçlardaki sıra sıra gölge çizgileri giderildi, zemin dokusu daha az tekrar ediyor.
+- Düşük ayarda ağaçların yaprakları daha ince ve gerçekçi; renkleri üst ayarlarla uyumlu.
+- Veluwe: Düşük ayarda ormandaki kuru ot öbekleri artık krem rengi parlamıyor.
+- Veluwe: direnişçiler kamptaki telsiz sandığının üstüne basmıyor, çevresinden geçiyor.
+- Sis perdesinin ve patlama dumanının kenarları artık dümdüz kesilmiyor; Düşük ve Orta ayarda duman yere değdiği yerde cetvelle çizilmiş gibi bitmiyor, yumuşakça dağılıyor.
+- Özel ayar: gelişmiş görüntü motoruyla bitki azaltılınca ot öbekleri sarı parlıyordu; düzeltildi.
+- Sorvella: Düşük ve Orta ayarda çayırın otları güneşte soluk parlıyor, gölgede kapkara kalıyordu; otlar artık çayırın renginde.
+- Ufuktaki ağaçlar güneşli havada simsiyah siluet gibi duruyordu; artık yeşilleri ve gövdeleri seçiliyor.
+- Düşük ve Orta ayar: keten, çadır ve brandaların gölgede kalan yüzü güneş almış gibi parlıyordu; düzeltildi.
+- Binaların gölgesi, yükselen dumanın üstünde artık cetvelle çizilmiş gibi düz bir sınır bırakmıyor; gölge dumanın kıvrımlarını izliyor.
+- Küçük Stalingrad: kale burçlarındaki top yaraları düz levha değil; kırık kenarlı, içi harçlı moloz dolu oyuklar. Taşların arasından gökyüzü sızmıyor.
+- Kara Perşembe: bombardıman uçağının içi beyaz ve düz durmuyor; alüminyum levhaların kaburga dipleri gölgeli, pencereden uzaklaştıkça gövde loşlaşıyor.
+- Fiyort Avı: karlı çamların dalındaki kar uzaktan sarımsı görünmüyor, beyaz kalıyor. Öbür karlı bölümlerde de düzeldi.
+- Uçan Bombalar: Manş üstünde denizle gök arasındaki cetvelle çizilmiş gibi duran çizgi yok; ufuk puslu.
+- Wake Adası: ay ışığında ot ve kumun rengi doğal.
+- Askerlerin yakaları yakından gerçeğine uygun: gömlek yakasının uçları düzgün dikişli, ceket yakasının iç kuşağı görünüyor, kumaşın dokusu uzamıyor; Alman yaka şeritleri kumaşa gömülmüyor.
+- Türk subaylarının kepindeki ay yıldız bombeli pirinç rozet gibi ışığı yakalıyor; havacı uçaksavarcıların yakasındaki işaret gerçek martı biçiminde.
+- Gece bölümlerinde ağaçlar, zeytinler ve çalılar altın sarısı ya da haki parlamıyor, ay ışığında gümüşi görünüyor; karlı çamların gölgesindeki kar da haki değil.
+- Düşük ayarda gece çayırları hardal sarısı değil, üst ayarlarla aynı tonda; gece çayırında kenarı keskin su lekeleri azaldı, top çukurlarının kenarı bembeyaz durmuyor.
+- Düşük ayarda gündüz çalıları, çitler ve moloz yığınları kapkara kalmıyor.
+- Elçinin Kasası: konutun perdeleri kornişten doğal kıvrımla dökülüyor, kadifesi düz kumaş gibi durmuyor.
+- Varşova: yıkıntıların molozu isli ve koyu, temiz sıva gibi beyaz değil.
+- Veluwe: Düşük ve Orta ayarda çam gövdeleri sisli ormanda turuncu parlamıyor.
+- Yüksek ayar: ormandaki ıslak toprak gökyüzünü yansıtıp kül rengi durmuyor, su birikintileri beyaz levha gibi parlamıyor, ağaçları yansıtıyor (Hürtgen, Veluwe).
+- Hürtgen: Düşük ve Orta ayarda ağaç gövdeleri ve askerler alacakaranlıkta parlamıyor.
+- Meza Nehri: ormanın otlu zemini ve ağaç altındaki gölgeler simsiyah durmuyor.
 
 ## 1.1.118 (28.12.2026)
 
