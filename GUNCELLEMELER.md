@@ -6,7 +6,13 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 28.12.2026 itibarıyla toplam **139 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 28.12.2026 itibarıyla toplam **141 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.118 (28.12.2026)
+
+- Belleği az olan ekran kartlarında (GT 1030, GTX 1050 gibi) görüntünün birden dev üçgenlere, mor ve siyah lekelere bozulması ya da oyunun kapanması giderildi: otomatik kalite görüntüyü ayarlarken ekran kartının belleği artık taşmıyor. Bölüm açılırken de bellek daha az zorlanıyor.
+- Yüksek ve üstü ayarlarda bazı moloz yığınlarının, şarapnel yemiş çatıların ve kırık duvarların kapkara görünmesi giderildi; hepsi kendi taşı, tuğlası ve kiremidiyle görünüyor.
+- Çözünürlük kendiliğinden düştüğünde (Yüksek ve üstü ayarlar) görüntü aşırı keskinleşiyor, duman taneleniyor, gökte ve otta sert çizgiler çıkıyordu; düzeltildi.
 
 ## 1.1.116 (28.12.2026)
 
