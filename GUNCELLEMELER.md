@@ -6,7 +6,74 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 28.12.2026 itibarıyla toplam **144 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 29.12.2026 itibarıyla toplam **145 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.122 (29.12.2026)
+
+- Ayarlar > Ses bölümünün en üstünde üç kutu var: Konuşmalar, Müzikler ve Alt yazılar. Her birini ayrı ayrı açıp kapatabilirsin; hepsi seçili gelir, değişiklik oyun sürerken de hemen işler.
+- Vurulan askerler artık gerçek insan gibi düşüyor: bedenlerinde sönen bir kas direnci var, dizleri sırayla çözülüyor, kolları ağırlığıyla sarkıyor, gövdeleri kendi üstüne yığılıyor. Başından vurulan anında gevşiyor, gövdesinden vurulan bir an direniyor.
+- Vurulan askerin silahı önce elinde kalıyor, kollarıyla birlikte iniyor, sonra kayıp düşüyor; yere, duvara, bedenine çarpıp orada kalıyor.
+- Kara Perşembe: oksijen bitince kalp sesi üst üste binip uğultuya dönmüyor, oksijen gelince susuyor.
+- Keskin nişancılar nişan alırken yanağını dipçiğe yaslıyor, gözü tam dürbünün ardında duruyor.
+- Askerlerin sol eli tüfeğin kundağını gerçekten kavrıyor, altında boşluk kalmıyor.
+- Mauser ve Springfield tüfeklerinde sürgü kolunun arkasında görünen delik kapandı.
+- Dürbünlerin camı yakından gerçek mercek gibi koyu ve hafif kabarık görünüyor.
+- Önden yüzünden vurulan düşmanın yüzünde yara izi kalıyor.
+- Mermi kamerasında kan buğusu açık göğün önünde pembe leke gibi asılı kalmıyor.
+- Yakından görünen askerlerin parmağı gerçekten tetikte duruyor, öbür parmakları kabzayı, sol eli el kundağını sarıyor.
+- Askerler sürgü çekerken mermi kolu da eliyle birlikte kalkıyor, geri geliyor ve kapanıyor.
+- Diz çökmüş asker vurulunca olduğu yerde bir yana yığılıyor, kolları savrulmuyor; elleri gevşeyip yere değiyor.
+- Düşen tüfek dipçiğinin üstünde ayakta kalmıyor, askerin üstüne yaslanıp namlusu havada durmuyor; yanına düşüyor.
+- Cenk'in saçı, kaşı ve sakalı güneş altında kızıla çalmıyor, kumral görünüyor.
+- Bütün sürgülü tüfeklerde (Mauser, Springfield, Mosin, Lee-Enfield, Arisaka, De Lisle) Cenk her atıştan sonra sürgüyü eliyle gerçekten açıp kapatıyor; sürgü kolu eliyle birlikte kalkıyor, geri geliyor, boş kovan açılan yuvadan çıkıyor.
+- Tüfek doldururken sürgü açık duruyor, mermi tarağı açık yuvaya basılıyor, sonra sürgü kapanıyor. Askerler de tüfeklerini böyle dolduruyor.
+- Yüzünden vurulan asker geriye savrulup kalçası çökerek sırtüstü yığılıyor, kolu ağır ağır yanına düşüyor, başı yana kayıyor.
+- Son mermiyi atar atmaz bıçak ya da el bombası kullanınca tüfek doldurma beklemeye alınıyor, el işini bitirince başlıyor; ekranda üst üste iki sol el görünmüyor.
+- Yatan askerin yakasının içinde boynu yarım kesilmiş gibi durmuyor.
+- Yerdeki sağlık kapsülü havada dönen bir oyuncak değil: etiketli, lastik tıpalı cam bir ilaç şişesi olarak düştüğü yerde duruyor, sıvısı ara ara hafifçe parlıyor.
+- Sağlık kapsülü içerken Cenk şişeyi eliyle ağzına götürüp dikiyor; içtiği şey hem kendi gözünden hem dış görünümde görünüyor.
+- Ağır yaralanıp yere düşen Cenk kapsülünü yattığı yerde eliyle içiyor; dürbünden bakarken vurulunca görüş yakınlaşmış kalmıyor.
+- Bütün bölümlerde zemin daha gerçekçi: kaya ota, toprak çimene bulanık bir boya gibi karışmıyor, taşın çıkıntıları otun içinden çıkıyor.
+- Şehir sokaklarında ve rıhtımlarda parke taşları gerçek boyunda; eskiden her taş iki kat iri duruyordu.
+- Brunsbüttel: kilidin avluları artık boş değil; karaya çekilmiş kanal şamandıraları, demir zincirler, kereste, örtülü yük, rıhtım vinci ve ağaçlar var.
+- Patika ve toprak yolların kenarı testere dişi gibi köşeli durmuyor, doğal biçimde kıvrılıp ota karışıyor.
+- Telsiz Hattı: gece ufkundaki dağlar düz gri bir kesik gibi değil, lacivert gökte koyu siluet olarak görünüyor.
+- Uzaktaki denizin yansımasında noktalı desen görünmüyor.
+- Pointe du Hoc: uzaktaki ağaçlar ve kıyı, bulutların önünde beyaz kâğıt gibi durmuyor; sabah pusunda doğal bir siluet.
+- Ana menünün arka planı yenilendi: gün ışığı daha aydınlık, su birikintileri kar gibi durmuyor, arkadaki ağaçlar gerçek selviler.
+- Dürbünlü Arisaka'nın dürbününe mercekleri takıldı; göz ucundan bakınca içinden yer görünmüyor.
+- De Lisle doldurulurken şarjörün çıkıp yenisinin takılması ekranda görünüyor.
+- Yakıt varilleri gölgede simsiyah durmuyor: dönemin mat ordu boyasında, dikişlerinde tozuyla görünüyor.
+- Düşük ve Orta ayarda güneşin ters yönünde kalan yüzeyler gereğinden koyu değil (Tunus, Troina, Kara Perşembe).
+- Dik yamaçtaki çimen kapkara durmuyor; Düşük ve Orta ayarda çayırın ortasındaki yanık zemin lekeleri de siyah görünmüyor (Cassino ve öbür çayırlı bölümler).
+- Sömbeki gecesinde çalılar siyah leke gibi durmuyor, yaprakları seçiliyor.
+- Hürtgen Ormanı: Düşük ve Orta ayarda ıslak toprak simsiyah değil, yağmurda en yüksek ayardaki gibi parlıyor.
+- Işıldakların ışığı artık duvardan ve çatıdan geçmiyor: barakalar, tel örgüler ve askerler gerçek gölge düşürüyor, kapalı odaya ışık yalnız pencereden giriyor (Tel Örgü, Kiel ve öbür gece bölümleri).
+- Partizan ormanında yosunlu zemin kapkara durmuyor.
+- Düşük ve Orta görüntü ayarında koyu yerler artık simsiyah kalmıyor: ağaç altı, gövdeler, bambular ve gece gölgeleri seçiliyor.
+- Düşük ve Orta görüntü ayarında, ay ışığında dururken de gözün karanlığa alışması çalışıyor: gece ormanı belirgin biçimde daha görünür (Kar Gecesi).
+- Burma: gündüz ışığı açıldı, orman tabanı ve gövdeler kapkara durmuyor.
+- Bölüm içinde akşam ya da gece olunca çalılar ve ağaçlar da kararır; gece karanlığında yeşil parlamıyorlar. Nehir, deniz ve ufuktaki duman da saatin ışığına uyar; gece bembeyaz ya da kahverengi kalmaz.
+- Hürtgen Ormanı, Brest Kalesi ve Pointe du Hoc: gece çatışmalarında yer simsiyahtı; artık toprak, siperler ve askerler loş gece ışığında seçiliyor.
+- Burma: kamp ateşinin başındaki sahne yenilendi. Askerler gerçekten yere oturuyor, ateş taş çemberin içinde, çatılmış odunların arasında yanıyor.
+- Düşük ayarda gece suyu ve ıslak toprak gökyüzünden parlak görünmüyor.
+- Düşük ve Orta görüntü ayarında odaların cilalı parkesi bembeyaz parlamıyor, kahverengi ahşap olarak görünüyor (Tel Örgü).
+- Sömbeki: Düşük ve Orta ayarda ay ışığındaki kiremit çatılar kar yağmış gibi beyaz durmuyor.
+- Belleği küçük ekran kartlarında en yüksek ayarda, arka planda başka programlar açıkken ara sıra görülen siyah beyaz bozulma giderildi: oyun kartın belleğini daha tutumlu kullanıyor. Son Perde gibi en ağır bölümler bu kartlarda tam ekranda daha net çiziliyor.
+- Altyazının ilk satırında büyük Ö, Ü, İ ve Ğ harflerinin noktası ve şapkası kesilmiyor.
+- Yürürken titreyen yüzeyler giderildi: kapı kasaları, kapı ve pencere üstleri, taş denizlikler, merdiven basamakları ve çan kuleleri artık göz kırpmıyor.
+- Sorvella: otelin koridorundaki halıların kenarı titremiyor, karyolanın altındaki halı yatağın içinden çıkmıyor.
+- Elçinin Kasası: holün döşemesi ve merdivenin yan yüzleri titremiyor.
+- Brest Kalesi: kilisenin kubbe altındaki tavanı ve pencere denizlikleri titremiyor.
+- Gökten İniş ve Waal Geçişi: köprülerin başında yol ile toprak birbirine karışıp titremiyor.
+- Kanallar: kanalizasyon bacasının ağzı tuğla bir kapakla kapalı görünmüyor, aşağıdan bakınca gerçek bir kuyu gibi açık. Kavşakların beton tavanı lambaları ayna gibi yansıtmıyor.
+- Flak Kulesi: kablo tünelinin kuleye açılan eşiği ve kuyu ağzının önündeki beton titremiyor.
+- Son Perde: bakanlık binasının çatı altındaki taş kornişi titremiyor.
+- Son Nöbet: Haydarpaşa'da peronların taş kenarı ve garın kapı eşiği titremiyor.
+- Doğu Treni ve öbür trenler: tekerleklerin yan yüzü ve vagon uçları titremiyor.
+- Sokaklardaki sandık, fıçı, tezgâh ve arabaların dibinde yere değdikleri yerde gölge var; havada duruyor gibi görünmüyorlar.
+- Sokaklardaki yük arabaları yeniden yapıldı: parmaklı ahşap tekerlek, demir çember, aşınmış tahta kasa.
+- Kiska: yük gemisinin vinci ve yük direkleri gerçeğine uygun; kollar mafsalından direğe bağlı, makaraları ve halatları yerinde.
 
 ## 1.1.119 (28.12.2026)
 
