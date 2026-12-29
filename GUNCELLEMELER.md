@@ -6,7 +6,12 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 29.12.2026 itibarıyla toplam **145 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 29.12.2026 itibarıyla toplam **148 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.124 (29.12.2026)
+
+- Ayarlar'a "Ekran" bölümü eklendi: görev yazısı ve bildirimler, pusula, işaretler, sağlık, silah ve mermi sayısı, nişangâh, tuş yazıları ve alt yazılar ayrı ayrı kapatılıp açılır. Hepsi seçili gelir, değişiklik oyun sürerken hemen işler.
+- Aynı bölümde üç hazır seçim var: "Hepsi açık", "Yalnız mermi ve nişangâh" ve "Hepsi kapalı". Kapalıyken de B tuşu bütün bilgileri 5 saniye gösterir.
 
 ## 1.1.122 (29.12.2026)
 
