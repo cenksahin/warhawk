@@ -45,13 +45,20 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.124** (29.12.2026). Oyun GitHub'dan 29.12.2026 itibarıyla toplam **148 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.125** (29.12.2026). Oyun GitHub'dan 29.12.2026 itibarıyla toplam **149 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Ayarlar'a "Ekran" bölümü eklendi: görev yazısı ve bildirimler, pusula, işaretler, sağlık, silah ve mermi sayısı, nişangâh, tuş yazıları ve alt yazılar ayrı ayrı kapatılıp açılır. Hepsi seçili gelir, değişiklik oyun sürerken hemen işler.
-- Aynı bölümde üç hazır seçim var: "Hepsi açık", "Yalnız mermi ve nişangâh" ve "Hepsi kapalı". Kapalıyken de B tuşu bütün bilgileri 5 saniye gösterir.
+- Düşman askerleri akıllandı: yanındaki arkadaşı vurulunca donup kalmaz, en yakın sipere koşup saklanır, sonra kalkıp sana ateş eder. Seni göremiyorsa son gördüğü yeri ateş altına alır ve seni göreceği başka bir sipere geçer. Makineli başındaki ve kuledeki asker de mevzisinde eğilip kalkar.
+- Çatışma sürerken başka yöne dönüp öylece duran düşman askerleri düzeltildi: arkadaşının silah sesini duyan asker artık ona değil sana döner ve çatışmaya katılır.
+- El bombası artık askerlerin arasına düşünce gerçekten öldürüyor: yakınındaki herkesi etkisiz hale getirir, biraz ötedekileri yaralar; araya giren küçük bir taş ya da kasa askeri korumaz.
+- Vurulan askerler artık gerçek insan gibi yıkılıyor: vurulduğu yere, yöne ve o anki duruşuna göre dizleri çözülür, sendeler, geriye oturur ya da yüzüstü kapaklanır; her düşüş öbüründen farklıdır ve yerde büzülüp kalmazlar.
+- Deniz Kurdu: denizaltının içinde eğilince ekran bazen mavileşiyor, sanki suyun içindeymişsin gibi oluyordu. Düzeltildi; deniz seviyesinin altında kalan bodrum ve tünellerde de olmaz.
+- Lastik botun, motorbotun ve kurtarma kabininin arkasından duman çıkıyormuş gibi görünmesi düzeltildi: artık suyu yararken iki yana ince su sıçrar, arkada bir süre sonra sönen köpüklü bir iz kalır. Suya giren mermiler de toz yerine su sıçratır.
+- Skagerrak ve Brunsbüttel: dörtlü pom-pom topunun başında üst üste binen iki nişangâh kalktı. Artık tek nişangâh var: topun demir halkası hep tam ortada durur, mermiler onun ortasından gider. Halkanın kendisi de inceltildi, çentikleri düzeldi. Londra'daki uçaksavarda ve cipin makinelisinde de fazladan beyaz artı kaldırıldı.
+- Yüzbaşı Volkan'ın yüzü yeniden yapıldı: kaşları, sakalı, bakışı ve hafif gülümsemesiyle. Siperi gözlerini gölgede bırakan kasketin yerine subay kepi giyiyor.
+- Gece ay arkadan vurunca askerlerin ve Cenk'in yüzünün kıpkırmızı görünmesi düzeltildi; yakaların kenarından görünen ince ten çizgisi de kapandı.
 
 </details>
 
