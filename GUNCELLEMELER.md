@@ -6,7 +6,14 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 29.12.2026 itibarıyla toplam **149 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 30.12.2026 itibarıyla toplam **152 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.126 (30.12.2026)
+
+- Güncelleme pencerelerinde artık Microsoft Store düğmesi de var: hem açılışta gelen yeni sürüm penceresinde hem ana menüdeki "Güncellemeleri Denetle" penceresinde GitHub ile Store arasında seçim yapabilirsin.
+- Askerler ses duyunca ya da hedef değiştirince bir anda dönmüyor, insan gibi zaman alarak dönüyor; yatan asker daha yavaş döner.
+- Askerlerin elleri artık yüzleriyle aynı tende; koyu, kızıl bir eldiven gibi görünüyordu.
+- Denizdeki gemilerin, teknelerin ve halatların çevresinde beliren ince parlak hat kalktı.
 
 ## 1.1.125 (29.12.2026)
 
