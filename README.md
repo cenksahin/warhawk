@@ -33,9 +33,9 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 
 Oyunumuzu oynayan herkese teşekkürler. Gerçek oyuncuların keyfine ortak olmak bizim için çok güzel. Bu videolar tanıtım çekimi değil, oyuncularımızın kendi oynayışı. Resme tıklayınca YouTube'da açılır.
 
-| <a href="https://youtube.com/shorts/03B89Y8cjoA"><img src="gorseller/kisa_oyuncu1.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Kiel rıhtımında gece çatışması"></a> | <a href="https://youtube.com/shorts/Go24oE6WiAI"><img src="gorseller/kisa_oyuncu4.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: dağ geçidinde keskin nişancı, Chiunzi 1943"></a> |
-|:---:|:---:|
-| **Kiel rıhtımı, gece** | **Dağ geçidinde nişancı** |
+| <a href="https://youtube.com/shorts/03B89Y8cjoA"><img src="gorseller/kisa_oyuncu1.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Kiel rıhtımında gece çatışması"></a> | <a href="https://youtube.com/shorts/vGwCQe0mPoo"><img src="gorseller/kisa_oyuncu2.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: İstanbul'da casus avı, gece baskını"></a> | <a href="https://youtube.com/shorts/Go24oE6WiAI"><img src="gorseller/kisa_oyuncu4.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: dağ geçidinde keskin nişancı, Chiunzi 1943"></a> |
+|:---:|:---:|:---:|
+| **Kiel rıhtımı, gece** | **İstanbul, casus avı** | **Dağ geçidinde nişancı** |
 
 ### Kısa videolar
 
