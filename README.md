@@ -45,15 +45,14 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.126** (30.12.2026). Oyun GitHub'dan 30.12.2026 itibarıyla toplam **152 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.127** (30.12.2026). Oyun GitHub'dan 30.12.2026 itibarıyla toplam **153 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Güncelleme pencerelerinde artık Microsoft Store düğmesi de var: hem açılışta gelen yeni sürüm penceresinde hem ana menüdeki "Güncellemeleri Denetle" penceresinde GitHub ile Store arasında seçim yapabilirsin.
-- Askerler ses duyunca ya da hedef değiştirince bir anda dönmüyor, insan gibi zaman alarak dönüyor; yatan asker daha yavaş döner.
-- Askerlerin elleri artık yüzleriyle aynı tende; koyu, kızıl bir eldiven gibi görünüyordu.
-- Denizdeki gemilerin, teknelerin ve halatların çevresinde beliren ince parlak hat kalktı.
+- Ortada düşman yokken dost askerler, uzağa düşen her top mermisinde ve açılan her kapıda o yöne dönüp boşluğa nişan almıyor.
+- Düşman askerleri uzaktaki top seslerine dönüp sana sırtını vermiyor; çatışmaya odaklanıyor.
+- Düşük ayarda dalları sarkan ağaçlar uzaktan tek parça bez gibi değil, yaprak yaprak görünüyor.
 
 </details>
 
