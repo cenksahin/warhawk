@@ -6,7 +6,17 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 31.12.2026 itibarıyla toplam **159 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 31.12.2026 itibarıyla toplam **161 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.135 (31.12.2026)
+
+- Saatlerin geçtiği geçişlerde kayıt artık Cenk yeni yere vardıktan sonra alınıyor: yeni görevin başında ölünce eski yerde, görevden uzakta açılmıyor (Bastogne, Pointe du Hoc ve benzer geçişi olan öbür bölümler).
+- Flak Kulesi ve Hürtgen: patlamanın yarıda kopardığı ağaçların ucu, üstüne tahta çakılmış gibi değil; kabuk şerit şerit yırtılmış, içinden odun lifleri çıkıyor.
+- Hava alanlarında pistin kenarındaki simsiyah çizgi gitti; beton toprağa karışarak bitiyor.
+- Düşük ayarda uzaktaki telefon telleri ve tarlalardaki dikenli teller kesik kesik noktalar gibi değil, kesintisiz görünüyor.
+- Flak Kulesi: devrik ağaçların dalları kabuklu ve uca doğru inceliyor; çalıların rengi savaş alanına uydu.
+- Düşük ve Orta görüntü ayarında tanklar, kamyonlar, otomobiller ve motosikletler artık yüksek ayarlardaki gerçekçi modellerin hafif hâliyle görünüyor; önceden yakından kutu gibi duruyorlardı. Oyunun hızı değişmedi.
+- Düşük ve Orta ayarda bombardıman filosundaki bazı uçakların pervaneleri yandan bozuk görünebiliyordu, düzeltildi.
 
 ## 1.1.134 (31.12.2026)
 
