@@ -6,7 +6,13 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 30.12.2026 itibarıyla toplam **152 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 30.12.2026 itibarıyla toplam **153 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.127 (30.12.2026)
+
+- Ortada düşman yokken dost askerler, uzağa düşen her top mermisinde ve açılan her kapıda o yöne dönüp boşluğa nişan almıyor.
+- Düşman askerleri uzaktaki top seslerine dönüp sana sırtını vermiyor; çatışmaya odaklanıyor.
+- Düşük ayarda dalları sarkan ağaçlar uzaktan tek parça bez gibi değil, yaprak yaprak görünüyor.
 
 ## 1.1.126 (30.12.2026)
 
