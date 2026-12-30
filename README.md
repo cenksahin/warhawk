@@ -45,19 +45,41 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.132** (30.12.2026). Oyun GitHub'dan 30.12.2026 itibarıyla toplam **155 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.133** (30.12.2026). Oyun GitHub'dan 30.12.2026 itibarıyla toplam **156 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Berlin ve Köln: ekran kartının belleği küçük olan bilgisayarlarda en yüksek ayarda görüntü bazen renkli karelere bozulabiliyordu. Gökyüzü, ışık bilgisi, su yansımaları ve binaların gölge bilgisi artık kartta çok daha az yer tutuyor, oyun da belleği daha doğru hesaplıyor. Bu kazanç öbür ağır bölümlerde de geçerli.
-- Büyük şehir bölümleri böyle kartlarda birkaç saniye daha çabuk açılıyor.
-- Karanlık evde şarjör değiştiren askerin silahı birkaç saniye parlamıyor.
-- Düşman daha yakından çatışıyor: tüfekli asker artık yaklaşık 55, makineli tabancalı 40 metreden ateş açıyor. Askerler ekranda daha büyük görünüyor. Zorlaşmasın diye uzaktan isabetleri azaltıldı.
-- Gölgedeki uzak askerler duvarın karanlığında kaybolmuyor, yüzü ve üniforması seçiliyor.
-- Cenk'i izleyen askerler çatışma sürerken boş durmuyor: düşmanın olduğu yöne dönüp silahını doğrultuyor, çoğu diz çöküyor.
-- Kum torbalarının kumaşı yenilendi, yakından gerçek çuval bezi gibi görünüyor.
-- Karanlık evlerdeki askerlerin elleri parlamıyor: tüfeği tutan ayrıntılı el artık bulunduğu yerin ışığını alıyor.
+- Kasserine ve Sidi Haneish: ayağının dibindeki kum artık keskin: kum tanesi ve ince çakıl seçiliyor, eskiden bulanıktı.
+- Kasserine dağlarının diken gibi sivri dorukları yumuşadı, daha doğal duruyor.
+- Uzak dağlardaki kayalıklar gerçek kaya basamakları gibi duruyor; eskiden iri lekeler vardı.
+- Haritanın dışına uzanan yollar ufka dek kesintisiz sürüyor; bazı yamaçlarda kopuk kırmızı lekelere dönüşüyordu.
+- Bastogne'nin tarlalarına biçilmiş ekinin anız sıraları kondu.
+- Kuru taş duvarların arasından görünen iç dolgu gerçek taş; tahta kalas gibi çizgili duruyordu.
+- İngiliz askerlerinin Lee-Enfield tüfeğinin kundağı gerçek ceviz renginde; simsiyahtı.
+- Subayların kolu arkadan bakınca artık kararmıyor.
+- Karanlık evlerde kurşun delikleri ve kan izleri odanın ışığına uyuyor, parlamıyor.
+- Kan gölleri ve yaralar koyu kırmızı; loş yerde simsiyah bir leke gibi duruyordu.
+- Kayalık yamaçlar yakından çatlaklı ve pürüzlü, dik yerlerinde gerçek kaya çıkıntıları var; dümdüz birer kubbe gibiydiler.
+- Hava alanlarında pistin uzak ucundaki kesik kesik siyah çizgiler gitti.
+- Merminin kaldırdığı toz vurduğu yüzeyin renginde (tuğlada kızıl, taşta gri, toprakta kahve); loş odada ve gölgede kendi ışığı varmış gibi parlamıyor.
+- Çalının içinden geçerken dev bir yaprak ekranı kaplamıyor; yakından vurulan askerden kalkan kan buğusu daha ince ve koyu.
+- Kiska: Japon gemisinin lombozları ve kapıları gerçek gemidekiler gibi: yuvarlak köşeli çelik kapı, mandal kolları, camı gömük lombozlar.
+- Kursk: köy evlerinin çatısı gerçek saman çatı: kalın, kat kat, saçağından saplar sarkıyor; düz bir levha gibiydi.
+- Arduvaz çatılar (Bastogne, Hürtgen, Kursk, Londra, esir kampı): taş sıraları çatının eğimine uyuyor ve taşlar gerçek boyunda; bazı evlerde çapraz gidiyor, ortasında beyaz çizgiler görünüyordu.
+- Oluklu sac çatılar: oluklar her evde eğim boyunca iniyor, levhaların arasında yamalı ve paslı olanlar var.
+- Yağmurlu ormanda yerdeki ufak taşlar kara delik gibi durmuyor; ıslak taş gibi parlıyor.
+- Uzaktaki ağaçların tacında dal kümeleri ve aralarındaki gölgeler görünüyor; budanmış çalı gibi dümdüz duruyorlardı.
+- Grave: uçaktaki paraşütçülerin kayışları gerçek dokuma kayış gibi omuzlarına ve göğüslerine oturuyor.
+- Karlı siperlerin dibindeki kar girintili çıkıntılı eriyor, düz kenarlı bir levha gibi durmuyor.
+- Uzaktaki taraça duvarları yamaçta bembeyaz birer şerit gibi durmuyor.
+- Bomba çukurlarının kenarına savrulmuş toprak kesekleri kondu; içi kum havuzu gibi pürüzsüz, taşları bembeyaz durmuyor. İçindeki yağmur suyu bulanık, kıyısında çamura karışıyor.
+- Varşova ve Grave: bazı evlerin üst katındaki gizli nişancılar yeniden yerinde; önüne eşya gelen pencere boş kalıyordu.
+- Ağaçlar mevsimine uyuyor: Brest Kalesi haziranda geçtiği halde huşları ve kavakları sarıydı, Adana ocak ayında geçtiği halde meşeleri yemyeşildi; Nijmegen, Ploieşti, Kursk, Brunsbüttel ve ilk iki bölümde de düzeldi.
+- Yapraksız kış ağaçları (Adana, Hürtgen, Brunsbüttel) ince dallarına dek yeniden kuruldu; budanmış kütük gibi durmuyorlar.
+- Pencere denizliklerinin taşı yakından bulanık lekeli görünmüyor.
+- Tuğla duvarlarda dökülmüş sıvanın lekeleri artık satır satır yinelenmiyor; büyük düz duvarlar (Brest'teki kilise gibi) doğal duruyor.
+- Huş ağaçları gerçek huş gibi: ince sürgünleri aşağı sarkıyor, gövdesi çizgili ve lekeli beyaz kabuklu; düz beyaz bir boruya benziyordu.
 
 </details>
 
