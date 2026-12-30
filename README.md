@@ -45,47 +45,19 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.129** (30.12.2026). Oyun GitHub'dan 30.12.2026 itibarıyla toplam **154 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.132** (30.12.2026). Oyun GitHub'dan 30.12.2026 itibarıyla toplam **155 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Uçaklardaki ulus işaretleri (yıldız, haç, halka, Türk karesi) ve bayraklar yakından da keskin görünüyor; eskiden kenarları tırtıklıydı.
-- Gemilerin arkasındaki köpük izi yukarıdan bakınca gerçek deniz köpüğü gibi, öbek öbek ve turkuaz.
-- El bombası ve mayın artık gerçekteki gibi patlıyor: alev topu yerine kısa bir parlama ve koyu gri duman; sıçrayan mayının bilyeleri çevredeki toprağa saçılıyor.
-- Denize düşen mermi ve bombaların su sütunu yenilendi: damlalar parmak parmak yükselip dağılıyor, ağır ağır denize dökülüyor.
-- Pointe du Hoc: Uçurumun dibine, gemi toplarının kopardığı kireçtaşı blokları yığıldı; kumsal artık bomboş ve düz değil.
-- Trenli bölümler: Yük ve yolcu vagonlarının arkadan bakınca açık fıçı gibi duran damı düzeldi; alın duvarı dama kadar kapalı, dikmeleri ve tutamakları var.
-- Gece bölümleri: Cenk'in saçı ay ışığında griye dönmüyor, her ışıkta kumral görünüyor.
-- Tel Örgü: Cenk esir düştüğü için dışarıdan görünüşünde (F) artık miğfersiz ve çantasızdır.
-- Tel Örgü: Tel örgüyü keserken elde tel makası görünür; elde yalnız bıçak varken makas çizilmiyordu.
-- Hürtgen Ormanı ve mayınlı öbür bölümler: Toprağa gömülü mayınlar yakından daha gerçekçi; kazılmış toprak, ateşleyici ve çevresindeki orman döküntüsü yenilendi.
-- Tel Örgü: Kalkan yük treninin son vagonunda kırmızı kuyruk fenerleri yanar; karanlıkta yetişilecek vagon uzaktan seçilir.
-- Elçinin Kasası: Çelik kasa yakından gerçek bir dönem kasası gibi duruyor: eskimiş boya, yaldız şerit, pirinç levha, sayılı şifre kadranı ve anahtar deliği. İçinde de üst üste gizli dosyalar, sırtı etiketli hesap defterleri ve elçinin kırmızı evrak kutusu var; fotoğrafı çekilen belge gerçek daktilo kâğıdı gibi.
-- Silahlar: Thompson, MP40, BAR ve Garand yakından gerçeğine göre yenilendi: kurma kolu yarığı, pimler, emniyet ve seçici mandalları, kazınmış yazılar, doğru gez ve arpacık.
-- Uçuş ve deniz bölümleri: Geminin baş dalgası yukarıdan bakınca ip gibi ince bir çizgi değil, gerçekteki gibi yana açılan köpüklü dalgacıklar; dönen pervane yandan da görünür.
-- Askerler ve Cenk yürürken omuzları ve gövdesi daha doğal salınıyor, silah adımla oynuyor; çok yavaş yürüyen asker artık yerde kaymıyor.
-- Havan, top ve uçak bombası gerçekteki gibi patlıyor: kısa bir ateş çakması, ardından kabaran koyu duman ve toprak.
-- Büyük patlamalarda alev, kabaran ve yer yer kararan bir bulut gibi görünüyor; su üstünde yayılan duman keskin bir çizgiyle kesilmiyor.
-- Gemilerin korkulukları ve tel halatları uzaktan beyaz bir çizgi gibi parlamıyor; geminin köpük izi önündeki dumanın üstüne çizilmiyor.
-- Bütün askerlerin çizmesi, tozluğu ve postalı yeniden modellendi: bileği dar, ayağın üstüne oturuyor, derisi bilekte kırışıyor; paraşütçünün postalı bağcıklı. Ceket ve pantolonları kalın kumaş gibi kıvrımlı.
-- Elçinin kasasının ağır kapağı ağırca açılıyor, birden fırlamıyor; fotoğraf makinesinin kromu gerçek metal gibi.
-- Cenk sürgü çekerken ve şarjör takarken kol ağzı bileğiyle birlikte kıvrılıyor; ceketin kolu bilekte kesik duruyordu.
-- Silahların namlu alevi gerçekteki gibi sarı ve beyaz; kenarları kırmızı kıvılcım gibi durmuyor.
-- Duvara ve yere çarpan mermi, pamuk topu gibi duran toz topakları yerine ince bir toz fışkırtıyor; toz havada kıvrılıp dağılıyor.
-- Hürtgen Ormanı: ormanın zemini artık gerçek ladin iğnesi örtüsü; yakından bakınca çakıllı toprak gibi durmuyor.
-- Gece bölümleri: patlamaların alevi daha belirgin, dumanı aydınlatma fişeğinin altında pamuk gibi parlamıyor.
-- Denizli bölümler: suyun kıyıya değdiği yer artık düz, keskin bir çizgi değil; ince köpük ve ıslak kumla karaya karışıyor.
-- Hürtgen Ormanı ve mayınlı öbür bölümler: mayın elle açılırken kapağı ve ateşleyicisi yakından gerçek metal gibi.
-- Silahlar: MG 42'nin mermi tamburu, Sten, PPSh, StG 44, Luger ve Webley'in yuvarlak parçaları yakından köşeli durmuyor.
-- Silahlar: nişan alınca bize dönük metal yüzler simsiyah kalmıyor; Gewehr 43'ün çeliği mavi ayna gibi parlamıyor, ahşabı cilalı durmuyor.
-- Askerler: Kolları artık boru gibi düz değil; kumaş dirsek içinde toplanıyor, kolda ve bilekte kıvrılıyor. Pantolonun diz arkası ve paçası da öyle.
-- Keskin nişancı tüfeği: dürbünle nişan alırken fare tekeri artık adım adım yaklaştırıyor ve uzaklaştırıyor. Tekeri ileri çevir, hedef yaklaşsın; geri çevir, görüş genişlesin. Kaç kat yaklaştığın ekranda yazıyor, şarjör değiştirince ayarın bozulmuyor.
-- Askerler artık daha büyük ve yakından görünüyor: düşman uzaktan beklemiyor, sana sokulup öyle çatışıyor; sağ tıkla nişan daha çok yaklaştırıyor.
-- Görüş açısı herkeste en düşük değerden (40°) başlıyor, oyunu daha önce oynamış olsan da. Ayarlar > Görüntü bölümünden kendine göre değiştirebilirsin, seçtiğin değer kalır.
-- Askerler: Ayakta ateş eden asker dimdik durmuyor; dizlerini kırıp öne eğiliyor, tüfeğine yaslanıyor. Açıkta yakalananların çoğu diz çöküp ateş ediyor.
-- Askerler: Eğimli yerde yatan asker toprağa oturuyor; kolları ve ayakları havada kalmıyor.
-- Düşük ayar: Denize düşen bombanın su sütunu parlak göğün önünde de görünüyor. Bütün ayarlarda patlamanın yerdeki izi mürekkep lekesi gibi kapkara değil, yanmış toprak renginde.
+- Berlin ve Köln: ekran kartının belleği küçük olan bilgisayarlarda en yüksek ayarda görüntü bazen renkli karelere bozulabiliyordu. Gökyüzü, ışık bilgisi, su yansımaları ve binaların gölge bilgisi artık kartta çok daha az yer tutuyor, oyun da belleği daha doğru hesaplıyor. Bu kazanç öbür ağır bölümlerde de geçerli.
+- Büyük şehir bölümleri böyle kartlarda birkaç saniye daha çabuk açılıyor.
+- Karanlık evde şarjör değiştiren askerin silahı birkaç saniye parlamıyor.
+- Düşman daha yakından çatışıyor: tüfekli asker artık yaklaşık 55, makineli tabancalı 40 metreden ateş açıyor. Askerler ekranda daha büyük görünüyor. Zorlaşmasın diye uzaktan isabetleri azaltıldı.
+- Gölgedeki uzak askerler duvarın karanlığında kaybolmuyor, yüzü ve üniforması seçiliyor.
+- Cenk'i izleyen askerler çatışma sürerken boş durmuyor: düşmanın olduğu yöne dönüp silahını doğrultuyor, çoğu diz çöküyor.
+- Kum torbalarının kumaşı yenilendi, yakından gerçek çuval bezi gibi görünüyor.
+- Karanlık evlerdeki askerlerin elleri parlamıyor: tüfeği tutan ayrıntılı el artık bulunduğu yerin ışığını alıyor.
 
 </details>
 
