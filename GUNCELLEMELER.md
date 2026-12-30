@@ -6,7 +6,18 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 30.12.2026 itibarıyla toplam **154 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 30.12.2026 itibarıyla toplam **155 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.132 (30.12.2026)
+
+- Berlin ve Köln: ekran kartının belleği küçük olan bilgisayarlarda en yüksek ayarda görüntü bazen renkli karelere bozulabiliyordu. Gökyüzü, ışık bilgisi, su yansımaları ve binaların gölge bilgisi artık kartta çok daha az yer tutuyor, oyun da belleği daha doğru hesaplıyor. Bu kazanç öbür ağır bölümlerde de geçerli.
+- Büyük şehir bölümleri böyle kartlarda birkaç saniye daha çabuk açılıyor.
+- Karanlık evde şarjör değiştiren askerin silahı birkaç saniye parlamıyor.
+- Düşman daha yakından çatışıyor: tüfekli asker artık yaklaşık 55, makineli tabancalı 40 metreden ateş açıyor. Askerler ekranda daha büyük görünüyor. Zorlaşmasın diye uzaktan isabetleri azaltıldı.
+- Gölgedeki uzak askerler duvarın karanlığında kaybolmuyor, yüzü ve üniforması seçiliyor.
+- Cenk'i izleyen askerler çatışma sürerken boş durmuyor: düşmanın olduğu yöne dönüp silahını doğrultuyor, çoğu diz çöküyor.
+- Kum torbalarının kumaşı yenilendi, yakından gerçek çuval bezi gibi görünüyor.
+- Karanlık evlerdeki askerlerin elleri parlamıyor: tüfeği tutan ayrıntılı el artık bulunduğu yerin ışığını alıyor.
 
 ## 1.1.129 (30.12.2026)
 
