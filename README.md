@@ -53,45 +53,18 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.134** (31.12.2026). Oyun GitHub'dan 31.12.2026 itibarıyla toplam **159 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.135** (31.12.2026). Oyun GitHub'dan 31.12.2026 itibarıyla toplam **161 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Bitiş filmi: Cenk valizini gerçekten elinde taşıyor, bahçe kapısını eliyle itiyor, karısına koşarken doğal koşuyor. Sarılırken elleri birbirinin sırtını ve omzunu sarıyor. Devrilen hasır sepetten çamaşırlar dökülüyor.
-- Güneşli bölümlerde askerler artık soluk, badana gibi beyaz durmuyor: üniformaların, yüzlerin ve tüfeklerin gerçek rengi seçiliyor.
-- Yakındaki askerin tüfeği tutan elleri yüzüyle aynı ten renginde.
-- Nehirde ya da denizde suya batınca ekran her yerde aynı tropik maviye dönmüyor; suyun içi o yerin kendi suyunun renginde, ışık yüzeyden süzülüyor, asılı tanecikler görünüyor.
-- Kasketli milislerin ve partizanların gözleri görünüyor; kasketin siperi yüzün yarısını kapatıyordu.
-- Uzaktaki tankların antenleri ve bayrak direkleri kesik kesik çizgilere bölünmüyor.
-- Gizli kulübe (Veluwe ormanı): çim damı üst üste binmiş gerçek kesekler gibi; çamlar iğne yapraklı, dallarının arası açık.
-- Kuzeydoğu Grönland: uçurumlar dümdüz bir duvar değil; katman katman kaya, çatlaklar ve basamaklarda kar var.
-- Ormanlar: ağaç gövdeleri yere kesik bir boru gibi oturmuyor, kökleriyle yayılıyor; karlı ormanda diplerinde kar birikmiş.
-- Meşe, kayın, dişbudak ve çınarların tacı tek parça yeşil bir top gibi durmuyor: dal kümeleri ayrılıyor, aralarından gök görünüyor.
-- Dağlık bölümlerde (Sömbeki, Monte Cassino, Troina, Salerno, Leros, Burma, Kiska) kayalık yamaçlar düz bir perde gibi değil, katman katman ve kırıklı.
-- Dağdaki Otel: çevredeki dağlar kabartılı kireçtaşı gibi görünüyor, güneş altında beyaza doymuyor.
-- Kiska: deniz uçağı gemisinin güvertesi, kapıları ve köprü evinin duvarı baştan yapıldı (perçin, kumlu boya, borular, yangın hortumu, su geçirmez kapılar).
-- Uçakların kabininde oyuncak gibi kuklalar değil, deri başlıklı gerçek pilotlar oturuyor; yerde bekleyen uçakların kabini boş.
-- Hollanda korusunda ve kuzey ormanlarında yer çalıları (yaban mersini, süpürge otu) yeniden yapıldı.
-- Karlı ormanda ladinlerin iğneleri yaklaşınca geniş yaprak gibi durmuyor, ağaç diplerinde kar yığılıyor.
-- Kapının ya da duvarın dibinde bekleyen askerin tüfeği artık tahtanın içinden çıkmıyor; asker silahını göğsüne topluyor, sizi görünce yeniden doğrultuyor.
-- Uçan kalede mürettebatın ten rengi doğal: yüzleri kireç gibi beyaz görünüyordu.
-- Telsiz hattının ufkundaki top ateşi ışığı havada asılı durmuyor, sırtların ardından göğe vuruyor; ayın çevresindeki soluk kare de gitti.
-- Kar Gecesi: ladin gövdelerinde boydan boya uzanan kapkara şeritler gitti; ay gölgesinde kalan siperler ve kütükler seçiliyor. Nişancı kuleleri kapkara bir kutu değil, ayrı ayrı kırlaşmış tahtalardan çatılmış, üstünü yumuşak kar örtmüş.
-- Jet Üssü: gece gölgede kalan kuleler, kamyonlar ve yakıt tankları simsiyah değil.
-- Norveç fiyordu: gece dağların karı, kayalıklar ve denizaltının kulesi karanlıkta kaybolmuyor.
-- İstanbul: hanın ve sokağın kapıları kapkara bir levha gibi durmuyor; tahtası, kuşakları ve demirleri görünüyor.
-- Karlı bölümlerde kum torbalarının dibine savrulmuş karın kenarı yere yumuşakça karışıyor.
-- Gece bölümlerinin geri kalanında da (Wake, Ankara, esir kampı, Sidi Haneish, Sömbeki) ay gölgesinde kalan asker, araç ve yapılar simsiyah bir lekeye dönüşmüyor.
-- Eve dönüş ve Haydarpaşa: güneşli günde gölgede kalan yüzler ve cepheler kapkara değil; fırının ekmekleri nar gibi kızarmış, kırmızı değil.
-- Yapraksız kış ağaçlarının ince dalları uzakta nokta nokta kopmuyor, uçları tacına bağlı duruyor.
-- Eve Dönüş: Bitiş filminde Cenk'in saçı, kaşı ve sakalı akşam güneşinde siyaha dönmüyor, kumral görünüyor.
-- Eve Dönüş: Düşük ayarda bitiş filminde Cenk'in yüzü karanlıkta kalmıyor.
-- Eve Dönüş: Gölün güneyindeki dağın ormanı tek tek ağaçlardan oluşuyor; kuşbakışı çekimde basamaklı bir kaya gibi durmuyor.
-- Çitler: çit ve ağaç gölgesinde kalan tanklar ve askerler kapkara değil.
-- Son Perde: Berlin sokaklarının gölgesinde kalan askerler ve cepheler kapkara değil.
-- Ufukta yanan kentlerin ve köylerin dumanı su dalgası gibi şeritli değil, yumru yumru kabarıyor.
-- Başı açık askerlerin saçı boyanmış gibi düz ve kızıl değil: yakından saç telleri görünüyor.
+- Saatlerin geçtiği geçişlerde kayıt artık Cenk yeni yere vardıktan sonra alınıyor: yeni görevin başında ölünce eski yerde, görevden uzakta açılmıyor (Bastogne, Pointe du Hoc ve benzer geçişi olan öbür bölümler).
+- Flak Kulesi ve Hürtgen: patlamanın yarıda kopardığı ağaçların ucu, üstüne tahta çakılmış gibi değil; kabuk şerit şerit yırtılmış, içinden odun lifleri çıkıyor.
+- Hava alanlarında pistin kenarındaki simsiyah çizgi gitti; beton toprağa karışarak bitiyor.
+- Düşük ayarda uzaktaki telefon telleri ve tarlalardaki dikenli teller kesik kesik noktalar gibi değil, kesintisiz görünüyor.
+- Flak Kulesi: devrik ağaçların dalları kabuklu ve uca doğru inceliyor; çalıların rengi savaş alanına uydu.
+- Düşük ve Orta görüntü ayarında tanklar, kamyonlar, otomobiller ve motosikletler artık yüksek ayarlardaki gerçekçi modellerin hafif hâliyle görünüyor; önceden yakından kutu gibi duruyorlardı. Oyunun hızı değişmedi.
+- Düşük ve Orta ayarda bombardıman filosundaki bazı uçakların pervaneleri yandan bozuk görünebiliyordu, düzeltildi.
 
 </details>
 
