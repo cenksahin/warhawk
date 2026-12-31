@@ -6,7 +6,12 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 31.12.2026 itibarıyla toplam **163 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 31.12.2026 itibarıyla toplam **166 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.141 (31.12.2026)
+
+- Ayarlar > Ekran: görev yazıları kapatılınca bazı bölümlerin kendi yazıları (trenin hızı ve kalan yol, uçuş, tekne ve denizaltı arama bilgileri) ekranda kalıyordu; artık onlar da kapanıyor.
+- Vurulan askerler: bazıları dizleri iki yana açık çömelmiş halde bir an kalıyor, sonra dizleri havada yatıyordu; artık doğrudan çöküp yere uzanıyorlar. Tüfekleri ellerinden uzağa savrulmuyor, yanlarına düşüyor.
 
 ## 1.1.140 (31.12.2026)
 
