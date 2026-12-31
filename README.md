@@ -43,6 +43,10 @@ Oyunumuzu oynayan herkese teşekkürler. Gerçek oyuncuların keyfine ortak olma
 | <a href="https://youtube.com/shorts/bdFURu3lkW4"><img src="gorseller/kisa_oyuncu11.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Spitfire hücumbotlara karşı, Manş 1944"></a> | | |
 | **Spitfire, hücumbotlara karşı** | | |
 
+Evinde oyunumuzu bilgisayardan televizyonuna görüntü aktararak oynayan gerçek oyuncumuza sonsuz teşekkürler.
+
+<img src="gorseller/oyuncu_televizyon_1.jpg" width="300" alt="The War Hawk bir oyuncunun televizyonunda: Kiel rıhtımı, oyun sırasında"> <img src="gorseller/oyuncu_televizyon_2.jpg" width="300" alt="The War Hawk bir oyuncunun televizyonunda: duraklatma menüsü">
+
 ### Kısa videolar
 
 Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılır.
