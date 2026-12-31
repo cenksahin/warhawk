@@ -36,6 +36,8 @@ Oyunumuzu oynayan herkese teşekkürler. Gerçek oyuncuların keyfine ortak olma
 | <a href="https://youtube.com/shorts/03B89Y8cjoA"><img src="gorseller/kisa_oyuncu1.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Kiel rıhtımında gece çatışması"></a> | <a href="https://youtube.com/shorts/vGwCQe0mPoo"><img src="gorseller/kisa_oyuncu2.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: İstanbul'da casus avı, gece baskını"></a> | <a href="https://youtube.com/shorts/Go24oE6WiAI"><img src="gorseller/kisa_oyuncu4.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: dağ geçidinde keskin nişancı, Chiunzi 1943"></a> |
 |:---:|:---:|:---:|
 | **Kiel rıhtımı, gece** | **İstanbul, casus avı** | **Dağ geçidinde nişancı** |
+| <a href="https://youtube.com/shorts/1P0eTouFH9w"><img src="gorseller/kisa_oyuncu5.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Pointe du Hoc uçurumuna tırmanış, Normandiya 1944"></a> | <a href="https://youtube.com/shorts/__KW4Ul3Juw"><img src="gorseller/kisa_oyuncu6.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Pointe du Hoc'ta sığınak çatışması, Normandiya 1944"></a> | |
+| **Pointe du Hoc, uçuruma tırmanış** | **Pointe du Hoc, sığınaklar** | |
 
 ### Kısa videolar
 
