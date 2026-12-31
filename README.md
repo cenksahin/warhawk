@@ -38,6 +38,10 @@ Oyunumuzu oynayan herkese teşekkürler. Gerçek oyuncuların keyfine ortak olma
 | **Kiel rıhtımı, gece** | **İstanbul, casus avı** | **Dağ geçidinde nişancı** |
 | <a href="https://youtube.com/shorts/1P0eTouFH9w"><img src="gorseller/kisa_oyuncu5.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Pointe du Hoc uçurumuna tırmanış, Normandiya 1944"></a> | <a href="https://youtube.com/shorts/__KW4Ul3Juw"><img src="gorseller/kisa_oyuncu6.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Pointe du Hoc'ta sığınak çatışması, Normandiya 1944"></a> | <a href="https://youtube.com/shorts/GqJUkluBppw"><img src="gorseller/kisa_oyuncu7.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Brest Kalesi savunması, 1941"></a> |
 | **Pointe du Hoc, uçuruma tırmanış** | **Pointe du Hoc, sığınaklar** | **Brest Kalesi savunması** |
+| <a href="https://youtube.com/shorts/Pg-lgdfT8sE"><img src="gorseller/kisa_oyuncu8.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Spitfire ile uçan bomba avı, Manş 1944"></a> | <a href="https://youtube.com/shorts/UD5KmH3BJl4"><img src="gorseller/kisa_oyuncu9.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: T-34 ile Prohorovka tank savaşı, 1943"></a> | <a href="https://youtube.com/shorts/fQAZnn9g7a4"><img src="gorseller/kisa_oyuncu10.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: buğday tarlasında T-34, Prohorovka 1943"></a> |
+| **Spitfire, uçan bomba avı** | **T-34, Prohorovka** | **Buğday tarlasında T-34** |
+| <a href="https://youtube.com/shorts/bdFURu3lkW4"><img src="gorseller/kisa_oyuncu11.jpg" width="200" alt="Gerçek bir oyuncunun gözünden: Spitfire hücumbotlara karşı, Manş 1944"></a> | | |
+| **Spitfire, hücumbotlara karşı** | | |
 
 ### Kısa videolar
 
