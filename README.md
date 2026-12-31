@@ -53,18 +53,21 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.135** (31.12.2026). Oyun GitHub'dan 31.12.2026 itibarıyla toplam **161 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.136** (31.12.2026). Oyun GitHub'dan 31.12.2026 itibarıyla toplam **162 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Saatlerin geçtiği geçişlerde kayıt artık Cenk yeni yere vardıktan sonra alınıyor: yeni görevin başında ölünce eski yerde, görevden uzakta açılmıyor (Bastogne, Pointe du Hoc ve benzer geçişi olan öbür bölümler).
-- Flak Kulesi ve Hürtgen: patlamanın yarıda kopardığı ağaçların ucu, üstüne tahta çakılmış gibi değil; kabuk şerit şerit yırtılmış, içinden odun lifleri çıkıyor.
-- Hava alanlarında pistin kenarındaki simsiyah çizgi gitti; beton toprağa karışarak bitiyor.
-- Düşük ayarda uzaktaki telefon telleri ve tarlalardaki dikenli teller kesik kesik noktalar gibi değil, kesintisiz görünüyor.
-- Flak Kulesi: devrik ağaçların dalları kabuklu ve uca doğru inceliyor; çalıların rengi savaş alanına uydu.
-- Düşük ve Orta görüntü ayarında tanklar, kamyonlar, otomobiller ve motosikletler artık yüksek ayarlardaki gerçekçi modellerin hafif hâliyle görünüyor; önceden yakından kutu gibi duruyorlardı. Oyunun hızı değişmedi.
-- Düşük ve Orta ayarda bombardıman filosundaki bazı uçakların pervaneleri yandan bozuk görünebiliyordu, düzeltildi.
+- Tüfeğini doğrultan askerlerin ceket yeninde küçük, ten renginde bir delik görünmüyor.
+- Yenice İstasyonu: binanın arkasındaki avluda toprak simsiyah durmuyor.
+- Casuslar Şehri: lambadan uzak duvarlar karanlıkta kaybolmuyor, sokak yine gece.
+- Çayırlı bölümlerde çimin bitmediği ya da seyrek olduğu yerlerde toprak kararmıyor.
+- Tunus: kuru otların gölgede kalan yaprakları siyah görünmüyor, çalılar çölün tozlu yeşilinde; Düşük ve Orta ayarda otlar kumda beyaz leke gibi durmuyor.
+- Pistlerin kenarına taşan toprak çevresindeki toprağın renginde.
+- Prohorovka: uzaktaki buğday delikli bir ağ gibi değil, sap sap görünüyor.
+- Son Nöbet: Haydarpaşa'da gölgede kalan antrepoların tuğlası karanlıkta kaybolmuyor.
+- Kar Gecesi: ağaç gövdelerine yapışan kar sivri bir külah gibi değil, kabuğa tutunmuş, kenarı yırtık.
+- Flak Kulesi: betondaki yağmur izleri düz şerit şerit değil, kıvrılıp yer yer kesiliyor.
 
 </details>
 
