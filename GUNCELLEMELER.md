@@ -6,7 +6,39 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 31.12.2026 itibarıyla toplam **162 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 31.12.2026 itibarıyla toplam **163 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.140 (31.12.2026)
+
+- Cenk'in elleri yenilendi: teninde lekeler ve koyu çizgiler yok, tırnakları ve boğumları belli. Tabancayı iki eliyle gerçekten kavrıyor; nişan alınca kolları uzanıyor, başparmakları ve bilekleri görünüyor.
+- Alet ve yük tutan eller düzeldi: işaret parmağı boşlukta durmuyor, parmaklar sapı gerçekten sarıyor. Bomba sökerken bez, steteskop, boşaltıcı, anahtar ve çekici; başka görevlerde pense, kova, sandık, kum torbası, top mermisi ve kasa anahtarı böyle tutuluyor.
+- Elçinin Kasası: vizörün altındaki yazı sağlık göstergesinin üstüne binmiyor.
+- Elçinin Kasası: Cenk fotoğraf makinesini gerçekte tutulduğu gibi tutuyor: parmaklar makinenin önünü sarıyor, işaret parmağı deklanşörde. Makinenin kromu da düz ve ince çizikli.
+- Casuslar Şehri: hanın deposundaki dolu çuvallar düz birer külçe gibi değil, dolgun ve büzgülü; badanası yıpranmış, aynı leke duvar boyunca yinelenmiyor. Depo ve ambarı olan öbür bölümlerin çuvalları da yenilendi.
+- Chiunzi Geçidi: Maiori'ye inen yol tepeye dümdüz çıkan kırmızı bir çizgi gibi değil, yamaçta kıvrılıyor; güneydeki tepeler çıplak değil, meşelik ve zeytinlik. Toprak yollar kireçtaşı tozunun renginde (Troina Tepesi'nde de).
+- Casuslar Şehri: sisin içindeki uzak binalar gökten ayrı, koyu birer karton gibi durmuyor.
+- D-Günü, Pointe du Hoc ve Waal Geçişi: toprak yollar ve top mermilerinin sürdüğü tarlalar tuğla kırmızısı değil, kendi toprağının renginde.
+- Manastır Tepesi: yıkık duvarlar üst üste konmuş kutular gibi değil, kenarı kırılmış taş taş görünüyor; taş yapılı öbür bölümlerin yıkıntıları da öyle.
+- Uçan Bombalar: Kent ovasının bittiği yerde, gökle arasında koyu bir şerit kalmıyor.
+- Sömbeki Baskını ve Wake Adası: kıyıdaki sığ su gecenin karanlığında camgöbeği parlamıyor.
+- Tel Örgü: ipteki çamaşırlar düz levhalar değil, kıvrımlı gömlek, don ve battaniye; perondaki simsiyah kutunun yerinde tahta bir kulübe duruyor.
+- Brest Kalesi: kapı kulelerinin tuğlası dikey çizgilere uzamıyor, sıra sıra örülü. Tuğla ve sıva kaplı öbür yuvarlak kuleler, bacalar ve direkler de öyle.
+- Doğu Treni ve Sidi Haneish: yol kıyısındaki otlar alçak güneşte bembeyaz, ay ışığında buz mavisi parlamıyor. Bu bütün bölümlerdeki yakın otlarda geçerli.
+- Evlerdeki koyu cilalı dolap ve komodinler lambadan uzakta simsiyah birer blok gibi durmuyor, ahşabı seçiliyor.
+- Beyaz Sessizlik: telsiz sandığın üstünde duruyor (havada kalıyordu); yol işareti olan taş yığını küplerden değil, üst üste konmuş kırık levhalardan.
+- Kiska: güneş sisin ardındayken denizde bembeyaz bir güneş yolu parlamıyor.
+- Brest Kalesi: kışla odasında mazgaldan giren gün ışığı nişin duvarlarına vuruyor; avludaki taşlar toprağın renginde.
+- Elçinin Kasası: beyaz lambri, tavan silmeleri ve kapı tablaları gerçek doğrama gibi yuvarlak kesitli; duvarlarda kesik kesik beyaz çizgiler parlamıyor. Tablalı kapısı olan öbür bölümlerde de kapılar yeni.
+- Haydarpaşa: hatların sonundaki tamponlar kesme taş ayaklı, yaylı ve cıvatalı; eskiden düz bir blokta iki koca fıçı gibiydi.
+- Brunsbüttel: rıhtımdaki raylar betona gömülü, traversler taşın üstünde çıplak durmuyor; ıslak zeminde ayın yuvarlak beyaz lekesi yok.
+- Deniz: dalga tepesindeki köpük yakından düz beyaz parça gibi değil, kabarcıklı görünüyor.
+- Fiyort ve deniz bölümleri: kapalı gökte suyun üstünde yuvarlak beyaz ışık topları parlamıyor.
+- Jet Üssü ve Deniz Kurdu: çakıl yollar ay ışığında kar gibi bembeyaz değil.
+- Beyaz Sessizlik: kulübede çividen asılı kaban gerçek kalın kumaş gibi; kolları boğum boğum değil.
+- Su birikintisi olan yollarda tekerlek izi suyun üstünden geçmiyor, suda kayboluyor.
+- Sorvella: otelin terasında torna taşından babalı, başlıklı bir korkuluk var; taşı yaylanın boz kireçtaşı renginde.
+- Meza Nehri: bambular boğumlarından ince ince yapraklanıyor; çeltiği bölen setler boru gibi değil, üstü kuru otlu yayvan toprak, tarlada biçilmiş pirincin anızı var.
+- Kar Gecesi: donmuş derenin üstünde rüzgârın süpürdüğü kar, arasından görünen koyu buz ve çatlaklar var.
 
 ## 1.1.136 (31.12.2026)
 
