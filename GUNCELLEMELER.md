@@ -6,7 +6,20 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 31.12.2026 itibarıyla toplam **161 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 31.12.2026 itibarıyla toplam **162 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.136 (31.12.2026)
+
+- Tüfeğini doğrultan askerlerin ceket yeninde küçük, ten renginde bir delik görünmüyor.
+- Yenice İstasyonu: binanın arkasındaki avluda toprak simsiyah durmuyor.
+- Casuslar Şehri: lambadan uzak duvarlar karanlıkta kaybolmuyor, sokak yine gece.
+- Çayırlı bölümlerde çimin bitmediği ya da seyrek olduğu yerlerde toprak kararmıyor.
+- Tunus: kuru otların gölgede kalan yaprakları siyah görünmüyor, çalılar çölün tozlu yeşilinde; Düşük ve Orta ayarda otlar kumda beyaz leke gibi durmuyor.
+- Pistlerin kenarına taşan toprak çevresindeki toprağın renginde.
+- Prohorovka: uzaktaki buğday delikli bir ağ gibi değil, sap sap görünüyor.
+- Son Nöbet: Haydarpaşa'da gölgede kalan antrepoların tuğlası karanlıkta kaybolmuyor.
+- Kar Gecesi: ağaç gövdelerine yapışan kar sivri bir külah gibi değil, kabuğa tutunmuş, kenarı yırtık.
+- Flak Kulesi: betondaki yağmur izleri düz şerit şerit değil, kıvrılıp yer yer kesiliyor.
 
 ## 1.1.135 (31.12.2026)
 
