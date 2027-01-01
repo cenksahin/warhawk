@@ -85,7 +85,7 @@ Son sürüm **1.1.143** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla top
 
 ## Hikâye
 
-![Stalingrad yıkıntıları, Ocak 1943](gorseller/stalingrad.jpg)
+![Stalingrad, Ocak 1943: karlı yıkıntıların arasında sokak çatışması](gorseller/stalingrad.jpg)
 
 Eskişehir, Ekim 1942. Cenk eğitimini bitirir ve Türkiye'nin dışında kaldığı savaşın gizli cephesine gönderilir. Adana'daki İnönü–Churchill görüşmesinin güvenliğinde, "Kurt" kod adlı düşman ajanının izine rastlar. Bu iz onu Tunus'a, İtalya'ya, Normandiya'ya, Ardenler'e ve sonunda Berlin'e götürür. Arada, savaşın başka cephelerinden anılar da oynanır.
 
@@ -103,11 +103,16 @@ Hikâye ve karakterler kurgudur; olaylar, yerler, silahlar ve araçlar gerçek t
 - **Üç zorluk:** Kolay, Orta, Zor. Bölümün ortasında da değiştirilebilir.
 - **Yolunu kaybettirmez:** her görevin yeri haritada adıyla yazar, ne yapılacağı adım adım anlatılır.
 
+<!-- resimler:bas -->
+![Berlin, Nisan 1945: yıkık sokaklarda son çatışmalar](gorseller/berlin.jpg)
+
 | | |
 |---|---|
-| ![Kasserine, Tunus](gorseller/kasserine-tank.jpg) | ![Fiyort Avı, Norveç](gorseller/fiyort-mosquito.jpg) |
-| ![Ortona sokakları, İtalya](gorseller/ortona-sokak.jpg) | ![Doğu Treni, Westfalya](gorseller/dogu-treni.jpg) |
-| ![Leros iskelesi, Onikiadalar](gorseller/leros-iskele.jpg) | ![Berlin, Nisan 1945](gorseller/berlin.jpg) |
+| ![Normandiya, 6 Haziran 1944: sahile çıkan askerler yamaca koşuyor](gorseller/normandiya.jpg) | ![Prohorovka, Temmuz 1943: T-34 tankı](gorseller/kursk-t34.jpg) |
+| ![Almanya üzerinde, Ekim 1943: B-17 bombardıman uçakları](gorseller/b17.jpg) | ![Londra, Mart 1944: patlamamış bombanın fünyesi sökülüyor](gorseller/bomba-sokme.jpg) |
+| ![Köln, 6 Mart 1945: katedralin önünde Alman Panther tankı](gorseller/koln-panther.jpg) | ![Batı Norveç kıyısı, Mart 1945: Mosquito uçağıyla gemi avı](gorseller/fiyort-mosquito.jpg) |
+| ![Ortona, İtalya, 25 Aralık 1943: evden eve ilerleyiş](gorseller/ortona-sokak.jpg) | ![Doğu Treni, Westfalya, Ekim 1944: hareket eden trenin üstünde çatışma](gorseller/dogu-treni.jpg) |
+<!-- resimler:son -->
 
 *Görüntüler oyunun içinden, göstergeler kapalıyken alındı.*
 
