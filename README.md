@@ -69,12 +69,12 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.145** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **172 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.146** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **173 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Ana menüde "Kayıtlı Oyunlar", "Yeni Oyun"un hemen altında.
+- Ana menüdeki "Bölüm Seç" ve "Tarih Arşivi" ilk basışta da beklemeden açılır; eskiden bilgisayara göre saniyelerce bekletiyordu.
 
 </details>
 
