@@ -34,6 +34,16 @@ Tank, uçak, motosiklet, kamyon ve keskin nişancı videoları YouTube kanalımd
 **[YouTube](https://www.youtube.com/@cenksahintr)** · **[X](https://x.com/cenksahintr)** · **[LinkedIn](https://www.linkedin.com/in/cenksahin)**
 <!-- hesaplar:son -->
 
+<!-- birlikte:bas -->
+### Bu oyun nasıl yapıldı
+
+"Yapay zekâya verdi, yaptırdı" diyenlere kısa bir yanıt: birlikte yaptık. Cenk Şahin yönetmendi; senaryolara, ışığa, kameranın açısına, binalara, askerlerin duruşuna o karar verdi, olmayanı baştan aldırdı. Claude Code oyuncuydu; kodu yazdı, sahneleri kurdu, sesleri üretti, denedi. Videodaki notların hepsi gerçek, tarihleriyle.
+
+[![Birlikte yaptık: yönetmen Cenk Şahin, oyuncu Claude Code](gorseller/birlikte.jpg)](https://youtu.be/KGvb2mESF0Q)
+
+**[▶ Videoyu izle (YouTube, 99 sn)](https://youtu.be/KGvb2mESF0Q)**
+<!-- birlikte:son -->
+
 <!-- kisa:bas -->
 ### Oyuncularımızın gözünden
 
