@@ -6,7 +6,11 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 01.01.2027 itibarıyla toplam **172 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 01.01.2027 itibarıyla toplam **173 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.146 (01.01.2027)
+
+- Ana menüdeki "Bölüm Seç" ve "Tarih Arşivi" ilk basışta da beklemeden açılır; eskiden bilgisayara göre saniyelerce bekletiyordu.
 
 ## 1.1.145 (01.01.2027)
 
