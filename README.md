@@ -81,12 +81,12 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.146** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **173 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.147** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **174 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Ana menüdeki "Bölüm Seç" ve "Tarih Arşivi" ilk basışta da beklemeden açılır; eskiden bilgisayara göre saniyelerce bekletiyordu.
+- Tank Avcısı (Köln) ve Son Perde (Berlin): oyunu kapatmadan önceki bölümlerden devam edince bazı dükkânların kapısı ve vitrini eksik kalıyordu; artık hepsi yerinde.
 
 </details>
 
