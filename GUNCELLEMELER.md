@@ -6,7 +6,11 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 01.01.2027 itibarıyla toplam **169 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 01.01.2027 itibarıyla toplam **170 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+
+## 1.1.144 (01.01.2027)
+
+- Yüzük (Stalingrad): sokaklara saçılmış kalorifer peteği, oluklu sac, soba borusu ve kapı kanatları karın üstünde kapkara levhalar gibi duruyordu. Yeniden yapıldılar: boyası dökülmüş, paslı ve üstünde kar birikmiş görünüyorlar.
 
 ## 1.1.143 (01.01.2027)
 
