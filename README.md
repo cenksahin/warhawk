@@ -69,14 +69,12 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.143** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **169 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.144** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **170 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Tren vagonlarının, yakıt depolarının ve dükkânların yazıları uzaktan kırılmadan okunuyor; vagon yazıları dikmelerin arkasında kalmıyor, levha yazısı levhadan taşmıyor.
-- Gelgit: yüksekten bakınca Karadeniz ile gök cetvelle çizilmiş gibi ayrılmıyor, ufukta pusun içinde birbirine karışıyor.
-- Projektöre yakalanınca ekran süt gibi bembeyaz olmuyor: çevren ve askerler seçiliyor, yalnız lambaya doğru bakınca gözün kamaşıyor (Sömbeki, Seeadler ve öbür gece bölümleri).
+- Yüzük (Stalingrad): sokaklara saçılmış kalorifer peteği, oluklu sac, soba borusu ve kapı kanatları karın üstünde kapkara levhalar gibi duruyordu. Yeniden yapıldılar: boyası dökülmüş, paslı ve üstünde kar birikmiş görünüyorlar.
 
 </details>
 
