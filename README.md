@@ -18,6 +18,12 @@ Oyunu Godot Engine ile, **yapay zekâ destekli geliştirme (Claude Code) kullana
 
 **[▶ Store'dan kurulumu izle (YouTube, 40 sn)](https://youtu.be/90J8Zs-reH4)**
 
+<!-- tanitim:bas -->
+[![The War Hawk'ın yeni tanıtım videosu: her cephede ayrı bir görev](gorseller/tanitim.jpg)](https://youtu.be/gT_4N7pWNyU)
+
+**[▶ Yeni tanıtım videosunu izle (YouTube, 34 sn)](https://youtu.be/gT_4N7pWNyU)**
+<!-- tanitim:son -->
+
 [![The War Hawk tanıtım videosundan: Stalingrad, Kursk, Ortona, Norveç fiyortları, Kasserine, Berlin](gorseller/fragman.webp)](https://youtu.be/IfP4LkXF0oc)
 
 **[▶ Tanıtım videosunu izle (YouTube, 45 sn)](https://youtu.be/IfP4LkXF0oc)**
