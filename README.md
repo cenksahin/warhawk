@@ -63,107 +63,14 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.142** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **168 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.143** (01.01.2027). Oyun GitHub'dan 01.01.2027 itibarıyla toplam **169 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Normandiya: beton sığınakların içinde artık çimen ve çalı bitmiyor; döşeme beton oldu, köşeye cephane sandıkları kondu.
-- Evlerin, okulun ve garın içi Düşük ayarda da rahat görülüyor (Yenice İstasyonu, Son Nöbet, Eve Dönüş).
-- Kurşunun kopardığı ot ve toprak parçaları karanlık odada bembeyaz parlamıyor, göz önünden geçerken ekranı kaplamıyor.
-- Güneşli günlerde ev içleri kapkara kalmıyor: pencereden giren ışık odanın dibine de ulaşıyor (Normandiya, Grave, Nijmegen, Salerno, Leros, Ortona, Tunus, Troina, Cassino). Pencerenin olduğu duvar da simsiyah durmuyor.
-- Yüksek ve üstü ayarlarda pencereden ve kapıdan odaya vuran güneş yerde net bir ışık lekesi bırakıyor; eskiden dağılıp kayboluyordu.
-- Gece ve kapalı havalı bölümlerde lambasız odalar zifirî karanlık değil: loş ama içindekiler seçiliyor (Galata, Sömbeki, Kiska, Hürtgen, Kar Gecesi, Fiyort, Brest).
-- Sorvella: otelin içi yenilendi. Koltuklar, kanepe, halı, avizeler, ayaklı saat, tablolar, yataklar ve dolaplar gerçek eşya gibi; otelin ve teleferik istasyonunun ışığı baştan hesaplandı.
-- Tepelerin ve üst katların ışığı gerçekçi: manastır tepesi, Telsiz Hattı'nın tepesi, Sömbeki'nin tepesi ve uçaksavar kulesinin üst katları artık yassı ve cansız durmuyor.
-- Sisli bölümlerde evlerin içi berraklaştı: dışarının sisi kapalı odaya dolup duvarları soldurmuyor, pencereden bakınca sokak yine sisli.
-- Savaş görmüş evlerde yatak, koltuk ve kanepe bembeyaz değil: solmuş, tozlu ve lekeli kumaşla kaplı.
-- Yıkılan evlerin odalarındaki duvar parçaları artık tertemiz döşemenin üstünde blok gibi durmuyor: diplerinde toz, kırık tuğla ve sıva yığılı, üstteki parçalar çapraz devrilmiş.
-- Savaş görmüş evlerde tavanın dökülen sıvası döşemede: duvar diplerinde ve odanın ortasında küçük sıva parçaları ve tozu var. Üst katların boş odalarına halı, tablo ve savrulmuş kâğıtlar geldi.
-- Patlamalar gerçekçi başlıyor: ateş topunun ortası akkor, kenarı turuncu; ilk anda gökyüzüne yapıştırılmış beyaz kâğıt gibi durmuyor.
-- Uçan Bombalar ve Skagerrak: vurulup yanan bot ve gemilerin dumanı arkalarında tek tek siyah toplar dizisi değil, kesintisiz bir duman sütunu.
-- Spitfire'ın kanat altı güneşte bembeyaz parlamıyor, gerçek açık yeşil gri boyası seçiliyor; denizin üstünde uçakların ve botların altına çayır yeşili değil deniz rengi ışık vuruyor.
-- Gemide ve suyun üstünde patlayan şeyin ateşi ve dumanı suya değdiği yerde düz bir çizgiyle kesilmiyor.
-- Prohorovka: uzaktaki bomba çukurları çayırda simsiyah yama gibi durmuyor, kurumuş toprak renginde.
-- Askerlerin tüfeğinin ağacı gölgede mor-pembe bulutlu parlamıyor, mat ceviz renginde.
-- Güneş vuran asker elleri kıpkırmızı parlamıyor, yüzle aynı ten renginde.
-- Alçak güneşte açık renk üniformaların kol ve pantolonunda kıvrımlar koyu leke gibi durmuyor.
-- Seyreden gemilerin pruva köpüğü testere dişi gibi sivri değil, yumuşak ve kabarık.
-- Yerdeki kan lekesi simsiyah mürekkep gibi değil, toprağa işlemiş koyu kırmızı.
-- Brest Kalesi: kulüpteki sıralar gerçek ahşap bank; yanan yığının altında kırık tahtalar var.
-- Sağlık kapsülü içilirken şişe elin içinde açıkça görünüyor.
-- Güneş denize ve göle tek parça beyaz bir çubuk gibi vurmuyor: suyun her kırışığı ayrı ayrı pırıldıyor. Kapalı havada pırıltı soluk ve dağınıktır.
-- Göl ve ırmak kıyısındaki ıslak kum güneşe karşı bembeyaz patlamıyor. Eve Dönüş: gölün karşı kıyısındaki ormanlı dağlarda gri yamalar kalktı.
-- Sorvella: kaçışta binilen Alman uçağı çimen yeşili değil, gerçek grimsi koyu yeşil boyasında.
-- Telsiz Hattı ve öbür gece bölümleri: Düşük ve Orta ayarda kuru ot demetleri ay ışığında mavi, projektör ışığında turuncu durmuyor.
-- Amerikan nakliye uçağının (C-47) boyası sarımsı yeşil değil, gerçek zeytin tonunda; 1944'teki uçakların yıldızı iki yanındaki beyaz çubuklarla çizildi. Meza Nehri'ndeki uçakta Normandiya şeritleri yerine oradaki birliğin beş beyaz bandı var.
-- Sık ağaçların dibinde ve yanmış araçların altında zemin çevresinden parlak durmuyor (Hürtgen Ormanı, Varşova).
-- Evlerin kapı önündeki basamaklar duvar örgüsü gibi benekli değil, burnu öne çıkan gerçek kesme taş.
-- Troina: Düşük ve Orta ayarda kuru ot demetleri çayırda beyaz durmuyor.
-- Wake Adası: Düşük ve Orta ayarda lagünün suyu süt beyazı değil, turkuaz.
-- Pointe du Hoc, Brest Kalesi ve Wake Adası: gündüz gölgede kalan uçurum, duvar ve ağaçlar kapkara değil, dokusu seçiliyor.
-- Projektörlerin camı yanarken siyah görünmüyor, huzmenin ortasında kara noktalar çıkmıyor; gözetleme kulelerinin sac çatısı ince ve kirişlidir.
-- Telsiz Hattı: taş siperlerin arası kama taşlarıyla dolduruldu, karargâhın brandası kumaş gibi kırışık ve lekelidir, telefoncunun makarası sırtına oturur.
-- Suya düşen mermi beyaz benekler değil, ince bir su iğnesi ve damlalar kaldırır; botun yardığı su da doğal sıçrar. Duvara çarpan merminin tozu yandan bakınca düz kesilmiş durmaz.
-- Fiyord: denizle gök yüksekten bakınca cetvelle çizilmiş gibi ayrılmıyor, ufukta birbirine karışıyor.
-- Uçaklarda motorun altından akan yağ izi ve meydanın tozu görünür; çöldeki uçaklar tertemiz durmaz.
-- Varşova'nın lağım duvarlarındaki kireç izleri keskin ve doğaldır.
-- Brunsbüttel: makine dairesinin ve cephaneliğin damı tahta döşeme gibi değil, ziftli kâğıt kaplı gerçek bir dam gibi duruyor.
-- Paltolar gerçek kumaş gibi dökülür: kemerin altından kıvrım kıvrım açılır, arkasında yırtmacı, sivil paltolarda yan cepleri vardır. Eskiden etek düz ve pürüzsüzdü.
-- Ceketli askerlerin kolları, elleri belindeyken ceketten koyu görünmez.
-- Tankların zırhındaki isabet izleri havada siyah top gibi durmuyor: iz artık gövdenin ve kulenin üstüne oturuyor, kuleyle birlikte dönüyor.
-- Kolay zorlukta uçakla hedef vurmak artık gerçekten kolay: mermi, roket ve bomba nişan aldığın düşman uçağına, gemiye, uçaksavara ya da araca kendiliğinden yönelir, uçağının silahları daha güçlüdür; bombanın sarı halkası yakındaki hedefin üstüne oturur.
-- Kolay zorlukta hava savaşı: baktığın yöne yakın düşman uçağına uçağının burnu kendiliğinden döner ve onu izler, nişan halkası kızarınca ateş etmen yeter; kuyruğundayken hızın ona uyar, önüne geçmezsin.
-- Kolay zorlukta uçak bölümleri: düşman avcıları daha yavaş uçar ve döner, senin ve koruduğun uçağın gövdesi daha dayanıklıdır, eğitim halkaları daha büyük, süreli görevlerin süresi daha uzundur; Uçan Bombalar'da V-1'ler daha yavaştır ve daha çoğunun kaçmasına izin verilir. Orta ve Zor değişmedi.
-- Prohorovka: akşam fırtınasında, yağmur yağarken üst ayarlarda gök masmavi kalıyordu; artık kapalı ve kurşuni.
-- Diz çökmüşken vurulan asker artık dizinin üstünde katlanıp kalmıyor: yana devriliyor, öne kapaklanıyor ya da sırtüstü düşüp boylu boyunca yatıyor.
-- Cephane kutuları yeniden boyandı: haki boyası gerçekçi, kenarlarındaki pas turuncu parlamıyor.
-- Düşük ve Orta ayarda bomba çukurlarının toprağı artık bulanık durmuyor: taşı, çakılı ve topağı görünüyor.
-- Düşük ve Orta ayarda yüzünüz zemine, kayaya ya da uçurum yüzüne yakınken (tırmanırken, sürünürken) yüzey bulanıklaşmıyor.
-- Düşük ayarda meşe, kavak, huş, söğüt gibi yapraklı ağaçlar artık gerçek ağaç gibi duruyor: yaprakları küçük, taçları dolgun. Oyun ağır çalışmıyor.
-- Uzaktaki ağaçların çevresindeki koyu çizgi kalktı, taçlar gökyüzüne daha yumuşak karışıyor.
-- Düşük ayarda çayırlar daha dolu: ot demetleri küçüldü, kümeler halinde sıklaştı.
-- Düşük ve Orta ayarda çayırdaki tek tük ot demetleri fosforlu yeşil parlamıyor, zeminin rengine uyuyor.
-- Pointe du Hoc: ip merdiven ve kancalı ipler gerçek bükülmüş halat gibi görünüyor; basamaklar halata iple bağlı.
-- Pointe du Hoc: sığınaklar kalıp izli, su ve is akmış gerçek beton. Bombanın kopardığı parçalar düz kutu değil, demiri çıkmış kırık beton.
-- Kırdaki bomba çukurlarının çevresine savrulan taşlar beyaz kâğıt gibi parlamıyor, toprağa bulanmış duruyor.
-- Amerikan piyadesinin pantolonu gerçek rengine kavuştu: ceketten koyu, zeytin kahvesi yün.
-- Gölgede duran askerlerin üniformasındaki sarı lekeler kalktı: kumaşın rengi gölgede de doğal.
-- Düşük ve Orta ayarda uçakların kokpiti, pilotu ve egzozu ile gemilerin topları artık ayrıntılı çiziliyor.
-- Japon uçaksavarları baştan modellendi: ikiz namlu, şarjörler, nişancı oturakları ve el çarkları görünüyor.
-- Eve Dönüş ve Son Nöbet: Düşük ve Orta ayarda binaların gölgesinde kalan yerler ve insanlar artık kapkara değil. Elçinin Kasası ve Kanallar bölümlerinin gecesinde gölgeler ve ev içleri biraz açıldı.
-- Sorvella ve Meza Nehri: Düşük ve Orta ayarda çayırın otları zeminin rengine uyuyor, gölgede kararmıyor.
-- Güneşin yandan vurduğu pantolon ve kollardaki beyaz benekler kalktı (Düşük ve Orta ayar).
-- Doğu Treni: vagonların yaprak yayları soluk tahta gibi değil, koyu yağlı çelik; sahanlık pencerelerinin pervazı var.
-- Skagerrak: düşman konvoyu bölüm açılırken yolda; yavaş giden yük gemilerinin de pruvası suyu yarıyor, köpük bırakıyor.
-- Düşük ve Orta ayarda gemiler denizde yansıyor: dürbünden bakınca suyun üstüne yapıştırılmış gibi durmuyorlar.
-- Kar Gecesi ve Jet Üssü: Düşük ve Orta ayarda ay gölgesindeki siper, araç ve askerler artık seçiliyor.
-- Jet Üssü ve Brunsbüttel: Düşük ve Orta ayarda su birikintileri gece bembeyaz durmuyor.
-- Tankların çamuru boya lekesi gibi değil, gerçek sıçrantı gibi görünüyor.
-- Gökten İniş: topraktaki kuru ot tutamları beyaz parlamıyor (Düşük ve Orta ayar).
-- Açık denizde dalga köpüğü doğallaştı: yüksekten bakınca suya serpilmiş kâğıt parçaları gibi duran bembeyaz lekeler gitti, köpük dantel gibi dağılıyor.
-- Gündüz ateş eden askerler ve elindeki silah her atışta altın sarısına boyanmıyor: namlu alevinin ışığı gün ışığına göre ayarlandı, gece ve kapalı yerde eskisi gibi parlıyor.
-- Ufukta yanan kentlerin dumanı yeniden yapıldı: düz, desenli bir perde gibi durmuyor; kabarıyor, güneş alan yanı aydınlık, öbür yanı koyu görünüyor.
-- Kara Perşembe: bombardıman uçağının taret, pencere ve kuyruk makinelileri yeniden işlendi: köşeleri yuvarlatılmış, çeliği aşınmış ve çizikli; kaba kutu gibi durmuyor.
-- Orta ayarda da çayırların otu sıklaştı, kümeler halinde dağılıyor.
-- Brunsbüttel: gece çayırındaki kuru otlar karanlıkta parlamıyor.
-- Mosin tüfeğinin sürgü yuvası elde yakından bakınca köşeli değil, yuvarlak ve pürüzsüz.
-- Loş odalarda ve sığınaklarda eldeki silah artık kapkara bir gölge gibi durmuyor: çeliği, çizikleri ve gezi seçiliyor.
-- Üst ayarlarda pompalı tüfeğin ağaç dipçiği kapalı yerde mor parlamıyor, ceviz renginde görünüyor.
-- Çam ormanında dalların arasından geçerken yüzüne gelen dal artık lekeli bir örtü gibi önünü kapatmıyor, yaklaştıkça seyrelip kayboluyor.
-- G43 tüfeğinin gövdesi gerçek karartılmış çelik gibi, ağacı da daha canlı görünüyor.
-- Normandiya: kumsaldaki su birikintilerinin kıyısındaki beyaz çizgi kalktı.
-- Adana, Londra ve Normandiya: kapalı havada su birikintilerinde beyaz ışık topu parlamıyor.
-- Direnişçilerin ve Polonyalı savaşçıların kol bandı gerçek sarılmış bez gibi: kıvrımlı duruyor, kol oynayınca ucu diken gibi uzamıyor.
-- Eve Dönüş: fırının tezgâhındaki ekmekler gerçek somun gibi: kızarmış kabuk, ortasında yarık, üstünde un. Tezgâhın örtüsü kenardan sarkıyor; kahvenin masası, iskemleleri ve radyonun sehpası gölgede simsiyah değil.
-- Patlamamış Bomba: Cenk elektrik boşaltıcısını doğru tutuyor; başparmağı havada kalmıyor.
-- Direnişçilerin, sivillerin, Alman milislerin ve denizcilerin giysileri gölgede simsiyah değil; gri, kahverengi, yeşil ve lacivert kumaşlar seçiliyor.
-- Londra: kum torbalı telefon yerindeki siyah kutunun yerinde ayaklı masa, sahra telefonu, kayıt defteri ve tel makarası var.
-- Beyaz Sessizlik: kırılıp yığılmış buz levhalarının kenarı tırtıklı, kalınlığı kat kat, altı oyuk; dibinde savrulmuş kar var. Eskiden düz mavi beşgenler gibi duruyordu.
-- Sorvella: terastaki ve yemek salonundaki sandalyeler çıtalı, kavisli arkalıklı ve hasır oturaklı.
-- Kiska: Japon deniz uçaklarının yeşil boyası gölgede simsiyah görünmüyor.
-- Brest Kalesi ve pusun yoğun olduğu öbür bölümlerde ufuktaki duman havada kesilmiyor, pusun içinden yumuşakça yükseliyor.
-- Yüksek ayarda evlerin içindeki cilalı parke ve döşeme göğü yansıtıp bembeyaz durmuyor; Ultra ve En Yüksek ayarda yansımada beyaz lekeler kalmıyor.
+- Tren vagonlarının, yakıt depolarının ve dükkânların yazıları uzaktan kırılmadan okunuyor; vagon yazıları dikmelerin arkasında kalmıyor, levha yazısı levhadan taşmıyor.
+- Gelgit: yüksekten bakınca Karadeniz ile gök cetvelle çizilmiş gibi ayrılmıyor, ufukta pusun içinde birbirine karışıyor.
+- Projektöre yakalanınca ekran süt gibi bembeyaz olmuyor: çevren ve askerler seçiliyor, yalnız lambaya doğru bakınca gözün kamaşıyor (Sömbeki, Seeadler ve öbür gece bölümleri).
 
 </details>
 
