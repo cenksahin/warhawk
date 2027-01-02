@@ -2,6 +2,8 @@
 
 The War Hawk'ın Android sürümü, Google Play'e çıkmadan önce burada. Oynanabilir paketi telefonuna indirip oyuna erkenden başlayabilirsin: bölümler, görevler ve Türkçe seslendirme masaüstüyle aynı, kontroller dokunmatik. Ücretsizdir; reklamı yoktur, hesap istemez, internetsiz oynanır (yalnız yeni sürüm var mı diye bakar, ayarlardan kapatılır). **iOS sürümü de çok yakında.**
 
+[![The War Hawk: erken erişim Android'de, iOS çok yakında](gorseller/android_duyuru.png)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.apk)
+
 **[⬇ Android paketini indir (.apk)](https://github.com/cenksahin/warhawk/releases/latest/download/The.War.Hawk.apk)**
 
 ## Telefona nasıl kurulur?
