@@ -115,14 +115,23 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.150** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **178 kez** indirildi (Windows 177, Android 1). Microsoft Store'dan kurulanlar bu sayıya girmez.
+Son sürüm **1.1.152** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **184 kez** indirildi (Windows 181, Android 3). Microsoft Store'dan kurulanlar bu sayıya girmez.
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Android: yürüme artık yuvarlak kolla başlıyor: parmağını koy, kaldırmadan istediğin yöne kaydır, halkanın dışına itince Cenk koşar. Ayrı düğmeler isteyen Ayarlar > Dokunmatik > Yürüme bölümünden seçer. KOŞ düğmesi kolda da var.
-- Android: oyun telefonun hızını oynarken ölçüyor, yetmiyorsa sonraki bölümde görüntüyü kendisi bir alt ayara alıyor ve bunu ekranda yazıyor. Kendi seçtiğin ayara dokunmaz.
-- Android: zayıf telefonlar için yeni "En Hafif" görüntü ayarı. Bazı telefonlarda sürenin çoğunu alan ışık hesabı bu ayarda kapalı, oyun belirgin hızlanıyor.
+- Android: oyun artık kendini içinden güncelliyor. Yeni sürüm çıkınca "Güncelle"ye dokun; oyun yalnız değişenleri indirir, kayıtların kalır. Bu sürüme geçmek için ana paketi son kez indirip eskisinin üstüne kur.
+- Android: bomba sökerken adımların listesi ekranın kamera deliğinin altında kalmıyor.
+- Bomba sökme: Cenk'in eli OpenGL ile çizilen bilgisayarlarda ve telefonda bembeyaz parlıyordu, artık doğal ten renginde. Telefonda telsiz yazısı aletin göstergesinin altında kalmıyor.
+- Yeni sürüm denetlenirken internet bağlantısı susup kalırsa oyun donabiliyordu; artık birkaç saniyede vazgeçip sürüyor.
+- Patlamamış Bomba: akın sahnesinde sokağa düşen yangın bombalarının kıvılcımı görünmüyordu; artık görünüyor.
+- Eğitim Kampı: kaçan kamyon tankı ya da askerleri görünce durup bekliyordu; artık gerçekten kaçıyor.
+- Android: tankta "DOLDURULUYOR" ve uçakta irtifa, roket, bomba yazısı sağlık kutusunun üstüne biniyordu; düzeldi. Kalan roket ve bomba sayısı artık düğmenin köşesinde yazıyor.
+- Android: araçta açık kalan İLERİ düğmesinin oku ve yazısı açık zeminde de seçiliyor.
+- Android: araç ve tekne ipuçları "kolu it" yerine ekrandaki düğmelerin adını söylüyor; uzun ipucu kutusu düğmelerin üstüne inmiyor.
+- Android: bomba sökerken, dürbünde ve yön bulucuda alttaki tarif büyüdü; sonu kesilmiyor.
+- Android: Beyaz Sessizlik bölümünde dürbünle bakarken TUT ve KALK düğmeleri görünmüyordu; artık görünüyor.
+- Android: uzun görev yazısı KOŞ düğmesinin üstüne inmiyor; sığmayan kısmı GÖREV düğmesiyle açılan panelde.
 
 </details>
 
