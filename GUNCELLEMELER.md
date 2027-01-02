@@ -6,7 +6,12 @@ Hangi sürümde neler geldi? En yeni sürüm en üstte. *Bu sayfada bölüm adla
 
 Yalnız son sürüm indirilebilir; yeni sürüm çıkınca eskisi yayından kaldırılır. Yeni sürüme geçerken yalnız oyun dosyasını değiştir, `kayitlar` klasörüne dokunma: kaldığın yerden devam edersin. Microsoft Store'daki sürüm, Microsoft'un incelemesinden sonra yenilendiği için birkaç gün geride kalabilir.
 
-Oyun GitHub'dan 02.01.2027 itibarıyla toplam **175 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Oyun GitHub'dan 02.01.2027 itibarıyla toplam **176 kez** indirildi. Microsoft Store'dan kurulanlar bu sayıya girmez.
+
+## 1.1.149 (02.01.2027)
+
+- Android: oyunun Android sürümü erken erişimde. Paket bu sayfadan iner; bölümler, görevler ve seslendirme masaüstüyle aynı, kontroller dokunmatik. Oyun açılırken ve ana menüdeki "Güncellemeleri Denetle" düğmesine dokununca yeni sürüm var mı diye bakar.
+- Android: oyun ilk açılışta bazen başlık ekranında kalıyor, menü gelmiyordu. Yükleme yeniden düzenlendi; gecikirse ekranda yazar, hiç bitmezse ne yapılacağını söyler ve sonraki açılış güvenli yoldan gelir.
 
 ## 1.1.148 (02.01.2027)
 
