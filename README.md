@@ -81,13 +81,13 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.148** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **175 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.149** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **176 kez** indirildi. Microsoft Store'dan kurulanlar bu sayıya girmez.
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Kamyon, otomobil, motosiklet ve tank artık alçak bahçe ve tarla duvarlarının, köprü korkuluklarının içinden geçmiyor; duvar onları durduruyor.
-- Düşman kamyonları bir asker görünce yoldan çıkıp bahçelerin içinden ona doğru sürmüyor, yolunu izliyor.
+- Android: oyunun Android sürümü erken erişimde. Paket bu sayfadan iner; bölümler, görevler ve seslendirme masaüstüyle aynı, kontroller dokunmatik. Oyun açılırken ve ana menüdeki "Güncellemeleri Denetle" düğmesine dokununca yeni sürüm var mı diye bakar.
+- Android: oyun ilk açılışta bazen başlık ekranında kalıyor, menü gelmiyordu. Yükleme yeniden düzenlendi; gecikirse ekranda yazar, hiç bitmezse ne yapılacağını söyler ve sonraki açılış güvenli yoldan gelir.
 
 </details>
 
