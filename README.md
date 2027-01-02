@@ -104,13 +104,14 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.149** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **176 kez** indirildi. Microsoft Store'dan kurulanlar bu sayıya girmez.
+Son sürüm **1.1.150** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **178 kez** indirildi (Windows 177, Android 1). Microsoft Store'dan kurulanlar bu sayıya girmez.
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Android: oyunun Android sürümü erken erişimde. Paket bu sayfadan iner; bölümler, görevler ve seslendirme masaüstüyle aynı, kontroller dokunmatik. Oyun açılırken ve ana menüdeki "Güncellemeleri Denetle" düğmesine dokununca yeni sürüm var mı diye bakar.
-- Android: oyun ilk açılışta bazen başlık ekranında kalıyor, menü gelmiyordu. Yükleme yeniden düzenlendi; gecikirse ekranda yazar, hiç bitmezse ne yapılacağını söyler ve sonraki açılış güvenli yoldan gelir.
+- Android: yürüme artık yuvarlak kolla başlıyor: parmağını koy, kaldırmadan istediğin yöne kaydır, halkanın dışına itince Cenk koşar. Ayrı düğmeler isteyen Ayarlar > Dokunmatik > Yürüme bölümünden seçer. KOŞ düğmesi kolda da var.
+- Android: oyun telefonun hızını oynarken ölçüyor, yetmiyorsa sonraki bölümde görüntüyü kendisi bir alt ayara alıyor ve bunu ekranda yazıyor. Kendi seçtiğin ayara dokunmaz.
+- Android: zayıf telefonlar için yeni "En Hafif" görüntü ayarı. Bazı telefonlarda sürenin çoğunu alan ışık hesabı bu ayarda kapalı, oyun belirgin hızlanıyor.
 
 </details>
 
