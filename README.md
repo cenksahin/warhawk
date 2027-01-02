@@ -81,12 +81,13 @@ Oyunun içinden, yarım dakikalık anlar. Resme tıklayınca YouTube'da açılı
 <!-- guncellemeler:bas -->
 ## Güncellemeler
 
-Son sürüm **1.1.147** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **174 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
+Son sürüm **1.1.148** (02.01.2027). Oyun GitHub'dan 02.01.2027 itibarıyla toplam **175 kez** indirildi (Microsoft Store'dan kurulanlar bu sayıya girmez).
 
 <details>
 <summary><b>Bu sürümde neler var</b> (bölüm adları geçer)</summary>
 
-- Tank Avcısı (Köln) ve Son Perde (Berlin): oyunu kapatmadan önceki bölümlerden devam edince bazı dükkânların kapısı ve vitrini eksik kalıyordu; artık hepsi yerinde.
+- Kamyon, otomobil, motosiklet ve tank artık alçak bahçe ve tarla duvarlarının, köprü korkuluklarının içinden geçmiyor; duvar onları durduruyor.
+- Düşman kamyonları bir asker görünce yoldan çıkıp bahçelerin içinden ona doğru sürmüyor, yolunu izliyor.
 
 </details>
 
